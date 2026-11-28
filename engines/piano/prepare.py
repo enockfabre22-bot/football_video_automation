@@ -33,6 +33,14 @@ FORMATS = {
     "landscape": {"size": (1920, 1080), "lookahead": 2.3, "min_whites": 36},
 }
 
+# Secondes de notes visibles par style (portrait, paysage) = vitesse de chute. Visé : ~400 px/s en
+# portrait, comme les Falling Notes virales (les notes descendent calmement, on a le temps de les lire).
+STYLE_LOOKAHEAD = {
+    "premium": (3.4, 3.0),
+    "neon": (2.8, 2.6),
+    "liquid": (3.4, 3.0),
+}
+
 # Couples de couleurs (main droite, main gauche) : vives, contrastées, lisibles sur fond sombre
 PALETTES = [
     ((0, 225, 255), (255, 70, 170)),     # cyan / magenta
@@ -278,9 +286,11 @@ def main():
     log(f"Extrait {s0:.1f}s -> {s1:.1f}s ({duration:.1f} s vidéo) : {reason}")
 
     offset = lead - s0                       # temps vidéo = temps morceau + offset
+    look_p, look_l = STYLE_LOOKAHEAD.get(a.style, (fmt["lookahead"], fmt["lookahead"]))
+    lookahead = look_p if a.format == "portrait" else look_l
     audio_notes = [n for n in song.notes if s0 - 0.01 <= n.start < s1]
     # les notes à venir continuent de tomber jusqu'à la dernière image (pas d'écran vide)
-    visual_notes = [n for n in song.notes if s0 - 0.01 <= n.start < s1 + fmt["lookahead"] + 0.5]
+    visual_notes = [n for n in song.notes if s0 - 0.01 <= n.start < s1 + lookahead + 0.5]
     if not audio_notes:
         log("ERREUR : extrait sans notes")
         return 1
@@ -309,11 +319,11 @@ def main():
         # fond propre (pas de photo floue) + police pour les noms des notes et des touches
         make_background(out / "background.png", None, (W, H), palette)
         shutil.copy2(FONT_DIR / "Poppins-SemiBold.ttf", out / "font.ttf")
-        style_extra = {"lookahead": 2.4}
+        style_extra = {}
     elif a.style == "neon":
         # fond étoilé dessiné par la scène ; police des noms de notes ; dièses ou bémols selon la tonalité
         shutil.copy2(FONT_DIR / "Poppins-Bold.ttf", out / "font.ttf")
-        style_extra = {"lookahead": 2.2, "title_hold": 3.5, "key_fifths": detect_key_fifths(audio_notes)}
+        style_extra = {"title_hold": 3.5, "key_fifths": detect_key_fifths(audio_notes)}
     elif a.style == "liquid":
         # fond noir pur (dessiné par la scène) ; titre seul au centre ; niveau selon la densité de notes
         shutil.copy2(FONT_DIR / "Poppins-Bold.ttf", out / "font.ttf")
@@ -322,7 +332,7 @@ def main():
         easy = bool(re.search(r"(^|\s-\s)EASY$", Path(midi_path).stem, re.I))
         level = "Beginner" if easy or nps < 3.5 else "Intermediate" if nps < 7.0 else "Advanced"
         clean = lambda v: re.sub(r"[\r\n=]", " ", v).strip()
-        style_extra = {"lookahead": 2.3 if a.format == "portrait" else 2.2, "key_fifths": detect_key_fifths(audio_notes),
+        style_extra = {"key_fifths": detect_key_fifths(audio_notes),
                        "title": clean(title), "level": f"{level} Piano Tutorial",
                        "line_color": ",".join(map(str, palette[2]))}
         log(f"Niveau : {level} ({nps:.1f} notes/s)")
@@ -337,7 +347,7 @@ def main():
         "style": a.style,
         "layout": a.format,
         "duration": duration,
-        "lookahead": fmt["lookahead"],
+        "lookahead": lookahead,
         "key_lo": lo,
         "key_hi": hi,
         "color_right": ",".join(map(str, palette[0])),
@@ -360,7 +370,7 @@ def main():
     starts = np.array([n.start + offset for n in audio_notes])
     t_min = 1.0 if a.format == "portrait" else min(10.0, duration / 2)   # après la disparition du titre
     grid = np.arange(t_min, max(t_min + 0.5, duration - 1.0), 0.25)
-    dens = [np.sum((starts > t) & (starts < t + fmt["lookahead"])) for t in grid]
+    dens = [np.sum((starts > t) & (starts < t + lookahead)) for t in grid]
     thumb_t = float(grid[int(np.argmax(dens))]) if len(grid) else duration / 2
 
     with open(out / "meta.json", "w", encoding="utf-8") as f:

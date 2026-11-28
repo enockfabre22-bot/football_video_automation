@@ -112,12 +112,13 @@ public:
             if (n.t0 > t + lookahead + 0.1f) break;
             float yb = hitY - (n.t0 - t) * pps;
             float yt = hitY - (n.t1 - t) * pps;
-            if (yb - yt < 18 * sc) yt = yb - 18 * sc;
+            yt = std::min(yt, yb - track.min_height(i, std::min(kb.whiteW * 0.9f, 40 * sc), pps, 5 * sc));
             if (yt >= hitY - 1 || yb < -30) continue;
             yb = std::min(yb, hitY + kb.felt * 0.8f);
             bool blk = is_black(n.pitch);
-            float x = kb.x[n.pitch] + (blk ? 1.5f : gap);
-            float w = kb.w[n.pitch] - (blk ? 3.0f : 2 * gap);
+            // notes des touches noires plus larges que la touche (0.6) : lisibles
+            float w = blk ? kb.whiteW * 0.68f : kb.w[n.pitch] - 2 * gap;
+            float x = kb.center(n.pitch) - w / 2;
             bool act = n.t0 <= t && t < n.t1;
             float v = n.vel / 127.0f;
             Color c = scalec(col_hand[n.hand], (0.9f + 0.15f * v) * (act ? 1.9f : 1.0f) * (blk ? 0.85f : 1.0f));
@@ -128,10 +129,12 @@ public:
     void draw_note_labels(const std::vector<GlassNote>& v) const {
         if (!has_font) return;
         for (const auto& d : v) {
-            float size = std::min(26 * sc, d.r.width * 0.62f);
-            if (size < 11 * sc || d.r.height < size + 14 * sc) continue;
+            // le plus gros possible tant que le texte tient dans la note
             const char* name = NOTE_NAMES[d.pitch % 12];
+            float size = std::min(32 * sc, d.r.width * 0.9f);
             Vector2 m = MeasureTextEx(font, name, size, 0);
+            if (m.x > d.r.width * 0.8f) { size *= d.r.width * 0.8f / m.x; m = MeasureTextEx(font, name, size, 0); }
+            if (size < 10 * sc || d.r.height < size + 14 * sc) continue;
             float y = std::min(d.r.y + d.r.height, hitY) - m.y - 7 * sc;
             if (y < d.r.y + 3) continue;
             DrawTextEx(font, name, Vector2{d.r.x + d.r.width / 2 - m.x / 2, y}, size, 0,

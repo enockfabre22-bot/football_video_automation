@@ -127,8 +127,8 @@ public:
             if (n.t0 > t + lookahead + 0.1f) break;
             float yb = hitY - (n.t0 - t) * pps;
             float yt = hitY - (n.t1 - t) * pps;
-            float minh = std::min(kb.whiteW * 0.95f, 44 * sc);           // les notes courtes restent des pavés lisibles
-            if (yb - yt < minh) yt = yb - minh;
+            // les notes courtes restent des pavés lisibles, sans chevaucher la note suivante de la même touche
+            yt = std::min(yt, yb - track.min_height(i, std::min(kb.whiteW * 0.95f, 44 * sc), pps, 5 * sc));
             if (yt >= hitY - 1 || yb < -60) continue;
             yb = std::min(yb, hitY + 2);
             bool blk = is_black(n.pitch);

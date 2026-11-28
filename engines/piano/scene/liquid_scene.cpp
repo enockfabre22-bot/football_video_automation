@@ -4,7 +4,7 @@
 //   - fond NOIR pur ;
 //   - notes en barres arrondies remplies d'une matière LIQUIDE lumineuse (veines qui ondulent,
 //     SHAPE_FS style 13), une couleur par main, halo, nom de la note en bas de la note ;
-//   - piano COMPLET 88 touches en vue fixe, lettres sous toutes les touches blanches, touches jouées
+//   - piano limité à l'étendue du morceau (notes larges), vue fixe, lettres sous les touches blanches, touches jouées
 //     entièrement colorées, ligne de frappe lumineuse avec halo au-dessus du clavier ;
 //   - volutes de fumée / flamme qui montent des touches jouées ;
 //   - titre du morceau au centre (serif) et niveau "Beginner / Intermediate / Advanced Piano Tutorial"
@@ -56,14 +56,17 @@ public:
         title = cfg.str("title");
         level = cfg.str("level");
 
-        // piano complet 88 touches (A0 -> C8), vue fixe
-        kb.lo = 21;
-        kb.hi = 108;
+        // clavier limité à l'étendue de l'extrait (calculée par prepare.py), vue fixe : des notes LARGES
+        // et lisibles (88 touches = notes de 16 px en portrait, illisibles)
+        kb.lo = cfg.integer("key_lo", 21);
+        kb.hi = cfg.integer("key_hi", 108);
         track.load(dir + "/notes.txt", kb.lo, kb.hi);
-        kbLeft = W * (portrait ? 0.06f : 0.04f);
+        kbLeft = W * (portrait ? 0.03f : 0.025f);
         kbWidth = W - 2 * kbLeft;
         hitY = portrait ? H * 0.715f : H * 0.80f;
-        float keyH = portrait ? 118 * sc : 120 * sc;
+        int whites = 0;
+        for (int p = kb.lo; p <= kb.hi; ++p) if (!is_black(p)) whites++;
+        float keyH = portrait ? std::clamp(kbWidth / std::max(1, whites) * 4.2f, 118 * sc, 200 * sc) : 130 * sc;
         kb.layout(kbWidth, hitY, keyH, sc);
         kb.felt = 3 * sc;
         for (int p = kb.lo; p <= kb.hi; ++p) kb.x[p] += kbLeft;
@@ -126,11 +129,12 @@ public:
             const NoteEv& n = notes[i];
             if (n.t0 > t + lookahead + 0.1f) break;
             bool blk = is_black(n.pitch);
-            float w = kb.w[n.pitch] * (blk ? 0.88f : 0.86f);
+            // notes des touches noires plus larges que la touche (0.6) : lisibles, comme les vidéos de référence
+            float w = kb.whiteW * (blk ? 0.70f : 0.90f);
             float x = kb.center(n.pitch) - w / 2;
             float yb = hitY - (n.t0 - t) * pps;
             float yt = hitY - (n.t1 - t) * pps;
-            if (yb - yt < w * 1.7f) yt = yb - w * 1.7f;            // notes courtes : petites pilules
+            yt = std::min(yt, yb - track.min_height(i, std::min(w * 1.3f, 46 * sc), pps, 5 * sc));   // notes courtes : pilules
             if (yt >= hitY - 1 || yb < -60) continue;
             yb = std::min(yb, hitY + 1);
             (blk ? bv : wv).push_back({{x, yt, w, yb - yt}, blk ? scalec(col_hand[n.hand], 0.9f) : col_hand[n.hand], (int)i});
@@ -141,9 +145,11 @@ public:
         if (!has_font) return;
         for (const auto& d : v) {
             const char* name = names[track.notes[d.idx].pitch % 12];
-            float size = std::min(d.r.width * 0.82f, 24 * sc);
-            if (size < 7 * sc) continue;
+            // le plus gros possible tant que le texte tient dans la note
+            float size = std::min(d.r.width * 0.95f, 34 * sc);
             Vector2 m = MeasureTextEx(font, name, size, 0);
+            if (m.x > d.r.width * 0.84f) { size *= d.r.width * 0.84f / m.x; m = MeasureTextEx(font, name, size, 0); }
+            if (size < 9 * sc) continue;
             float y = std::min(d.r.y + d.r.height, hitY) - m.y - 2 * sc;
             if (y < d.r.y) continue;
             Vector2 p{d.r.x + d.r.width / 2 - m.x / 2, y};
@@ -172,7 +178,7 @@ public:
         }
         // lettres sous toutes les touches blanches
         if (has_font) {
-            float size = std::min(kb.whiteW * 0.72f, 20 * sc);
+            float size = std::min(kb.whiteW * 0.62f, 24 * sc);
             for (int p = kb.lo; p <= kb.hi; ++p) {
                 if (is_black(p)) continue;
                 static const int WI[12] = {0, -1, 1, -1, 2, 3, -1, 4, -1, 5, -1, 6};

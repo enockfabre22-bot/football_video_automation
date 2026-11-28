@@ -209,6 +209,22 @@ struct NoteTrack {
         }
         fclose(f);
         std::sort(notes.begin(), notes.end(), [](const NoteEv& a, const NoteEv& b) { return a.t0 < b.t0; });
+        // attaque suivante sur la même touche (pour que les notes courtes allongées ne se chevauchent pas)
+        next_on.assign(notes.size(), 1e9f);
+        float last[128];
+        for (int p = 0; p < 128; ++p) last[p] = 1e9f;
+        for (size_t i = notes.size(); i-- > 0;) {
+            next_on[i] = last[notes[i].pitch];
+            last[notes[i].pitch] = notes[i].t0;
+        }
+    }
+
+    std::vector<float> next_on;
+
+    // hauteur minimale d'une note courte, sans empiéter sur la note suivante de la même touche
+    float min_height(size_t i, float want, float pps, float gap) const {
+        float room = (next_on[i] - notes[i].t0) * pps - gap;
+        return std::max(std::min(want, room), (notes[i].t1 - notes[i].t0) * pps);
     }
 
     size_t first_visible(float t) const {

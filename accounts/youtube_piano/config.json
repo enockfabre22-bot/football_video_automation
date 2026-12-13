@@ -26,7 +26,7 @@
         "end": "16:00"
       },
       "animation_strategy": "fixed",
-      "target_animation": "note_art_short",
+      "target_animation": "tutorial_short",
       "fallback_animation": "neon_piano_short"
     },
     {
@@ -41,6 +41,20 @@
         "sun"
       ],
       "target_animation": "note_art_long",
+      "fallback_animation": "neon_piano"
+    },
+    {
+      "id": "video_02_tutoriel_youtube_piano",
+      "window": {
+        "start": "16:00",
+        "end": "18:00"
+      },
+      "animation_strategy": "fixed",
+      "days": [
+        "mon",
+        "fri"
+      ],
+      "target_animation": "tutorial_long",
       "fallback_animation": "neon_piano"
     }
   ],

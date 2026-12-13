@@ -16,6 +16,7 @@ Usage (depuis la racine du projet, sur le VPS) :
   python scripts/publish_now.py youtube_avantfoot --animation fb_marble --pack premier_league --count 20
   python scripts/publish_now.py youtube_avantfoot tiktok_main --animation fb_duel --home "real madrid" --away barcelona
   python scripts/publish_now.py youtube_piano --animation note_art_short --concept cat_vs_dog   # note art
+  python scripts/publish_now.py youtube_piano --animation tutorial_short --song "Last Christmas" --mode code
 
 Ne touche pas aux jobs planifiés du service (identifiant "manual_...") ; le morceau / le championnat est
 enregistré dans l'historique du compte (anti-répétition).
@@ -34,6 +35,7 @@ sys.path.insert(0, str(BASE_DIR / "app"))
 import football_data  # noqa: E402
 import midi_library  # noqa: E402
 import note_art  # noqa: E402
+import tutorials  # noqa: E402
 from animation_manager import AnimationManager, apply_metadata_override  # noqa: E402
 from main import apply_song_metadata, metadata_config, setup_logging  # noqa: E402
 from match_manager import MatchManager  # noqa: E402
@@ -72,6 +74,8 @@ def main():
     ap.add_argument("--pack", help="foot : groupe d'équipes imposé (premier_league, laliga, champions_league...)")
     ap.add_argument("--count", type=int, help="foot : nombre d'équipes imposé")
     ap.add_argument("--concept", help="note art : id du concept imposé (data/note_art/concepts/<id>.json)")
+    ap.add_argument("--song", help="tutoriel : chanson imposée (partie du nom de fichier)")
+    ap.add_argument("--mode", choices=["song", "medley", "code", "hands", "levels", "guess"], help="tutoriel : format imposé")
     ap.add_argument("--home", help="duel : équipe à domicile (nom du logo ou nom anglais)")
     ap.add_argument("--away", help="duel : équipe à l'extérieur")
     ap.add_argument("--competition", help="duel : compétition affichée (ex. LaLiga)")
@@ -131,6 +135,10 @@ def main():
         if not extra:
             sys.exit("Aucun concept note art disponible (ou id inconnu).")
         print(f"Concept   : {match_data['resources']['note_art_concept']}")
+    if "tutorial" in inputs:
+        extra = tutorials.pick_for_job(first, anim_cfg, match_data, keep=False, mode=a.mode, song=a.song)
+        if not extra:
+            sys.exit("Aucun tutoriel disponible (chanson inconnue, déjà faite ou inadaptée à ce format).")
     if anim_cfg.get("requires_match_data"):
         match_data = duel_match(a)
         extra = football_data.match_placeholders(match_data)
@@ -188,6 +196,8 @@ def main():
                                                      .relative_to(midi_library.LIBRARY_DIR)).replace("\\", "/")})
         if match_data["resources"].get("note_art_concept"):
             note_art.remember(name, note_art.get_concept(match_data["resources"]["note_art_concept"]))
+        if match_data["resources"].get("tutorial"):
+            tutorials.remember(name, match_data["resources"]["tutorial"])
         lineup = match_data["resources"].get("football_lineup")
         if lineup:
             football_data.remember(name, anim_cfg["name"], lineup["pack"], match_data["date"])

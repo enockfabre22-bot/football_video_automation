@@ -1,0 +1,89 @@
+{
+  "name": "tutorial_long",
+  "enabled": true,
+  "accounts": [
+    "youtube_piano"
+  ],
+  "requires_match_data": false,
+  "exclude_from_random": true,
+  "inputs": [
+    "tutorial"
+  ],
+  "tutorial": {
+    "modes": {
+      "song": 7,
+      "medley": 3
+    },
+    "repeat_days": 365,
+    "song_gap_days": 12,
+    "season_share": 0.75
+  },
+  "min_free_disk_gb": 3,
+  "metadata": {
+    "titles": [
+      "{tu_title}"
+    ],
+    "descriptions": [
+      "{tu_description}\n\n🔔 Subscribe for a new easy piano tutorial every week!"
+    ],
+    "hashtags": [
+      "#{tu_tag1}",
+      "#{tu_tag2}",
+      "#{tu_tag3}",
+      "#{tu_tag4}"
+    ],
+    "youtube_tags": [
+      "{tu_kw1}",
+      "{tu_kw2}",
+      "{tu_kw3}",
+      "{tu_kw4}",
+      "{tu_kw5}",
+      "{tu_kw6}",
+      "{tu_kw7}",
+      "{tu_kw8}",
+      "{tu_kw9}",
+      "{tu_kw10}",
+      "{tu_kw11}",
+      "{tu_kw12}",
+      "easy piano tutorial",
+      "piano tutorial",
+      "easy piano",
+      "piano tutorial for beginners",
+      "beginner piano",
+      "easy piano songs",
+      "how to play piano",
+      "slow piano tutorial",
+      "piano notes",
+      "learn piano",
+      "synthesia",
+      "piano lesson"
+    ]
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation tutoriel (arrangement facile, décor, piano)",
+      "script": "engines/piano/tutorial_prepare.py",
+      "args": []
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib (tutoriel)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/piano/scene",
+      "seed": "random",
+      "video_from": "piano/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Assemblage vidéo + piano + miniature",
+      "script": "engines/piano/finalize.py",
+      "args": [
+        "--thumbnail"
+      ]
+    }
+  ]
+}

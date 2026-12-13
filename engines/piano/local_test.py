@@ -6,6 +6,7 @@ Usage (depuis la racine du projet) :
     python engines/piano/local_test.py [--midi "assets/library/pop/Adele - Skyfall.mid"]
         [--format portrait|landscape] [--max-seconds 58] [--excerpt auto|full] [--names artist_title]
     python engines/piano/local_test.py --concept xmas_tree [--frames 0,300,900]   # style note art
+    python engines/piano/local_test.py --mode code|hands|levels|guess|song|medley --song "Last Christmas"   # tutoriels
 
 Résultat : output/tests/piano_<horodatage>/ (vidéo finale, miniature, fichiers intermédiaires).
 """
@@ -44,11 +45,16 @@ def main():
     ap.add_argument("--scale", type=float, default=1.0, help="2 = rendu 4K d'une vidéo 1920x1080")
     ap.add_argument("--lead", default=None, help="secondes avant la 1re note (défaut : selon le style)")
     ap.add_argument("--concept", help="style note art : id d'un concept de data/note_art/concepts/")
+    ap.add_argument("--mode", default="song", help="style tutorial : song|medley|code|hands|levels|guess (medley : --midi a;b;c)")
+    ap.add_argument("--song", help="style tutorial : choix comme en production (partie du nom, ou \"\" = tirage)")
+    ap.add_argument("--theme", help="style tutorial : décor (engines/piano/tutorial_themes.py)")
+    ap.add_argument("--start", help="style tutorial : début du passage dans le MIDI (s)")
     ap.add_argument("--frames", help="aperçu rapide : numéros d'images à exporter en PNG (ex. 0,300,900)")
     a = ap.parse_args()
 
     portrait = a.format == "portrait"
-    midi = Path(a.midi) if a.midi else random.choice(list((BASE_DIR / "assets" / "library").rglob("*.mid")))
+    midis = [Path(m) for m in a.midi.split(";")] if a.midi else []
+    midi = midis[0] if midis else random.choice(list((BASE_DIR / "assets" / "library").rglob("*.mid")))
     bg_dir = BASE_DIR / "assets" / ("jpg_portrait" if portrait else "jpg")
     bg = Path(a.bg) if a.bg else random.choice(list(bg_dir.glob("*.jpg")))
     names = a.names or "artist_title"          # bibliothèque : "Artiste - Titre"
@@ -63,12 +69,27 @@ def main():
         "work_dir": str(work),
         "output_video": str(work / "video.mp4"),
     }
+    if len(midis) > 1:
+        job["resources"]["tutorial"] = {"songs": [{"file": str(m.resolve())} for m in midis]}
+    if a.song is not None:
+        sys.path.insert(0, str(BASE_DIR / "app"))
+        import tutorials
+        spec = tutorials.choose("test", {"modes": {a.mode: 1}}, mode=a.mode, song=a.song or None)
+        if not spec:
+            sys.exit("Chanson introuvable ou inadaptée à ce format (python scripts/tutorials.py list)")
+        texts = tutorials.texts(spec)
+        a.style, job["resources"]["tutorial"] = "tutorial", spec
+        job["metadata"].update(title=texts["tu_title"], description=texts["tu_description"])
+        print(f"TITRE : {texts['tu_title']}\n{texts['tu_description']}\nCLÉS : {texts}")
     job_file = work / "job.json"
     job_file.write_text(json.dumps(job, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"MIDI : {midi.name}\nFond : {bg.name}\nDossier : {work}")
 
     py = sys.executable
-    if a.concept:
+    if a.style == "tutorial":
+        run([py, ENGINE / "tutorial_prepare.py", job_file, "--mode", a.mode]
+            + (["--start", a.start] if a.start else []) + (["--theme", a.theme] if a.theme else []))
+    elif a.concept:
         run([py, ENGINE / "noteart_prepare.py", job_file, "--concept", a.concept])
     else:
         run([py, ENGINE / "prepare.py", job_file, "--format", a.format, "--max-seconds", a.max_seconds,

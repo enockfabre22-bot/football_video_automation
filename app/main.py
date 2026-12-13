@@ -12,6 +12,7 @@ import midi_library
 import football_data
 import football_fixtures
 import note_art
+import tutorials
 import time
 import os
 
@@ -91,9 +92,15 @@ def resolve_ai_animation(anim_config, slot, account_name, anim_mgr, ai_stock):
 
 def resolve_note_art(anim_config, slot, account_name, anim_mgr):
     """
-    Note art sans concept disponible (bibliothèque épuisée) : animation de secours du créneau ('fallback_animation'),
-    sinon aucune. Les autres animations sont renvoyées telles quelles.
+    Note art ou tutoriel sans contenu disponible (bibliothèque épuisée) : animation de secours du créneau
+    ('fallback_animation'), sinon aucune. Les autres animations sont renvoyées telles quelles.
     """
+    if "tutorial" in anim_config.get("inputs", []):
+        if tutorials.choose(account_name, anim_config.get("tutorial", {})):
+            return anim_config
+        fallback = slot.get("fallback_animation")
+        print(f"  -> [TUTORIEL] Plus aucune chanson disponible pour '{anim_config['name']}'. Secours : {fallback or 'aucun'}")
+        return anim_mgr.select_animation(account_name, strategy="fixed", target_animation=fallback) if fallback else None
     if "note_art" not in anim_config.get("inputs", []):
         return anim_config
     if note_art.choose_concept(account_name, anim_config.get("note_art", {})):
@@ -345,6 +352,13 @@ def prepare_daily_videos(account_name="tiktok_main"):
                     print("[ERREUR] Aucun concept note art disponible pour ce créneau.")
                     continue
 
+            # --- TUTORIEL FACILE (chanson, format et décor : data/tutorials/songs.json, voir app/tutorials.py) ---
+            if "tutorial" in inputs:
+                extra_meta = tutorials.pick_for_job(account_name, anim_config, match_data)
+                if not extra_meta:
+                    print("[ERREUR] Aucune chanson disponible pour un tutoriel dans ce créneau.")
+                    continue
+
             # --- BIBLIOTHÈQUE MIDI (assets/library, voir app/midi_library.py) ---
             # Morceau choisi par catégorie et notoriété, sans répétition récente sur ce compte.
             if "library" in inputs:
@@ -381,6 +395,7 @@ def prepare_daily_videos(account_name="tiktok_main"):
         if job_mgr.is_match_already_completed(date_str, home, away, account_name):
             print(f"[SKIP] La tâche '{home}_VS_{away}' a déjà été complétée sur '{account_name}'. Ignorée.")
             note_art.release(account_name, match_data["resources"].get("note_art_concept"))
+            tutorials.release(account_name, match_data["resources"].get("tutorial"))
             continue
 
         job = job_mgr.find_existing_pending_job(date_str, home, away, account_name)
@@ -401,6 +416,10 @@ def prepare_daily_videos(account_name="tiktok_main"):
             note_art.release(account_name, match_data["resources"].pop("note_art_concept", None))
             if old_concept:
                 match_data["resources"]["note_art_concept"] = old_concept
+            old_tutorial = tutorials.spec_of(job)
+            tutorials.release(account_name, match_data["resources"].pop("tutorial", None))
+            if old_tutorial:
+                match_data["resources"]["tutorial"] = old_tutorial
             old_lineup = ((job.get("match") or {}).get("resources") or {}).get("football_lineup")
             if old_lineup:
                 match_data["resources"]["football_lineup"] = old_lineup
@@ -466,6 +485,7 @@ def prepare_daily_videos(account_name="tiktok_main"):
                 job_mgr.update_status(job_id, "FAILED", error="Échec lors de la génération de la vidéo")
                 print(f"[JOB FAILED] Le job {job_id} a été déplacé dans jobs/failed/")
                 note_art.release(account_name, match_data["resources"].get("note_art_concept"), failed=True)
+                tutorials.release(account_name, match_data["resources"].get("tutorial"), failed=True)
                 if is_ai:
                     ai_stock.release(anim_config["name"], job_id, reason="échec de livraison de la vidéo")
             
@@ -541,6 +561,7 @@ def publish_scheduled_job(job, account_name="tiktok_main"):
         job_mgr.update_status(job_id, "FAILED", error="Échec lors de la publication sur la plateforme")
         print(f"❌ [JOB FAILED] Échec de publication. Job déplacé dans jobs/failed/")
         note_art.release(account_name, note_art.concept_of(job))       # le concept pourra resservir
+        tutorials.release(account_name, tutorials.spec_of(job))
 
     # 2. NETTOYAGE GARANTI (S'exécute dans TOUS LES CAS : Succès ou Échec)
     if os.path.exists(video_path):
@@ -566,6 +587,7 @@ def discard_job(job, reason):
     job_mgr.update_status(job_id, "FAILED", error=reason)
     print(f"❌ [JOB FAILED] {job_id} : {reason}")
     note_art.release(job.get("account"), note_art.concept_of(job))     # concept jamais publié : de nouveau disponible
+    tutorials.release(job.get("account"), tutorials.spec_of(job))
 
     ai_anim = (job.get("metadata") or {}).get("ai_animation")
     if ai_anim:

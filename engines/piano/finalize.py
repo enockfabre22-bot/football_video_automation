@@ -39,6 +39,11 @@ def mux(video, audio, work):
 
 def thumbnail(video, work, meta):
     raw = work / "piano" / "thumb_raw.png"
+    if meta.get("tutorial_thumb") and raw.exists():          # tutoriel facile : touches géantes + titre
+        import tutorial_thumb
+        tutorial_thumb.finish(raw, meta, work / "thumbnail_source.jpg")
+        log("Miniature générée (tutoriel : EASY + titre)")
+        return
     if meta.get("thumb_text") and raw.exists():              # note art 16:9 : image rendue par la scène, piano bien visible
         import noteart_thumb
         noteart_thumb.finish(raw, meta["thumb_text"], work / "thumbnail_source.jpg")

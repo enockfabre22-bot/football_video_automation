@@ -1,0 +1,20 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Guess the Flag on Piano 🏁 Before It's Clear",
+  "description": "A few coloured notes. One country.",
+  "question": "Did you get number 4?",
+  "hashtags": ["guesstheflag", "flagquiz"],
+  "tags": ["guess the flag", "guess the flag quiz", "guess the flag challenge", "flag quiz", "guess the country", "geography quiz"],
+  "header": ["GUESS THE FLAG", "BEFORE THE 1"],
+  "music": "yankee_doodle",
+  "questions": [
+    "mosaic:flag:ca ; CANADA",
+    "mosaic:flag:kr ; SOUTH KOREA",
+    "mosaic:flag:br ; BRAZIL",
+    "mosaic:flag:np ; NEPAL",
+    "mosaic:flag:za ; SOUTH AFRICA"
+  ],
+  "finale": {"picture": "🌍", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🌍⭐"}
+}

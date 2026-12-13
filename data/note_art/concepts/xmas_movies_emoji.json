@@ -1,0 +1,21 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Guess the Christmas Movie by Emoji 🎬🎄 on Piano",
+  "description": "Three emojis, three seconds, one movie.",
+  "question": "Which one did you miss?",
+  "hashtags": ["christmas", "emojiquiz"],
+  "tags": ["guess the christmas movie by emoji", "guess the christmas movie", "christmas movie emoji quiz", "christmas emoji quiz", "christmas quiz", "christmas piano"],
+  "header": ["GUESS THE XMAS MOVIE", "FROM EMOJIS"],
+  "music": "deck_the_halls",
+  "questions": [
+    "🏠 👦 😱 ; HOME ALONE",
+    "🟢 😠 🎄 ; THE GRINCH",
+    "🚂 ❄️ 🔔 ; POLAR EXPRESS",
+    "🧝 🗽 🍝 ; ELF",
+    "🎃 💀 🎅 ; NIGHTMARE BEFORE CHRISTMAS"
+  ],
+  "finale": {"picture": "🎬", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🎬🍿🎄"}
+}

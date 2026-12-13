@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "love",
+  "title": "Evolution of 'I Love You' on Piano 💌 10,000 Years",
+  "description": "The technology changed. The message did not.",
+  "question": "How did you say it last time?",
+  "hashtags": ["iloveyou", "satisfying"],
+  "tags": ["evolution of love", "i love you", "history of communication", "evolution of communication", "love letters", "evolution of"],
+  "header": ["10,000 YEARS OF", "I LOVE YOU"],
+  "music": "swan_lake",
+  "cards": [
+    "✋ ; CAVE WALL ; 8000 BC",
+    "🔥 ; SMOKE SIGNAL ; 1000 BC",
+    "🕊️ ; PIGEON ; 500 BC",
+    "📜 ; POEM ; 1200",
+    "🌹 ; FLOWERS ; 1700",
+    "💌 ; LOVE LETTER ; 1850",
+    "☎️ ; PHONE CALL ; 1920",
+    "📼 ; MIXTAPE ; 1985",
+    "📟 ; PAGER ; 1994",
+    "💬 ; TEXT ; 2003",
+    "😘 ; EMOJI ; 2015",
+    "👀 ; SEEN 9:41 ; TODAY"
+  ],
+  "faces": ["😍", "🥰", "😊", "😚", "😘", "🥹", "😬"],
+  "finale": {"picture": "❤️", "text": ["SAME", "MESSAGE"], "trail": "❤️💌🌹"}
+}

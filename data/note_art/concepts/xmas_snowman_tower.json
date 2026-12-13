@@ -1,0 +1,25 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "The Tallest Snowman in the World on Piano ⛄",
+  "description": "One snowball. Then another one. I could not stop.",
+  "question": "How many snowballs before it falls?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["tallest snowman", "snowman", "building a snowman", "christmas piano", "christmas music", "winter"],
+  "header": ["THE TALLEST SNOWMAN", "IN THE WORLD"],
+  "music": "deck_the_halls",
+  "width": 62,
+  "bottom": "SNOW ; #e6f2ff ; ball ; 1",
+  "top": "SNOW ; #f4faff ; ball ; 1",
+  "layers": [
+    "SNOW ; #e6f2ff ; ball ; 1",
+    "SCARF ; #ec3040 ; wavy ; 0.5",
+    "SNOW ; #dcecff ; ball ; 1",
+    "SCARF ; #30a860 ; wavy ; 0.5"
+  ],
+  "label": {"from": 1, "to": 100, "suffix": " FEET"},
+  "faces": ["🙂", "😀", "😮", "😳", "🥶"],
+  "finale": {"picture": "⛄", "text": ["MERRY", "CHRISTMAS"], "trail": "❄️⛄🥕🧣"}
+}

@@ -1,0 +1,26 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "theme": "night",
+  "title": "Everything You Forgot After the Exam 📚 on Piano",
+  "description": "Six years of studying. One weekend of forgetting.",
+  "question": "What do you still remember?",
+  "hashtags": ["exam", "satisfying"],
+  "tags": ["after the exam", "exam", "student life", "school memes", "stacking", "relatable"],
+  "header": ["EVERYTHING I LEARNED", "BEFORE THE EXAM"],
+  "music": "turkish_march",
+  "bottom": "BOOK ; #3c64c8 ; flat ; 1",
+  "top": "NOTE ; #ffe678 ; flat ; 1",
+  "layers": [
+    "MATH ; #e04646 ; flat",
+    "PAGES ; #f4eedc ; flat",
+    "HISTORY ; #2f9c62 ; flat",
+    "PAGES ; #f4eedc ; flat",
+    "SCIENCE ; #8a50dc ; flat",
+    "PAGES ; #f4eedc ; flat"
+  ],
+  "label": {"from": 1, "to": 999, "suffix": " PAGES"},
+  "faces": ["🤓", "😐", "😵", "😭", "🤯"],
+  "steps": 32,
+  "finale": {"picture": "🤷", "text": ["GONE."], "trail": "📚✏️💤"}
+}

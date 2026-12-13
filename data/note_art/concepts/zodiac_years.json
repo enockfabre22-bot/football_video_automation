@@ -1,0 +1,32 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["01-24", "02-12"],
+  "until": "2027-03-01",
+  "theme": "gold",
+  "title": "Chinese Zodiac 2027 on Piano 🐐 Which Animal Are You?",
+  "description": "Find your birth year. The Goat is next.",
+  "question": "Which animal are you?",
+  "hashtags": ["chinesenewyear", "satisfying"],
+  "tags": ["chinese zodiac", "chinese zodiac 2027", "chinese new year 2027", "lunar new year 2027", "year of the goat", "what is my chinese zodiac"],
+  "header": ["WHICH ANIMAL", "ARE YOU?"],
+  "music": "can_can",
+  "step": 3,
+  "bpm": [150, 205],
+  "cards": [
+    "🐀 ; RAT ; 1996 2008",
+    "🐂 ; OX ; 1997 2009",
+    "🐅 ; TIGER ; 1998 2010",
+    "🐇 ; RABBIT ; 1999 2011",
+    "🐉 ; DRAGON ; 2000 2012",
+    "🐍 ; SNAKE ; 2001 2013",
+    "🐎 ; HORSE ; 2002 2014",
+    "🐐 ; GOAT ; 2003 2015",
+    "🐒 ; MONKEY ; 2004 2016",
+    "🐓 ; ROOSTER ; 2005 2017",
+    "🐕 ; DOG ; 2006 2018",
+    "🐖 ; PIG ; 2007 2019"
+  ],
+  "faces": ["🤔", "😀", "😃", "😮", "🤩", "🥳"],
+  "finale": {"picture": "🐐", "text": ["2027: YEAR", "OF THE GOAT"], "trail": "🧧🏮🐐"}
+}

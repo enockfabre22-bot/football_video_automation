@@ -4,6 +4,7 @@ Rend une animation SANS la publier, pour la tester (n'importe quelle animation, 
 Usage (depuis la racine du projet) :
     python scripts/test_animation.py <nom_animation> [fichier.mid]
     python scripts/test_animation.py fb_duel ["real madrid" barcelona]   # animations foot
+    python scripts/test_animation.py note_art_short [cat_vs_dog]          # note art (concept imposé ou tiré)
 
 Les animations qui demandent des "inputs" (midi, jpg...) reçoivent un fichier tiré au hasard,
 comme en production ; un MIDI précis peut être imposé en 2e argument.
@@ -70,6 +71,12 @@ def main():
         lineup = football_data.choose_lineup("test", cfg)
         match_data["resources"]["football_lineup"] = lineup
         print(f"Équipes : {lineup['competition']} ({lineup['count']})")
+    if "note_art" in inputs:
+        import note_art
+        texts = note_art.pick_for_job("test", cfg, match_data, concept_id=sys.argv[2] if len(sys.argv) > 2 else None, keep=False)
+        if not texts:
+            sys.exit("[ERREUR] Aucun concept note art disponible (ou id inconnu).")
+        print(f"Concept : {match_data['resources']['note_art_concept']} — {texts['na_title']}")
     if cfg.get("requires_match_data"):
         import football_data
         h = football_data.team_info(sys.argv[2] if len(sys.argv) > 2 else "paris saint germain")

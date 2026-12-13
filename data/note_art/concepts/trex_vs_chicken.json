@@ -1,0 +1,23 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "fire",
+  "priority": 2,
+  "title": "T-Rex vs Chicken 🦖🐔 The Winner Is Shocking on Piano",
+  "description": "They are actually related. And one of them is doing much better.",
+  "question": "Did you see that coming?",
+  "hashtags": ["trex", "satisfying"],
+  "tags": ["t-rex vs chicken", "t-rex vs", "dinosaur", "dinosaur facts", "who would win", "comparison"],
+  "header": ["T-REX vs CHICKEN", "WAIT FOR IT"],
+  "music": "symphony_5",
+  "a": "🦖 ; T-REX",
+  "b": "🐔 ; CHICKEN",
+  "rounds": [
+    "📏 ; SIZE ; 12 METERS ; 40 CM ; A",
+    "🦷 ; TEETH ; 60 ; ZERO ; A",
+    "🍳 ; BREAKFAST ; NOTHING ; EGGS! ; B",
+    "💓 ; STILL ALIVE ; NO... ; YES! ; B",
+    "🌍 ; POPULATION ; 0 ; 26 BILLION ; B"
+  ],
+  "finale": {"picture": "🐔", "text": ["SMALL BUT", "UNDEFEATED"], "trail": "🐔🥚🦖"}
+}

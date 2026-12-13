@@ -1,0 +1,18 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "season": ["12-26", "12-31"],
+  "theme": "gold",
+  "title": "New Year's Eve: 80 Glasses Before Midnight 🥂 on Piano",
+  "description": "The party starts in one minute and nobody has a drink.",
+  "question": "Where are you celebrating this year?",
+  "hashtags": ["newyear", "satisfying"],
+  "tags": ["new year's eve", "happy new year 2027", "new year party", "new year countdown 2027", "new year music", "piano story"],
+  "header": ["80 GLASSES TO FILL", "1 MINUTE LEFT!"],
+  "music": "william_tell",
+  "count": 80,
+  "icon": "🥂",
+  "hero": "🤵",
+  "obstacle": "🧊",
+  "finale": {"picture": "🥂", "text": ["HAPPY", "NEW YEAR!"], "trail": "🥂🍾🎉"}
+}

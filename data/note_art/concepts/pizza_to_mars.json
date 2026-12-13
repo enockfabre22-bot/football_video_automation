@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "space",
+  "title": "I Ordered Pizza on Mars 🍕🪐 on Piano",
+  "description": "Delivery time may vary.",
+  "question": "Would you still tip the driver?",
+  "hashtags": ["mars", "satisfying"],
+  "tags": ["pizza on mars", "mars", "pizza delivery", "space", "funny space", "piano story"],
+  "header": ["PIZZA DELIVERY", "TO MARS"],
+  "music": "can_can",
+  "cards": [
+    "📱 ; ORDER PLACED ; 7:00 PM",
+    "🍕 ; IN THE OVEN ; 7:10 PM",
+    "🛵 ; ON THE ROAD ; 7:25 PM",
+    "🚦 ; RED LIGHT ; 7:30 PM",
+    "🚀 ; TAKE OFF ; 8:00 PM",
+    "🛰️ ; WRONG TURN ; 8:08 PM",
+    "🌕 ; FUEL STOP ; DAY 3",
+    "☄️ ; DODGE! ; DAY 60",
+    "👽 ; WANTS A SLICE ; DAY 120",
+    "🌌 ; STILL FLYING ; DAY 180",
+    "🔴 ; MARS! ; DAY 210",
+    "🔔 ; DING DONG ; DAY 211"
+  ],
+  "faces": ["😋", "😃", "🙂", "😬", "😮", "🤔", "😴", "🥳"],
+  "finale": {"picture": "🍕 🥶", "text": ["IT'S COLD", "NOW"], "trail": "🍕🚀👽"}
+}

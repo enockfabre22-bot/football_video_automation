@@ -1,0 +1,16 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "theme": "gold",
+  "title": "$1 a Day Until $1,000,000 on Piano 💸",
+  "description": "It only takes 2,738 years. Be patient.",
+  "question": "What would you do with a million?",
+  "hashtags": ["millionaire", "satisfying"],
+  "tags": ["1 million dollars", "1 dollar a day", "millionaire", "saving money", "money counter", "0 to 1 million"],
+  "header": ["$1 A DAY TO", "$1,000,000"],
+  "music": "entertainer",
+  "label": {"from": 1, "to": 1000000, "prefix": "$"},
+  "center": {"type": "fill", "emoji": "💰"},
+  "faces": ["😀", "🙂", "😐", "🥱", "😴", "👴", "👻", "💀"],
+  "finale": {"picture": "💀", "text": ["2,738 YEARS", "LATER"], "trail": "💰💸💎"}
+}

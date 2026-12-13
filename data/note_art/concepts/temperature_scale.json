@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "fire",
+  "title": "Temperature Comparison on Piano 🥶🔥 Coldest → Hottest",
+  "description": "Absolute zero at the bottom, the core of the Sun at the top.",
+  "question": "Where is your city today?",
+  "hashtags": ["temperature", "satisfying"],
+  "tags": ["temperature comparison", "coldest to hottest", "hottest thing in the universe", "coldest place on earth", "absolute zero", "comparison"],
+  "header": ["COLDEST TO HOTTEST", "−273 TO 15 MILLION"],
+  "music": "mountain_king",
+  "faces": ["🥶", "🥶", "😬", "🙂", "🥵", "🥵", "🤯"],
+  "cards": [
+    "🧊 ; ABSOLUTE ZERO ; −273°C",
+    "🌌 ; DEEP SPACE ; −270°C",
+    "🐧 ; ANTARCTICA ; −89°C",
+    "❄️ ; ICE ; 0°C",
+    "🧍 ; YOU ; 37°C",
+    "🏜️ ; DEATH VALLEY ; 56°C",
+    "🫖 ; BOILING ; 100°C",
+    "🍕 ; PIZZA OVEN ; 450°C",
+    "🌋 ; LAVA ; 1,200°C",
+    "☀️ ; SUN SURFACE ; 5,500°C",
+    "⚡ ; LIGHTNING ; 30,000°C",
+    "💥 ; SUN CORE ; 15M °C"
+  ],
+  "finale": {"picture": "☀️", "text": ["WEAR", "SUNSCREEN"], "trail": "🔥☀️❄️"}
+}

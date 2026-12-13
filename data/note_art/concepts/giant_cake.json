@@ -1,0 +1,19 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "theme": "candy",
+  "title": "120 Layer Birthday Cake on Piano 🎂",
+  "description": "Sponge, cream, strawberry, chocolate. Who is going to blow the candles?",
+  "question": "How old would you need to be for this cake?",
+  "hashtags": ["birthday", "satisfying"],
+  "tags": ["birthday cake", "120 layers", "happy birthday piano", "giant cake", "happy birthday song", "satisfying food"],
+  "header": ["THE BIRTHDAY CAKE", "THAT NEVER ENDS"],
+  "music": "happy_birthday",
+  "bottom": "PLATE ; #dfe6f2 ; base ; 0.5",
+  "top": "CREAM ; #fff4f8 ; dome #ff5078 ; 1.5",
+  "layers": ["SPONGE ; #f2c878 ; flat", "CREAM ; #fff4f8 ; drip", "SPONGE ; #7a4424 ; flat", "JAM ; #ff4b78 ; drip"],
+  "label": {"from": 1, "to": 120, "suffix": " FLOORS"},
+  "faces": ["🙂", "😋", "😍", "😮", "🤯"],
+  "steps": 32,
+  "finale": {"picture": "🎂", "text": ["MAKE", "A WISH!"], "trail": "🎂🕯️🍓"}
+}

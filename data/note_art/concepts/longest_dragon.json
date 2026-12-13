@@ -1,0 +1,17 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "season": ["01-24", "02-12"],
+  "theme": "gold",
+  "title": "Longest Dragon Dance on Piano 🐉🧧 Lunar New Year 2027",
+  "description": "Nobody knows who is holding the tail.",
+  "question": "Have you ever seen a real dragon dance?",
+  "hashtags": ["chinesenewyear", "satisfying"],
+  "tags": ["dragon dance", "lunar new year 2027", "chinese new year 2027", "chinese dragon", "chinese new year music", "longest dragon"],
+  "header": ["THE LONGEST", "DRAGON DANCE"],
+  "music": "william_tell",
+  "body": {"colors": ["#e8283a", "#ffcc3c", "#e8283a", "#ff8c28"], "width": 32, "amp": 20, "wave": 3, "stripe": 10},
+  "label": {"from": 1, "to": 888, "suffix": " METERS"},
+  "stickers": ["🏮", "🧧", "🧨", "🥁", "🥮", "🏮"],
+  "finale": {"picture": "🐲", "text": ["HAPPY", "LUNAR NEW YEAR"], "trail": "🐲🧧🏮"}
+}

@@ -1,0 +1,21 @@
+{
+  "mechanic": "tour",
+  "format": "long",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "published": "2026-12-13",
+  "title": "Will Santa Visit YOUR Country? 🎅🌍 (Piano Note Art)",
+  "description": "Santa has one night and 144 stops, from New Zealand to the United States.",
+  "question": "Where are you from? Did Santa come to your country?",
+  "hashtags": ["christmas", "countries"],
+  "tags": ["christmas piano", "santa around the world", "flags", "flags of the world", "countries"],
+  "header": ["WILL SANTA VISIT", "YOUR COUNTRY?"],
+  "music": ["jingle_bells", "deck_the_halls", "god_rest_ye", "can_can", "jingle_bells"],
+  "badge": "144 STOPS · 1 NIGHT",
+  "stops": "countries",
+  "hero": "santa",
+  "faces": ["🙂", "😄", "🥶", "😎", "😰", "🤪"],
+  "inserts": ["60 ; 🌨️ ; SNOWSTORM! ; storm", "76 ; 🚀 ; TURBO MODE!", "108 ; 🌅 ; SUNRISE SOON!"],
+  "thumb": {"text": "YOUR COUNTRY?", "center": "santa:😱", "left": ["flag:us", "flag:br"], "right": ["flag:mx", "flag:fr"]},
+  "finale": {"picture": "santa:🤩", "text": ["MERRY CHRISTMAS", "WHERE ARE YOU FROM?"], "trail": "🎁⭐🔔🎄"}
+}

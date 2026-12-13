@@ -1,0 +1,17 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "Love Meter 0% → 100% on Piano ❤️ Send This to Someone",
+  "description": "Send this to someone and say nothing.",
+  "question": "Who did you think of?",
+  "hashtags": ["valentinesday", "satisfying"],
+  "tags": ["love meter", "love test", "valentine's day", "valentine's day piano", "how much do you love me", "0 to 100"],
+  "header": ["HOW MUCH DO", "YOU LOVE THEM?"],
+  "music": "bridal_chorus",
+  "label": "percent",
+  "center": {"type": "fill", "emoji": "❤️"},
+  "faces": ["😐", "🙂", "😊", "😌", "😚", "🥰", "😘", "😍"],
+  "finale": {"picture": "😍", "text": ["SEND IT", "TO THEM"], "trail": "❤️💋💌"}
+}

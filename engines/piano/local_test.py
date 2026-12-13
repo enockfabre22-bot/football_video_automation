@@ -5,6 +5,7 @@ local_test.py — Teste le moteur piano en local, SANS Docker ni publication
 Usage (depuis la racine du projet) :
     python engines/piano/local_test.py [--midi "assets/library/pop/Adele - Skyfall.mid"]
         [--format portrait|landscape] [--max-seconds 58] [--excerpt auto|full] [--names artist_title]
+    python engines/piano/local_test.py --concept xmas_tree [--frames 0,300,900]   # style note art
 
 Résultat : output/tests/piano_<horodatage>/ (vidéo finale, miniature, fichiers intermédiaires).
 """
@@ -42,6 +43,8 @@ def main():
     ap.add_argument("--style", default="falling")
     ap.add_argument("--scale", type=float, default=1.0, help="2 = rendu 4K d'une vidéo 1920x1080")
     ap.add_argument("--lead", default=None, help="secondes avant la 1re note (défaut : selon le style)")
+    ap.add_argument("--concept", help="style note art : id d'un concept de data/note_art/concepts/")
+    ap.add_argument("--frames", help="aperçu rapide : numéros d'images à exporter en PNG (ex. 0,300,900)")
     a = ap.parse_args()
 
     portrait = a.format == "portrait"
@@ -65,9 +68,12 @@ def main():
     print(f"MIDI : {midi.name}\nFond : {bg.name}\nDossier : {work}")
 
     py = sys.executable
-    run([py, ENGINE / "prepare.py", job_file, "--format", a.format, "--max-seconds", a.max_seconds,
-         "--excerpt", a.excerpt, "--names", names, "--style", a.style]
-        + (["--lead", a.lead] if a.lead else []))
+    if a.concept:
+        run([py, ENGINE / "noteart_prepare.py", job_file, "--concept", a.concept])
+    else:
+        run([py, ENGINE / "prepare.py", job_file, "--format", a.format, "--max-seconds", a.max_seconds,
+             "--excerpt", a.excerpt, "--names", names, "--style", a.style]
+            + (["--lead", a.lead] if a.lead else []))
 
     exe = work / ("anim.exe" if os.name == "nt" else "anim")
     libs = ["-lraylib", "-lopengl32", "-lgdi32", "-lwinmm"] if os.name == "nt" else \
@@ -79,14 +85,19 @@ def main():
     out_dir = work / "sandbox_out"
     out_dir.mkdir()
     cfg = {
-        "mode": "final", "render_width": int(video["width"] * a.scale), "render_height": int(video["height"] * a.scale),
+        "mode": "preview" if a.frames else "final", "render_width": int(video["width"] * a.scale), "render_height": int(video["height"] * a.scale),
         "logical_width": video["width"], "logical_height": video["height"], "fps": video["fps"],
         "duration": video["duration_s"], "seed": 42, "crf": 18,
         "out_dir": out_dir.as_posix(), "sounds_dir": "",
     }
+    if a.frames:
+        cfg["capture_frames"] = a.frames
     (work / "sandbox_job.txt").write_text("".join(f"{k}={v}\n" for k, v in cfg.items()), encoding="utf-8")
     env = dict(os.environ, PIANO_DIR=(work / "piano").as_posix())
     run([exe, work / "sandbox_job.txt"], env=env)
+    if a.frames:
+        print(f"\n[OK] Images : {out_dir}")
+        return
     shutil.copy2(out_dir / "video.mp4", work / "video.mp4")
 
     run([py, ENGINE / "finalize.py", job_file, "--thumbnail"])

@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Animal Lifespan Comparison on Piano 🐢 1 Month → Immortal",
+  "description": "One animal on this list can, in theory, live forever.",
+  "question": "Which one shocked you?",
+  "hashtags": ["animals", "satisfying"],
+  "tags": ["animal lifespan comparison", "lifespan comparison", "how long do animals live", "immortal jellyfish", "animal comparison", "comparison"],
+  "header": ["WHO LIVES LONGEST?", "WAIT FOR THE LAST"],
+  "music": "swan_lake",
+  "cards": [
+    "🪰 ; HOUSEFLY ; 1 MONTH",
+    "🐁 ; MOUSE ; 2 YEARS",
+    "🐇 ; RABBIT ; 9 YEARS",
+    "🐕 ; DOG ; 13 YEARS",
+    "🐈 ; CAT ; 15 YEARS",
+    "🐎 ; HORSE ; 28 YEARS",
+    "🐘 ; ELEPHANT ; 65 YEARS",
+    "🧍 ; HUMAN ; 73 YEARS",
+    "🐢 ; TORTOISE ; 190 YEARS",
+    "🐋 ; BOWHEAD WHALE ; 200 YEARS",
+    "🦈 ; GREENLAND SHARK ; 400 YEARS",
+    "🌲 ; OLDEST TREE ; 4,800 YEARS",
+    "🪼 ; JELLYFISH ; FOREVER"
+  ],
+  "faces": ["😢", "😟", "🙂", "😊", "😮", "😲", "🤯"],
+  "finale": {"picture": "🪼", "text": ["IT NEVER", "GETS OLD"], "trail": "🪼🐢🐋"}
+}

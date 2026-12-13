@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "Summer vs Winter: Who Wins? ☀️❄️ on Piano",
+  "description": "Be careful. Families have been divided over this.",
+  "question": "Summer or winter?",
+  "hashtags": ["summer", "satisfying"],
+  "tags": ["summer vs winter", "summer or winter", "seasons", "this or that", "vivaldi spring piano", "comparison"],
+  "header": ["SUMMER vs WINTER", "PICK A SIDE"],
+  "music": "spring",
+  "a": "☀️ ; SUMMER",
+  "b": "❄️ ; WINTER",
+  "rounds": [
+    "🧳 ; HOLIDAYS ; BEACH ; SKI ; =",
+    "🥤 ; DRINKS ; ICED ; HOT CHOCO ; B",
+    "🦟 ; MOSQUITOS ; HUNDREDS ; ZERO ; B",
+    "🌅 ; DAYLIGHT ; 16 HOURS ; 8 HOURS ; A",
+    "🍦 ; DESSERT ; ICE CREAM ; SNOW? ; A"
+  ],
+  "finale": {"picture": "🌸", "text": ["SPRING WINS", "SURPRISE!"], "trail": "☀️❄️🌸"}
+}

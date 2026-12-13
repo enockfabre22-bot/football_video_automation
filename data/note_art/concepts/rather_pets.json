@@ -1,0 +1,24 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "theme": "forest",
+  "title": "Would You Rather: Pets Edition 🐶🐉 on Piano",
+  "description": "Pick one animal each round. Yes, the dragon is real. Trust me.",
+  "question": "Who is on your team?",
+  "hashtags": ["pets", "wouldyourather"],
+  "tags": ["would you rather pets edition", "would you rather", "this or that animals", "this or that", "dream pet", "pick one"],
+  "header": ["PICK YOUR PETS", "LEFT OR RIGHT?"],
+  "music": "spring",
+  "step": 3,
+  "pairs": [
+    "🐶 ; DOG | 🐱 ; CAT",
+    "🐰 ; RABBIT | 🐹 ; HAMSTER",
+    "🦜 ; PARROT | 🦉 ; OWL",
+    "🐢 ; TURTLE | 🐠 ; FISH",
+    "🐴 ; HORSE | 🐼 ; PANDA",
+    "🦊 ; FOX | 🐧 ; PENGUIN",
+    "🦁 ; LION | 🐺 ; WOLF",
+    "🐉 ; DRAGON | 🦄 ; UNICORN"
+  ],
+  "finale": {"picture": "🐾", "text": ["MEET", "THE TEAM"], "trail": "🐾❤️🦴"}
+}

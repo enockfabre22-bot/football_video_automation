@@ -1,0 +1,31 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "rise",
+  "priority": 2,
+  "title": "Deepest Ocean to the Moon on Piano 🌊🚀",
+  "description": "We start almost 11 km under the sea and never stop going up. Real depths, real altitudes.",
+  "question": "How far would you dare to go?",
+  "hashtags": ["ocean", "satisfying"],
+  "tags": ["deepest ocean", "how deep is the ocean", "ocean depth comparison", "earth to moon", "height comparison", "comparison"],
+  "header": ["FROM THE DEEPEST OCEAN", "TO THE MOON"],
+  "music": "mountain_king",
+  "faces": ["🥶", "😨", "😮", "😀", "😎", "🤯"],
+  "cards": [
+    "🦐 ; DEEP SHRIMP ; −10,900 M",
+    "🚢 ; TITANIC ; −3,800 M",
+    "🐋 ; SPERM WHALE ; −2,000 M",
+    "🐧 ; PENGUIN ; −560 M",
+    "🤿 ; DIVER ; −40 M",
+    "🏖️ ; BEACH ; 0 M",
+    "🗼 ; TOKYO TOWER ; 333 M",
+    "🪂 ; SKYDIVER ; 4,000 M",
+    "🏔️ ; EVEREST ; 8,849 M",
+    "✈️ ; PLANE ; 11,000 M",
+    "🎈 ; BALLOON ; 35 KM",
+    "🌌 ; AURORA ; 100 KM",
+    "🛰️ ; SPACE STATION ; 400 KM",
+    "🌕 ; MOON ; 384,400 KM"
+  ],
+  "finale": {"picture": "🌕", "text": ["WELCOME TO", "THE MOON"], "trail": "⭐🚀🛰️🪐"}
+}

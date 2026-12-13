@@ -1,0 +1,15 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "forest",
+  "priority": 2,
+  "title": "Guess the Animal on Piano 🐾 Before It Appears",
+  "description": "It starts as a few piano notes, then it gets clearer.",
+  "question": "How many did you get before the 1?",
+  "hashtags": ["guesstheanimal", "animalquiz"],
+  "tags": ["guess the animal", "guess the animal challenge", "animal quiz", "guess the animal by emoji", "hidden animal", "brain game"],
+  "header": ["GUESS THE ANIMAL", "BEFORE THE 1"],
+  "music": "turkish_march",
+  "questions": ["mosaic:🦊 ; FOX", "mosaic:🐼 ; PANDA", "mosaic:🦜 ; PARROT", "mosaic:🐙 ; OCTOPUS", "mosaic:🦓 ; ZEBRA"],
+  "finale": {"picture": "🦁", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🐾🌿"}
+}

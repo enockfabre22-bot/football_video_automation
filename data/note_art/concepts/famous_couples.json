@@ -1,0 +1,21 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "Guess the Famous Couple by Emoji 💑 on Piano",
+  "description": "Five love stories that everybody knows.",
+  "question": "Which couple is your favourite?",
+  "hashtags": ["valentinesday", "emojiquiz"],
+  "tags": ["guess the couple", "guess the couple by emoji", "famous couples", "emoji quiz", "valentine's day quiz", "guess the emoji"],
+  "header": ["GUESS THE COUPLE", "FROM EMOJIS"],
+  "music": "swan_lake",
+  "questions": [
+    "🧪 🗡️ 🌹 ; ROMEO AND JULIET",
+    "🚢 🧊 🎨 ; JACK AND ROSE",
+    "🌹 🏰 🦁 ; BEAUTY AND THE BEAST",
+    "🍎 🌳 🐍 ; ADAM AND EVE",
+    "🧞 🐒 👸 ; ALADDIN AND JASMINE"
+  ],
+  "finale": {"picture": "💘", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "💘🌹"}
+}

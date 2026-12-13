@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "fire",
+  "title": "Loudest Sounds Comparison on Piano 📢 (Mom Wins)",
+  "description": "From a falling leaf to a rocket launch. One sound is worse.",
+  "question": "What is the loudest thing you ever heard?",
+  "hashtags": ["comparison", "satisfying"],
+  "tags": ["loudest sound comparison", "loudest sound in the world", "decibel comparison", "loudest sounds", "comparison", "funny"],
+  "header": ["HOW LOUD IS IT?", "WAIT FOR THE END"],
+  "music": "symphony_5",
+  "cards": [
+    "🍃 ; FALLING LEAF ; 10 DB",
+    "🤫 ; WHISPER ; 30 DB",
+    "🗣️ ; TALKING ; 60 DB",
+    "🚗 ; TRAFFIC ; 80 DB",
+    "🏍️ ; MOTORCYCLE ; 95 DB",
+    "🎸 ; ROCK CONCERT ; 110 DB",
+    "🦁 ; LION ROAR ; 114 DB",
+    "🚨 ; SIREN ; 120 DB",
+    "✈️ ; JET ENGINE ; 140 DB",
+    "🚀 ; ROCKET ; 180 DB",
+    "📛 ; MOM SAYS YOUR FULL NAME ; 999 DB"
+  ],
+  "step": 3,
+  "bpm": [142, 205],
+  "faces": ["😌", "🙂", "😐", "😬", "😖", "🙉", "😱"],
+  "finale": {"picture": "🤱 📢", "text": ["COME HERE", "RIGHT NOW"], "trail": "📢🔊🎸"}
+}

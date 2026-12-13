@@ -1,0 +1,17 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "season": ["03-30", "04-01"],
+  "theme": "candy",
+  "title": "April Fools: FREE CAR at 100% 🚗 on Piano (Trust Me)",
+  "description": "This is definitely real. Keep watching.",
+  "question": "Did you believe it? Even a little?",
+  "hashtags": ["aprilfools", "satisfying"],
+  "tags": ["april fools", "april fools prank", "april 1st", "prank", "0 to 100", "loading bar"],
+  "header": ["FREE CAR LOADING", "TRUST ME"],
+  "music": "entertainer",
+  "label": "percent",
+  "center": {"type": "fill", "emoji": "🚗"},
+  "faces": ["🤔", "😯", "😀", "😃", "🤩", "🤩", "🤭", "🤣"],
+  "finale": {"picture": "🐟", "text": ["APRIL", "FOOLS!"], "trail": "🐟🤣🚗"}
+}

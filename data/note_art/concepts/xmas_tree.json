@@ -1,0 +1,17 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Christmas Tree 0% → 100% on Piano 🎄",
+  "description": "From a bare trunk to the star on top, one beat at a time.",
+  "question": "Is your tree ready yet?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["christmas tree", "o christmas tree piano", "christmas tree animation", "christmas piano", "christmas music", "0 to 100"],
+  "header": ["THE PERFECT TREE", "0% → 100%"],
+  "music": "o_christmas_tree",
+  "label": "percent",
+  "center": {"type": "tree"},
+  "faces": ["🥶", "😢", "😐", "🙂", "😀", "😄", "🤩", "🥳"],
+  "finale": {"picture": "tree", "text": ["MERRY", "CHRISTMAS"], "trail": "🎁⭐🔔🍬"}
+}

@@ -1,0 +1,23 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "theme": "sunrise",
+  "priority": 2,
+  "title": "100 Layer Burger on Piano 🍔",
+  "description": "Beef, cheese, salad, tomato. Repeat until it touches the clouds.",
+  "question": "How many layers could you eat?",
+  "hashtags": ["burger", "satisfying"],
+  "tags": ["100 layer burger", "100 layers", "tallest burger in the world", "giant burger", "food tower", "satisfying food"],
+  "header": ["THE TALLEST BURGER", "100 LAYERS"],
+  "music": "can_can",
+  "bottom": "BUN ; #e8a04c ; base ; 1",
+  "top": "BUN ; #f0a850 ; dome #fff0c8 ; 1",
+  "layers": [
+    "LETTUCE ; #50c83c ; wavy",
+    "BEEF ; #8c4a28 ; flat",
+    "CHEESE ; #ffc832 ; drip",
+    "TOMATO ; #f0402c ; flat"
+  ],
+  "label": {"from": 1, "to": 100, "suffix": " LAYERS"},
+  "finale": {"picture": "🍔", "text": ["WHO IS", "HUNGRY?"], "trail": "🍔🍟🥤"}
+}

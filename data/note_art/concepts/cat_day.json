@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "night",
+  "title": "A Day in the Life of a Cat 🐱 on Piano",
+  "description": "A very busy schedule. Every minute counts.",
+  "question": "Is your cat like this?",
+  "hashtags": ["cat", "satisfying"],
+  "tags": ["a day in the life of a cat", "cat life", "funny cat", "cat routine", "cat piano", "relatable"],
+  "header": ["A CAT'S SCHEDULE", "24 HOURS"],
+  "music": "swan_lake",
+  "cards": [
+    "😴 ; SLEEP ; 8:00 AM",
+    "🍽️ ; COMPLAIN ; 9:00 AM",
+    "😴 ; SLEEP ; 9:05 AM",
+    "🪟 ; JUDGE BIRDS ; 11:00 AM",
+    "😴 ; SLEEP ; 11:10 AM",
+    "📦 ; A BOX! ; 2:00 PM",
+    "😴 ; SLEEP IN BOX ; 2:01 PM",
+    "💻 ; HELP YOU WORK ; 4:00 PM",
+    "🥛 💥 ; GRAVITY TEST ; 6:00 PM",
+    "🍗 ; DINNER ; 7:00 PM",
+    "😴 ; SLEEP ; 7:30 PM",
+    "🏃 💨 ; RUN FOR NO REASON ; 3:00 AM"
+  ],
+  "faces": ["😺", "😾", "😸", "🙀", "😼", "😻"],
+  "finale": {"picture": "😼", "text": ["SEE YOU AT", "3:00 AM"], "trail": "🐾🐟📦"}
+}

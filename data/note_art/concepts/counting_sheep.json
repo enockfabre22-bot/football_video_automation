@@ -1,0 +1,16 @@
+{
+  "mechanic": "countdown",
+  "format": "short",
+  "theme": "night",
+  "title": "Counting Sheep on Piano 🐑😴 Can You Stay Awake?",
+  "description": "The piano slows down. So will you.",
+  "question": "Which number did you fall asleep at?",
+  "hashtags": ["sleep", "satisfying"],
+  "tags": ["counting sheep", "count sheep to sleep", "fall asleep", "lullaby piano", "sleep music", "twinkle twinkle little star piano"],
+  "header": ["COUNT THE SHEEP", "FALL ASLEEP"],
+  "music": "twinkle",
+  "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bpm": [170, 92],
+  "pics": ["🐑", "🐑", "🐑", "🐑", "🐺", "🐑", "🐑", "🐑", "🥱", "🐑", "💤", "😴"],
+  "finale": {"picture": "😴", "text": ["GOOD", "NIGHT..."], "trail": "🐑💤🌙"}
+}

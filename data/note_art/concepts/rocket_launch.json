@@ -1,0 +1,16 @@
+{
+  "mechanic": "countdown",
+  "format": "short",
+  "theme": "space",
+  "title": "Rocket Launch Countdown on Piano 🚀 10 → 1",
+  "description": "Everything is fine. Everything is fine. Everything is...",
+  "question": "Would you take this seat?",
+  "hashtags": ["rocket", "satisfying"],
+  "tags": ["rocket launch countdown", "rocket launch", "countdown 10 seconds", "10 second countdown", "space", "rocket"],
+  "header": ["LAUNCH IN 10", "IS EVERYTHING OK?"],
+  "music": "william_tell",
+  "from": 10,
+  "step": 3,
+  "pics": ["🙂", "🔧", "🧯", "🐿️", "📡", "⛽", "👀", "🔥", "💨", "😱"],
+  "finale": {"picture": "🚀", "text": ["WE HAVE", "LIFTOFF!"], "trail": "🚀⭐🌕"}
+}

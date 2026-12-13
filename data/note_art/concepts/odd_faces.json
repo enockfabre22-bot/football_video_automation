@@ -1,0 +1,14 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "theme": "candy",
+  "title": "Find the Odd Emoji Out on Piano 😀👀",
+  "description": "Look at the eyes. Then look again.",
+  "question": "Did you find the 4th one?",
+  "hashtags": ["emoji", "oddoneout"],
+  "tags": ["find the odd emoji out", "find the odd one out", "find the odd emoji", "odd one out emoji", "eye test", "brain test"],
+  "header": ["ONE SMILE", "IS DIFFERENT"],
+  "music": "turkish_march",
+  "puzzles": ["😀 😅", "😊 🙂", "😮 😲", "😆 😂", "😴 😪"],
+  "finale": {"picture": "🧐", "text": ["HOW MANY", "OUT OF 5?"], "trail": "😀😅😂"}
+}

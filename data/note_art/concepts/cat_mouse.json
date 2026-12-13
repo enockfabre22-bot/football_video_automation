@@ -1,0 +1,23 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "theme": "night",
+  "title": "Cat and Mouse Chase on Piano 🐱🐭 Will She Escape?",
+  "description": "A hungry cat, a fast mouse, and a lot of bad luck.",
+  "question": "Who were you cheering for?",
+  "hashtags": ["catandmouse", "satisfying"],
+  "tags": ["cat and mouse", "cat and mouse chase", "cat chasing mouse", "funny cat", "animal chase", "piano story"],
+  "header": ["WILL THE MOUSE", "ESCAPE THE CAT?"],
+  "music": "william_tell",
+  "hunter": "🐈",
+  "runner": "🐁",
+  "events": [
+    "3 ; 🍌 ; CAT SLIPS ; +",
+    "6 ; 🧱 ; DEAD END ; -",
+    "8 ; ⚡ ; CAT BOOST ; -",
+    "10 ; 🧶 ; YARN BALL! ; +",
+    "13 ; 🧀 ; CHEESE BREAK ; -",
+    "15 ; 💨 ; FULL SPEED ; +"
+  ],
+  "finale": {"picture": "🐭 🧀", "text": ["SHE ESCAPED!"], "trail": "🧀⭐"}
+}

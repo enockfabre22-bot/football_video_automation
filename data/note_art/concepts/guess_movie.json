@@ -1,0 +1,21 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "night",
+  "priority": 2,
+  "title": "Guess the Movie by Emoji 🎬 on Piano",
+  "description": "Five famous movies, fifteen emojis.",
+  "question": "Which movie should I do next?",
+  "hashtags": ["guessthemovie", "emojiquiz"],
+  "tags": ["guess the movie by emoji", "guess the movie", "emoji quiz movie", "movie quiz", "emoji quiz", "guess the emoji"],
+  "header": ["GUESS THE MOVIE", "FROM EMOJIS"],
+  "music": "william_tell",
+  "questions": [
+    "🧊 🚢 💔 ; TITANIC",
+    "🦁 👑 🌅 ; THE LION KING",
+    "🐠 🔍 🌊 ; FINDING NEMO",
+    "🦈 🏖️ 😱 ; JAWS",
+    "🧙 💍 🌋 ; THE LORD OF THE RINGS"
+  ],
+  "finale": {"picture": "🎬", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🎬🍿"}
+}

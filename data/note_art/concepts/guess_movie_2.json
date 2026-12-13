@@ -1,0 +1,14 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "fire",
+  "title": "Guess the Movie by Emoji #2 🍿 on Piano",
+  "description": "No hints. Only notes.",
+  "question": "Which one did you miss?",
+  "hashtags": ["guessthemovie", "emojiquiz"],
+  "tags": ["guess the movie by emoji", "guess the movie by emoji hard", "guess the movie", "emoji quiz movie", "movie quiz", "emoji quiz"],
+  "header": ["GUESS THE MOVIE", "ROUND 2"],
+  "music": "toreador",
+  "questions": ["🦖 🏝️ 🚙 ; JURASSIC PARK", "🏠 🎈 👴 ; UP", "🐀 🍲 🍷 ; RATATOUILLE", "🤠 🚀 🧸 ; TOY STORY", "👻 🚫 🚗 ; GHOSTBUSTERS"],
+  "finale": {"picture": "🍿", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🎬🍿"}
+}

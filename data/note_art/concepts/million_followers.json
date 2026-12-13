@@ -1,0 +1,16 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "theme": "candy",
+  "title": "1 → 1,000,000 Followers on Piano 📈",
+  "description": "The first one was mom.",
+  "question": "Who was your first follower?",
+  "hashtags": ["1million", "satisfying"],
+  "tags": ["1 million followers", "1 million subscribers", "0 to 1 million", "followers count", "sub count", "counting"],
+  "header": ["1 TO 1,000,000", "FOLLOWERS"],
+  "music": "ode_to_joy",
+  "label": {"from": 1, "to": 1000000},
+  "center": {"type": "fill", "emoji": "❤️"},
+  "faces": ["🥺", "🙂", "😊", "😀", "😃", "😮", "🤩", "🥳"],
+  "finale": {"picture": "🎉", "text": ["THANK YOU", "MOM"], "trail": "❤️🎉⭐"}
+}

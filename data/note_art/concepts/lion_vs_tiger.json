@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "gold",
+  "title": "Lion vs Tiger: Who Would Win? 🦁🐯 on Piano",
+  "description": "Five rounds decide who the king really is.",
+  "question": "Do you agree with the result?",
+  "hashtags": ["lionvstiger", "satisfying"],
+  "tags": ["lion vs tiger", "lion vs tiger who would win", "animal face off", "king of the jungle", "who would win", "comparison"],
+  "header": ["LION vs TIGER", "WHO IS THE KING?"],
+  "music": "william_tell",
+  "a": "🦁 ; LION",
+  "b": "🐯 ; TIGER",
+  "rounds": [
+    "⚖️ ; WEIGHT ; 190 KG ; 220 KG ; B",
+    "📢 ; ROAR HEARD AT ; 8 KM ; 3 KM ; A",
+    "🏊 ; SWIMMING ; NO THANKS ; LOVES IT ; B",
+    "🐾 ; TEAM ; A PRIDE ; ALONE ; A",
+    "💇 ; HAIRSTYLE ; EPIC MANE ; STRIPES ; A"
+  ],
+  "finale": {"picture": "🦁", "text": ["LONG LIVE", "THE KING"], "trail": "👑🦁🐯"}
+}

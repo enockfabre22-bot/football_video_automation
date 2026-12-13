@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "gold",
+  "priority": 2,
+  "title": "$1 vs $1,000,000,000: What Can You Buy? 💰 on Piano",
+  "description": "From a candy to a stadium. The last one is free.",
+  "question": "What would you buy first?",
+  "hashtags": ["money", "satisfying"],
+  "tags": ["1 dollar vs 1 billion dollars", "money comparison", "what can you buy", "rich vs poor", "billionaire", "comparison"],
+  "header": ["WHAT CAN IT BUY?", "$1 TO $1 BILLION"],
+  "music": "entertainer",
+  "cards": [
+    "🍬 ; CANDY ; $1",
+    "☕ ; COFFEE ; $5",
+    "🍕 ; PIZZA NIGHT ; $20",
+    "👟 ; SNEAKERS ; $100",
+    "📱 ; NEW PHONE ; $1,000",
+    "🏝️ ; DREAM TRIP ; $5,000",
+    "🚗 ; NEW CAR ; $40,000",
+    "🏠 ; HOUSE ; $400,000",
+    "🏰 ; CASTLE ; $5M",
+    "🛥️ ; YACHT ; $100M",
+    "🏟️ ; STADIUM ; $1 BILLION",
+    "❤️ ; LOVE ; $0"
+  ],
+  "faces": ["🙂", "😋", "😃", "😎", "🤩", "🤑", "🥰"],
+  "finale": {"picture": "❤️", "text": ["THE BEST ONE", "IS FREE"], "trail": "💰💎❤️"}
+}

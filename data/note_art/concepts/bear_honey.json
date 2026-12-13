@@ -1,0 +1,24 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "theme": "forest",
+  "title": "Bear vs Bee: The Honey Chase on Piano 🐻🐝",
+  "description": "He only wanted a taste.",
+  "question": "Did he deserve it?",
+  "hashtags": ["bear", "satisfying"],
+  "tags": ["bear vs bee", "bear and bee", "honey", "funny animals", "animal chase", "piano story"],
+  "header": ["NEVER STEAL HONEY", "FROM A BEE"],
+  "music": "can_can",
+  "hunter": "🐝",
+  "runner": "🐻",
+  "caught": true,
+  "events": [
+    "2 ; 🍯 ; GOT IT! ; +",
+    "5 ; 🌸 ; FLOWER BREAK ; +",
+    "8 ; 🪵 ; LOG! ; -",
+    "10 ; 🏞️ ; RIVER JUMP ; +",
+    "13 ; 🐝 ; CALLS FRIENDS ; -",
+    "15 ; 😱 ; DEAD END ; -"
+  ],
+  "finale": {"picture": "🐻 😵", "text": ["IT WAS", "WORTH IT"], "trail": "🍯🐝🌸"}
+}

@@ -1,0 +1,24 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "theme": "candy",
+  "title": "Would You Rather: Food Edition 🍕🍔 on Piano",
+  "description": "Eight impossible choices. No replay.",
+  "question": "Tell me your 8 choices!",
+  "hashtags": ["food", "wouldyourather"],
+  "tags": ["would you rather food edition", "would you rather", "this or that food", "this or that", "food challenge", "pick one"],
+  "header": ["KEEP ONLY ONE", "LEFT OR RIGHT?"],
+  "music": "entertainer",
+  "step": 3,
+  "pairs": [
+    "🍕 ; PIZZA | 🍔 ; BURGER",
+    "🍟 ; FRIES | 🍝 ; PASTA",
+    "🍦 ; ICE CREAM | 🍩 ; DONUT",
+    "🌮 ; TACO | 🍣 ; SUSHI",
+    "🍫 ; CHOCOLATE | 🍿 ; POPCORN",
+    "🥞 ; PANCAKES | 🧇 ; WAFFLES",
+    "🍓 ; STRAWBERRY | 🍉 ; WATERMELON",
+    "🍪 ; COOKIE | 🧁 ; CUPCAKE"
+  ],
+  "finale": {"picture": "🤔", "text": ["WHAT DID", "YOU KEEP?"], "trail": "🍕🍔🍩🍟"}
+}

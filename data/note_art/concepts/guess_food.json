@@ -1,0 +1,14 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "Guess the Food on Piano 🍕 Before It's Clear",
+  "description": "Blurry at first. Delicious at the end.",
+  "question": "Which one made you hungry?",
+  "hashtags": ["guessthefood", "foodquiz"],
+  "tags": ["guess the food", "guess the food challenge", "guess the food by emoji", "food quiz", "emoji quiz food", "brain game"],
+  "header": ["GUESS THE FOOD", "BEFORE THE 1"],
+  "music": "la_cucaracha",
+  "questions": ["mosaic:🍕 ; PIZZA", "mosaic:🍣 ; SUSHI", "mosaic:🥑 ; AVOCADO", "mosaic:🧁 ; CUPCAKE", "mosaic:🌮 ; TACO"],
+  "finale": {"picture": "🍽️", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🍕🍣🧁"}
+}

@@ -1,0 +1,17 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "theme": "forest",
+  "title": "1 Bee, 100 Flowers on Piano 🐝🌸 Can She Do It?",
+  "description": "That is one single trip for a bee. And all of it for a drop of honey.",
+  "question": "Did you know bees work this hard?",
+  "hashtags": ["bee", "satisfying"],
+  "tags": ["bee", "bee and flower", "honey bee", "how honey is made", "flowers", "piano story"],
+  "header": ["100 FLOWERS LEFT", "BEFORE SUNSET"],
+  "music": "spring",
+  "count": 100,
+  "icon": "🌸",
+  "hero": "🐝",
+  "obstacle": "🕷️",
+  "finale": {"picture": "🍯", "text": ["ONE DROP", "OF HONEY"], "trail": "🌸🍯🐝"}
+}

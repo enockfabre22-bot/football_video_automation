@@ -1,0 +1,17 @@
+{
+  "mechanic": "odd_one",
+  "format": "long",
+  "theme": "forest",
+  "title": "Find the Odd Emoji Out: 14 Levels on Piano 👀 HARD",
+  "description": "One intruder per grid. You have a few seconds, and it gets worse.",
+  "question": "Which level did you reach?",
+  "hashtags": ["braintest", "oddoneout"],
+  "tags": ["find the odd emoji out", "find the odd one out", "find the odd one out hard", "odd one out emoji", "spot the difference", "eye test", "brain test"],
+  "header": ["FIND THE INTRUDER", "14 LEVELS"],
+  "music": ["eine_kleine", "turkish_march", "symphony_5"],
+  "bpm": [112, 124],
+  "badge": "ONLY EAGLES FINISH",
+  "puzzles": ["🍎 🍌", "🐶 🐱", "🌹 🌻", "🍋 🍊", "🐰 🐭", "🚗 🚕", "🍅 🍎", "😀 😅", "🐊 🦎", "🌕 🌖", "🕐 🕑", "🌍 🌎", "💗 💖", "😊 🙂"],
+  "thumb": {"text": "FIND IT!", "center": "🧐", "left": ["🍎", "🍎"], "right": ["🍅", "🍎"]},
+  "finale": {"picture": "🦅", "text": ["WHICH LEVEL", "DID YOU REACH?"], "trail": "🦅👀⭐"}
+}

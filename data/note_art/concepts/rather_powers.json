@@ -1,0 +1,25 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "theme": "space",
+  "priority": 2,
+  "title": "Would You Rather: Superpowers ⚡ on Piano",
+  "description": "You get one per round. Choose fast.",
+  "question": "Which power did you keep at the end?",
+  "hashtags": ["superpower", "wouldyourather"],
+  "tags": ["would you rather superpowers", "would you rather", "choose your superpower", "this or that", "superpowers", "pick one"],
+  "header": ["PICK A SUPERPOWER", "LEFT OR RIGHT?"],
+  "music": "william_tell",
+  "step": 3,
+  "pairs": [
+    "🕊️ ; FLY | 👻 ; INVISIBLE",
+    "💪 ; STRENGTH | ⚡ ; SPEED",
+    "⏳ ; STOP TIME | 🔮 ; SEE FUTURE",
+    "🧠 ; READ MINDS | 🐾 ; TALK TO PETS",
+    "🔥 ; FIRE | 🧊 ; ICE",
+    "🌊 ; BREATHE WATER | 🪐 ; LIVE IN SPACE",
+    "💰 ; INFINITE MONEY | ❤️ ; NEVER SICK",
+    "🌀 ; TELEPORT | 🦎 ; SHAPESHIFT"
+  ],
+  "finale": {"picture": "🦸", "text": ["WHO DID", "YOU BECOME?"], "trail": "⚡🔥🧊🌀"}
+}

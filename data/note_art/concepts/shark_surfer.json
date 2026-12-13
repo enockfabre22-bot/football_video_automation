@@ -1,0 +1,23 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Shark vs Surfer on Piano 🦈🏄 He Didn't See It!",
+  "description": "Everybody on the beach is screaming. He thinks they are fans.",
+  "question": "Would you go back in the water?",
+  "hashtags": ["shark", "satisfying"],
+  "tags": ["shark vs surfer", "shark surfer", "shark attack", "shark chase", "ocean", "piano story"],
+  "header": ["HE DIDN'T SEE", "THE SHARK"],
+  "music": "symphony_5",
+  "hunter": "🦈",
+  "runner": "🏄",
+  "events": [
+    "3 ; 🌊 ; GOOD WAVE ; +",
+    "6 ; 🎵 ; SINGING... ; -",
+    "9 ; 🐢 ; TURTLE! ; -",
+    "11 ; 🐬 ; DOLPHIN HELP ; +",
+    "14 ; 📸 ; SELFIE?! ; -",
+    "16 ; 💨 ; LAST WAVE ; +"
+  ],
+  "finale": {"picture": "🏄 🦈", "text": ["HE WANTED", "TO SURF TOO"], "trail": "🌊🦈🏄"}
+}

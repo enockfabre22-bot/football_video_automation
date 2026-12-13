@@ -1,0 +1,19 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "theme": "gold",
+  "title": "The Tallest Pancake Stack on Piano 🥞",
+  "description": "The answer is always one more.",
+  "question": "What is your record?",
+  "hashtags": ["pancakes", "satisfying"],
+  "tags": ["pancake stack", "pancakes", "pancake tower", "pancake challenge", "food tower", "satisfying food"],
+  "header": ["HOW MANY PANCAKES", "IS TOO MANY?"],
+  "music": "oh_susanna",
+  "bottom": "PLATE ; #dfe6f2 ; base ; 0.5",
+  "top": "BUTTER ; #ffe678 ; dome ; 1",
+  "layers": ["PANCAKE ; #e0a050 ; base", "PANCAKE ; #d08c3c ; base", "SYRUP ; #a0501e ; drip"],
+  "label": {"from": 1, "to": 200, "suffix": " PANCAKES"},
+  "faces": ["🙂", "😋", "😮", "😳", "🥴"],
+  "steps": 32,
+  "finale": {"picture": "🥞", "text": ["STILL", "HUNGRY"], "trail": "🥞🧈🍯"}
+}

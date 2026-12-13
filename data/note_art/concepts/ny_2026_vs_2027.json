@@ -1,0 +1,23 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "season": ["12-26", "01-02"],
+  "until": "2027-01-15",
+  "theme": "gold",
+  "title": "2026 vs 2027: Which Year Wins? 🥊 on Piano",
+  "description": "One is leaving, one is arriving. Let's be fair.",
+  "question": "Was 2026 a good year for you?",
+  "hashtags": ["newyear", "satisfying"],
+  "tags": ["2026 vs 2027", "happy new year 2027", "new year 2027", "goodbye 2026", "new year music", "comparison"],
+  "header": ["2026 vs 2027", "WHO WINS?"],
+  "music": "toreador",
+  "a": "text:2026 ; GOODBYE",
+  "b": "text:2027 ; HELLO",
+  "rounds": [
+    "📸 ; MEMORIES ; FULL ; EMPTY ; A",
+    "🔋 ; BATTERY ; 1% ; 100% ; B",
+    "🤦 ; MISTAKES ; MANY ; ZERO ; B",
+    "🎁 ; SURPRISES ; USED ; BRAND NEW ; B"
+  ],
+  "finale": {"picture": "🥳", "text": ["YOUR TURN", "2027!"], "trail": "🎆🥂🎉"}
+}

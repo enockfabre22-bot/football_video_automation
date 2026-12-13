@@ -1,0 +1,27 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "rise",
+  "title": "Evolution of Transport on Piano 🐎🚀",
+  "description": "From the first horse to the Moon: how we moved through history.",
+  "question": "What comes next?",
+  "hashtags": ["evolution", "satisfying"],
+  "tags": ["evolution of transport", "evolution of transportation", "history of transportation", "evolution of cars", "inventions", "evolution of"],
+  "header": ["HOW WE MOVED", "THROUGH HISTORY"],
+  "music": "can_can",
+  "cards": [
+    "🚶 ; ON FOOT ; ALWAYS",
+    "🐎 ; HORSE ; 3500 BC",
+    "⛵ ; SAILING ; 3000 BC",
+    "🎈 ; BALLOON ; 1783",
+    "🚂 ; STEAM TRAIN ; 1804",
+    "🚲 ; BICYCLE ; 1817",
+    "🚗 ; CAR ; 1886",
+    "✈️ ; AIRPLANE ; 1903",
+    "🚁 ; HELICOPTER ; 1939",
+    "🛰️ ; SATELLITE ; 1957",
+    "🚀 ; IN SPACE ; 1961",
+    "🌕 ; MOON ; 1969"
+  ],
+  "finale": {"picture": "🚀", "text": ["WHAT'S", "NEXT?"], "trail": "🚀🚗✈️"}
+}

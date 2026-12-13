@@ -1,0 +1,14 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "theme": "space",
+  "title": "Find the Odd One Out in Space on Piano 🚀👀",
+  "description": "Everything up here looks the same. Almost.",
+  "question": "What is your score?",
+  "hashtags": ["space", "oddoneout"],
+  "tags": ["find the odd one out", "find the odd emoji out", "space puzzle", "odd one out emoji", "eye test", "brain test"],
+  "header": ["FIND THE", "SPACE INTRUDER"],
+  "music": "ode_to_joy",
+  "puzzles": ["⭐ 🌟", "🌍 🌎", "🚀 🛸", "🌕 🌖", "🌒 🌘"],
+  "finale": {"picture": "👽", "text": ["HOW MANY", "OUT OF 5?"], "trail": "🚀⭐👽"}
+}

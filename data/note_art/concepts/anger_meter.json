@@ -1,0 +1,16 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "theme": "fire",
+  "title": "Furniture Assembly: Anger 0% → 100% on Piano 😡",
+  "description": "Step 1: easy. Step 14: where is the last screw?",
+  "question": "What makes you lose your mind?",
+  "hashtags": ["furniture", "satisfying"],
+  "tags": ["furniture assembly", "anger level", "0 to 100", "funny furniture", "relatable", "loading bar"],
+  "header": ["BUILDING A SHELF", "ANGER LEVEL"],
+  "music": "mountain_king",
+  "label": "percent",
+  "center": {"type": "fill", "emoji": "🌡️"},
+  "faces": ["😀", "🙂", "😐", "😒", "😤", "😠", "😡", "🤬"],
+  "finale": {"picture": "🤯", "text": ["ONE SCREW", "IS MISSING"], "trail": "🔩🔨💥"}
+}

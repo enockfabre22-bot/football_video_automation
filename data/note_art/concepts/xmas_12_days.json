@@ -1,0 +1,16 @@
+{
+  "mechanic": "countdown",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "12 Days of Christmas on Piano 🎶🎄 All 12 Gifts",
+  "description": "All twelve gifts, counted down on the piano.",
+  "question": "Which gift would you keep?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["12 days of christmas", "12 days of christmas song", "christmas countdown", "christmas piano", "christmas songs", "christmas music"],
+  "header": ["THE 12 DAYS", "OF CHRISTMAS"],
+  "music": "deck_the_halls",
+  "from": 12,
+  "pics": ["🥁", "🎶", "🤴", "💃", "🥛", "🦢", "🥚", "💍", "🐦", "🐔", "🕊️", "🍐"],
+  "finale": {"picture": "🍐 🐦", "text": ["IN A", "PEAR TREE"], "trail": "🎁💍🍐⭐"}
+}

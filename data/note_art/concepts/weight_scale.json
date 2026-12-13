@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Weight Comparison on Piano ⚖️ Feather → Blue Whale",
+  "description": "Every step makes the piano shake a little more.",
+  "question": "Where are you on this list?",
+  "hashtags": ["comparison", "satisfying"],
+  "tags": ["weight comparison", "animal weight comparison", "heaviest animal in the world", "blue whale", "how heavy", "comparison"],
+  "header": ["HOW HEAVY IS IT?", "FEATHER TO WHALE"],
+  "music": "toreador",
+  "grow": [0.35, 1.0],
+  "cards": [
+    "🪶 ; FEATHER ; 0.01 G",
+    "🐝 ; BEE ; 0.1 G",
+    "🐁 ; MOUSE ; 20 G",
+    "🐈 ; CAT ; 4 KG",
+    "🧍 ; HUMAN ; 70 KG",
+    "🐼 ; PANDA ; 110 KG",
+    "🦁 ; LION ; 190 KG",
+    "🐎 ; HORSE ; 500 KG",
+    "🦏 ; RHINO ; 2.3 TONS",
+    "🐘 ; ELEPHANT ; 6 TONS",
+    "🦖 ; T-REX ; 8 TONS",
+    "🐋 ; BLUE WHALE ; 150 TONS"
+  ],
+  "finale": {"picture": "🐋", "text": ["THE BIGGEST", "EVER"], "trail": "⚖️🐋💪"}
+}

@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "The Short Life of a Christmas Cookie 🍪💔 on Piano",
+  "description": "Born at noon. Gone at midnight. A true story in 14 pictures.",
+  "question": "Would you have eaten it?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["christmas cookie", "gingerbread man", "gingerbread man story", "christmas story", "christmas piano", "christmas music"],
+  "header": ["THE SHORT LIFE", "OF A COOKIE"],
+  "music": "o_christmas_tree",
+  "step": 3,
+  "cards": [
+    "🌾 ; WHEAT ; DAY 1",
+    "🥚 🧈 ; MIXED ; 12:00",
+    "🥣 ; A BATH? ; 12:10",
+    "🔥 ; SO HOT! ; 12:30",
+    "🍪 ; BORN! ; 12:45",
+    "🍫 ; DRESSED UP ; 1:00 PM",
+    "🍽️ ; NICE PLATE ; 8:00 PM",
+    "🥛 ; NEW FRIEND ; 8:01 PM",
+    "🌙 ; SO QUIET ; 11:00 PM",
+    "🎅 ; WHO IS THAT? ; 11:59 PM",
+    "👄 ; OH NO ; MIDNIGHT"
+  ],
+  "faces": ["🙂", "😳", "😵", "🥵", "😍", "😎", "😊", "🥰", "😌", "😯", "😱"],
+  "finale": {"picture": "santa:😋", "text": ["DELICIOUS"], "trail": "🍪🥛⭐"}
+}

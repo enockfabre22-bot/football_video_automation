@@ -11,6 +11,7 @@ import song_meta
 import midi_library
 import football_data
 import football_fixtures
+import note_art
 import time
 import os
 
@@ -87,6 +88,21 @@ def resolve_ai_animation(anim_config, slot, account_name, anim_mgr, ai_stock):
         return anim_mgr.select_animation(account_name, strategy="random", exclude_animations=exclude)
 
     return None
+
+def resolve_note_art(anim_config, slot, account_name, anim_mgr):
+    """
+    Note art sans concept disponible (bibliothèque épuisée) : animation de secours du créneau ('fallback_animation'),
+    sinon aucune. Les autres animations sont renvoyées telles quelles.
+    """
+    if "note_art" not in anim_config.get("inputs", []):
+        return anim_config
+    if note_art.choose_concept(account_name, anim_config.get("note_art", {})):
+        return anim_config
+    fallback = slot.get("fallback_animation")
+    print(f"  -> [NOTE ART] Plus aucun concept disponible pour '{anim_config['name']}' : ajoute des fichiers dans "
+          f"data/note_art/concepts/. Secours : {fallback or 'aucun'}")
+    return anim_mgr.select_animation(account_name, strategy="fixed", target_animation=fallback) if fallback else None
+
 
 def metadata_config(anim_config, match_data):
     """
@@ -264,6 +280,8 @@ def prepare_daily_videos(account_name="tiktok_main"):
         # 1.bis Animation IA : elle ne peut servir le créneau que si le studio IA a du stock prêt.
         # Sinon -> animation de secours (fallback_animation) ou, en mode random, une autre animation.
         anim_config = resolve_ai_animation(anim_config, slot, account_name, anim_mgr, ai_stock)
+        if anim_config:
+            anim_config = resolve_note_art(anim_config, slot, account_name, anim_mgr)
         if not anim_config:
             print(f"[INFO] Aucune animation disponible pour le slot '{slot_id}'. Créneau ignoré.")
             continue
@@ -320,6 +338,13 @@ def prepare_daily_videos(account_name="tiktok_main"):
                 print(f"  -> Équipes : {lineup['competition']} ({lineup['count']}) : "
                       f"{', '.join(t['name'] for t in lineup['teams'])}")
 
+            # --- CONCEPT NOTE ART (data/note_art/concepts/<id>.json, voir app/note_art.py) ---
+            if "note_art" in inputs:
+                extra_meta = note_art.pick_for_job(account_name, anim_config, match_data)
+                if not extra_meta:
+                    print("[ERREUR] Aucun concept note art disponible pour ce créneau.")
+                    continue
+
             # --- BIBLIOTHÈQUE MIDI (assets/library, voir app/midi_library.py) ---
             # Morceau choisi par catégorie et notoriété, sans répétition récente sur ce compte.
             if "library" in inputs:
@@ -355,6 +380,7 @@ def prepare_daily_videos(account_name="tiktok_main"):
         # 3. Création ou récupération du Job (Anti-doublons)
         if job_mgr.is_match_already_completed(date_str, home, away, account_name):
             print(f"[SKIP] La tâche '{home}_VS_{away}' a déjà été complétée sur '{account_name}'. Ignorée.")
+            note_art.release(account_name, match_data["resources"].get("note_art_concept"))
             continue
 
         job = job_mgr.find_existing_pending_job(date_str, home, away, account_name)
@@ -370,6 +396,11 @@ def prepare_daily_videos(account_name="tiktok_main"):
                 if same:
                     anim_config = same
                     is_ai = anim_config.get("type") == "ai"
+            # concept note art : le job repris garde le sien, celui qu'on vient de tirer redevient disponible
+            old_concept = note_art.concept_of(job)
+            note_art.release(account_name, match_data["resources"].pop("note_art_concept", None))
+            if old_concept:
+                match_data["resources"]["note_art_concept"] = old_concept
             old_lineup = ((job.get("match") or {}).get("resources") or {}).get("football_lineup")
             if old_lineup:
                 match_data["resources"]["football_lineup"] = old_lineup
@@ -434,6 +465,7 @@ def prepare_daily_videos(account_name="tiktok_main"):
             if not video_path:
                 job_mgr.update_status(job_id, "FAILED", error="Échec lors de la génération de la vidéo")
                 print(f"[JOB FAILED] Le job {job_id} a été déplacé dans jobs/failed/")
+                note_art.release(account_name, match_data["resources"].get("note_art_concept"), failed=True)
                 if is_ai:
                     ai_stock.release(anim_config["name"], job_id, reason="échec de livraison de la vidéo")
             
@@ -508,6 +540,7 @@ def publish_scheduled_job(job, account_name="tiktok_main"):
     else:
         job_mgr.update_status(job_id, "FAILED", error="Échec lors de la publication sur la plateforme")
         print(f"❌ [JOB FAILED] Échec de publication. Job déplacé dans jobs/failed/")
+        note_art.release(account_name, note_art.concept_of(job))       # le concept pourra resservir
 
     # 2. NETTOYAGE GARANTI (S'exécute dans TOUS LES CAS : Succès ou Échec)
     if os.path.exists(video_path):
@@ -532,6 +565,7 @@ def discard_job(job, reason):
     job_mgr = JobManager()
     job_mgr.update_status(job_id, "FAILED", error=reason)
     print(f"❌ [JOB FAILED] {job_id} : {reason}")
+    note_art.release(job.get("account"), note_art.concept_of(job))     # concept jamais publié : de nouveau disponible
 
     ai_anim = (job.get("metadata") or {}).get("ai_animation")
     if ai_anim:

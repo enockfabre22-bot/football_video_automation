@@ -1,0 +1,16 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "rise",
+  "title": "The Tallest Giraffe in the World on Piano 🦒",
+  "description": "We started at the feet. A while ago.",
+  "question": "Can she breathe up there?",
+  "hashtags": ["giraffe", "satisfying"],
+  "tags": ["tallest giraffe", "tallest animal in the world", "giraffe", "funny animals", "long neck", "how tall"],
+  "header": ["HOW TALL IS", "THIS GIRAFFE?!"],
+  "music": "toreador",
+  "body": {"colors": ["#f2c14e", "#f2c14e", "#a8642a"], "width": 32, "amp": 6, "wave": 8, "stripe": 8, "taper": false},
+  "label": {"from": 1, "to": 400, "suffix": " METERS"},
+  "stickers": ["🌿", "🐦", "🦋", "☁️", "🎈", "✈️", "🛰️", "⭐"],
+  "finale": {"picture": "🦒", "text": ["NICE VIEW!"], "trail": "🦒☁️⭐"}
+}

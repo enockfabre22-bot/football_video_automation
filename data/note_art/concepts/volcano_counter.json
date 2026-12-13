@@ -1,0 +1,16 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "theme": "fire",
+  "title": "Volcano Eruption 0% → 100% on Piano 🌋 Don't Wake It!",
+  "description": "The island was so quiet.",
+  "question": "How long would you have stayed?",
+  "hashtags": ["volcano", "satisfying"],
+  "tags": ["volcano eruption", "volcano", "volcano eruption animation", "0 to 100", "lava", "suspense"],
+  "header": ["DON'T WAKE", "THE VOLCANO"],
+  "music": "symphony_5",
+  "label": "percent",
+  "center": {"type": "fill", "emoji": "🌋"},
+  "faces": ["😴", "🙂", "😐", "😯", "😟", "😨", "😱", "🏃"],
+  "finale": {"picture": "🌋 💥", "text": ["RUN!"], "trail": "🌋🔥💨"}
+}

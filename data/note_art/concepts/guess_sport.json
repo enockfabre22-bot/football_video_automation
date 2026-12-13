@@ -1,0 +1,14 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "forest",
+  "title": "Guess the Sport by Emoji 🏅 on Piano",
+  "description": "Warm up your brain.",
+  "question": "Which sport do you play?",
+  "hashtags": ["guessthesport", "emojiquiz"],
+  "tags": ["guess the sport by emoji", "guess the sport", "sports quiz", "emoji quiz", "guess the word by emoji", "guess the emoji"],
+  "header": ["GUESS THE SPORT", "FROM EMOJIS"],
+  "music": "toreador",
+  "questions": ["🧊 🥅 🏒 ; ICE HOCKEY", "🕳️ 🌿 ⛳ ; GOLF", "🌊 🏄 ☀️ ; SURFING", "🥊 🔔 🩹 ; BOXING", "🏹 🎯 🤫 ; ARCHERY"],
+  "finale": {"picture": "🏅", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🏅⭐"}
+}

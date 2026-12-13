@@ -1,0 +1,24 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Would You Rather: Travel Edition ✈️ on Piano",
+  "description": "Eight choices and your suitcase is ready.",
+  "question": "Where are you going?",
+  "hashtags": ["travel", "wouldyourather"],
+  "tags": ["would you rather travel edition", "would you rather", "dream vacation", "this or that travel", "this or that", "pick one"],
+  "header": ["BUILD YOUR TRIP", "LEFT OR RIGHT?"],
+  "music": "oh_susanna",
+  "step": 3,
+  "pairs": [
+    "🏖️ ; BEACH | 🏔️ ; MOUNTAIN",
+    "✈️ ; PLANE | 🚂 ; TRAIN",
+    "🏨 ; HOTEL | ⛺ ; TENT",
+    "🗽 ; NEW YORK | 🗼 ; TOKYO",
+    "🤿 ; DIVING | 🪂 ; SKYDIVING",
+    "🍣 ; STREET FOOD | 🍽️ ; RESTAURANT",
+    "🧍 ; ALONE | 👯 ; WITH FRIENDS",
+    "🌅 ; SUNRISE | 🌃 ; CITY NIGHT"
+  ],
+  "finale": {"picture": "🧳", "text": ["WHERE DID", "YOU LAND?"], "trail": "✈️🧳🌍"}
+}

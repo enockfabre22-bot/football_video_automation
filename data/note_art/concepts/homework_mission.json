@@ -1,0 +1,17 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "theme": "night",
+  "title": "30 Pages of Homework Due at Midnight 📚😭 on Piano",
+  "description": "He had two weeks. He has one minute.",
+  "question": "Are you a last minute person?",
+  "hashtags": ["homework", "satisfying"],
+  "tags": ["homework", "last minute homework", "homework music", "student life", "relatable", "funny piano"],
+  "header": ["30 PAGES OF HOMEWORK", "DUE AT MIDNIGHT"],
+  "music": "turkish_march",
+  "count": 30,
+  "icon": "📄",
+  "obstacle": "📱",
+  "win": false,
+  "finale": {"picture": "😭", "text": ["ONE PAGE", "MISSING"], "trail": "📄✏️☕"}
+}

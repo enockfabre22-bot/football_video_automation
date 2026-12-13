@@ -1,0 +1,18 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "sunrise",
+  "title": "Grandma Knits 60 Socks Before Christmas 🧦👵 on Piano",
+  "description": "60 feet, one night, and a cat who loves wool.",
+  "question": "Who makes the best gifts in your family?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["christmas socks", "grandma knitting", "christmas story", "christmas piano", "christmas music", "funny cat"],
+  "header": ["GRANDMA KNITS 60 SOCKS", "1 NIGHT LEFT!"],
+  "music": "we_wish_you",
+  "count": 60,
+  "icon": "🧦",
+  "hero": "👵",
+  "obstacle": "🐈",
+  "finale": {"picture": "👵 🧦", "text": ["WARM FEET", "FOR EVERYONE"], "trail": "🧦🧶❤️"}
+}

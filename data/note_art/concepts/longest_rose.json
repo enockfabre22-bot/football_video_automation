@@ -1,0 +1,18 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "The Longest Rose in the World on Piano 🌹",
+  "description": "The stem has been going up since January.",
+  "question": "Who would you give it to?",
+  "hashtags": ["valentinesday", "satisfying"],
+  "tags": ["longest rose", "rose", "valentine's day", "valentine's day piano", "valentine's day music", "romantic piano"],
+  "header": ["THE LONGEST ROSE", "IN THE WORLD"],
+  "music": "swan_lake",
+  "body": {"colors": ["#2fa84a", "#24883a"], "width": 14, "amp": 20, "wave": 5, "stripe": 20, "taper": false},
+  "label": {"from": 1, "to": 365, "suffix": " METERS"},
+  "stickers": ["🍃", "🦋", "🐞", "🍃", "🐝", "💌"],
+  "faces": ["🙂", "😊", "🥰", "😍", "🤩"],
+  "finale": {"picture": "🌹", "text": ["FOR YOU"], "trail": "🌹❤️🍃"}
+}

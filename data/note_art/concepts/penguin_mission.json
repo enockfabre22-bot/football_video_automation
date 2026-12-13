@@ -1,0 +1,17 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Penguin Dad Feeds 40 Chicks on Piano 🐧🐟",
+  "description": "40 fish, one dad, one seal in the way.",
+  "question": "Best dad ever?",
+  "hashtags": ["penguin", "satisfying"],
+  "tags": ["penguin dad", "penguin", "cute penguin", "baby penguin", "cute animals", "piano story"],
+  "header": ["40 FISH TO CATCH", "1 PENGUIN DAD"],
+  "music": "drunken_sailor",
+  "count": 40,
+  "icon": "🐟",
+  "hero": "🐧",
+  "obstacle": "🦭",
+  "finale": {"picture": "🐧 🐥", "text": ["BEST DAD", "EVER"], "trail": "🐟🐧❄️"}
+}

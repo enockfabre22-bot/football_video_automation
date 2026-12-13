@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "forest",
+  "title": "Seed to Tree: 100 Years on Piano 🌱🌳",
+  "description": "Somebody planted it. Somebody else enjoys the shade.",
+  "question": "Have you ever planted a tree?",
+  "hashtags": ["nature", "satisfying"],
+  "tags": ["seed to tree", "tree growing time lapse", "how trees grow", "nature", "plant growing", "relaxing piano"],
+  "header": ["ONE SMALL SEED", "100 YEARS LATER"],
+  "music": "spring",
+  "grow": [0.4, 1.0],
+  "cards": [
+    "🌰 ; A SEED ; DAY 1",
+    "🌧️ ; RAIN ; DAY 8",
+    "🌱 ; HELLO! ; DAY 30",
+    "🐛 ; A VISITOR ; YEAR 1",
+    "🪴 ; GROWING ; YEAR 3",
+    "🌿 ; TALLER ; YEAR 5",
+    "🐦 ; FIRST NEST ; YEAR 10",
+    "🌸 ; FLOWERS ; YEAR 15",
+    "🍎 ; FRUITS ; YEAR 20",
+    "🪵 ; A SWING ; YEAR 40",
+    "👵 👦 ; STORIES ; YEAR 70",
+    "🌳 ; A GIANT ; YEAR 100"
+  ],
+  "finale": {"picture": "🌳 ❤️", "text": ["PLANT", "ONE TODAY"], "trail": "🌳🍃🌱"}
+}

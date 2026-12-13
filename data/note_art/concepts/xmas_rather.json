@@ -1,0 +1,25 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Would You Rather: Christmas Edition 🎅🎄 on Piano",
+  "description": "You can only keep one. No cheating.",
+  "question": "What were your 8 answers?",
+  "hashtags": ["christmas", "wouldyourather"],
+  "tags": ["would you rather christmas edition", "would you rather christmas", "would you rather", "this or that christmas edition", "christmas game", "christmas piano"],
+  "header": ["CHRISTMAS EDITION", "LEFT OR RIGHT?"],
+  "music": "we_wish_you",
+  "step": 3,
+  "pairs": [
+    "🎁 ; ONE BIG GIFT | 🧦 ; TEN SMALL",
+    "❄️ ; SNOW | 🏖️ ; BEACH",
+    "🍪 ; COOKIES | 🍫 ; CHOCOLATE",
+    "🎬 ; MOVIES | 🎲 ; GAMES",
+    "🛷 ; SLEIGH | 🦌 ; REINDEER",
+    "🌅 ; OPEN AT DAWN | 🌙 ; AT MIDNIGHT",
+    "🎄 ; REAL TREE | 🔌 ; FAKE TREE",
+    "🏡 ; FAMILY | 🧸 ; TOYS"
+  ],
+  "finale": {"picture": "🤔", "text": ["NAUGHTY", "OR NICE?"], "trail": "🎁❄️🍪"}
+}

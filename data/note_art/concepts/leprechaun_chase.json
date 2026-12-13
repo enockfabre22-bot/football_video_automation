@@ -1,0 +1,25 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "season": ["03-08", "03-17"],
+  "theme": "forest",
+  "title": "Catch the Leprechaun on Piano 🍀 Keep the Gold!",
+  "description": "He is small, he is fast and he has been drinking.",
+  "question": "What would you do with the gold?",
+  "hashtags": ["stpatricksday", "satisfying"],
+  "tags": ["leprechaun", "st patrick's day", "catch the leprechaun", "pot of gold", "st patrick's day music", "piano story"],
+  "header": ["CATCH HIM", "KEEP THE GOLD"],
+  "music": "drunken_sailor",
+  "hunter": "🏃",
+  "runner": "💰",
+  "caught": true,
+  "events": [
+    "2 ; 🍀 ; LUCKY HIM ; +",
+    "5 ; 🌈 ; SHORTCUT ; -",
+    "8 ; 🍺 ; ONE DRINK ; -",
+    "10 ; 🎩 ; MAGIC HAT ; +",
+    "13 ; 🐑 ; SHEEP TRAFFIC ; +",
+    "15 ; 🧲 ; BIG MAGNET ; -"
+  ],
+  "finale": {"picture": "💰 🍀", "text": ["IT WAS", "CHOCOLATE"], "trail": "🍀💰🌈"}
+}

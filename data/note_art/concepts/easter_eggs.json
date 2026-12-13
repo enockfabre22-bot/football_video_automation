@@ -1,0 +1,15 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "season": ["03-14", "03-29"],
+  "theme": "candy",
+  "title": "Easter Egg Hunt on Piano 🐣👀 Find the Odd One Out",
+  "description": "The bunny is very good at hiding.",
+  "question": "How many did you find?",
+  "hashtags": ["easter", "oddoneout"],
+  "tags": ["easter egg hunt", "find the odd one out", "easter puzzle", "happy easter", "odd one out emoji", "eye test"],
+  "header": ["THE EGG HUNT", "FIND THE INTRUDER"],
+  "music": "spring",
+  "puzzles": ["🐣 🐥", "🐰 🐭", "🌷 🌹", "🐇 🐁", "🥕 🌶️"],
+  "finale": {"picture": "🐰", "text": ["HOW MANY", "OUT OF 5?"], "trail": "🐣🥚🐰🌷"}
+}

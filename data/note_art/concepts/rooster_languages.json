@@ -1,0 +1,30 @@
+{
+  "mechanic": "tour",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "Rooster Sound in Different Languages 🐓🌍 on Piano",
+  "description": "Try to read them all out loud. I dare you.",
+  "question": "What does it say in your country?",
+  "hashtags": ["languages", "flags"],
+  "tags": ["rooster sound in different languages", "animal sounds in different languages", "rooster crowing", "languages", "flags of the world", "countries of the world"],
+  "header": ["HOW ROOSTERS SING", "AROUND THE WORLD"],
+  "music": "oh_susanna",
+  "faces": ["🐓", "🐔", "🐣", "🐥"],
+  "stops": [
+    "us COCK-A DOODLE-DOO",
+    "fr COCO RICO",
+    "es QUIQUI RIQUI",
+    "it CHICCHI RICHI",
+    "de KIKE RIKI",
+    "nl KUKE LEKU",
+    "dk KYKE LIKY",
+    "se KUCKE LIKU",
+    "pl KUKU RYKU",
+    "ru KUKA REKU",
+    "gr KIKI RIKU",
+    "tr U-URU-UU",
+    "kr KKOKIO",
+    "jp KOKE KOKKO"
+  ],
+  "finale": {"picture": "🐓", "text": ["GOOD", "MORNING!"], "trail": "🐓☀️"}
+}

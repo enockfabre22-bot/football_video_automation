@@ -1,0 +1,17 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "candy",
+  "title": "Rainbow Unicorn on Piano 🌈🦄 What Is at the End?",
+  "description": "They say there is something at the end. They were right.",
+  "question": "Did you expect a unicorn?",
+  "hashtags": ["unicorn", "satisfying"],
+  "tags": ["rainbow unicorn", "end of the rainbow", "unicorn", "rainbow", "rainbow piano", "how long"],
+  "header": ["WHAT IS AT THE END", "OF THE RAINBOW?"],
+  "music": "spring",
+  "body": {"colors": ["#ff4b4b", "#ff9b32", "#ffe03c", "#4bdc5a", "#3ca0ff", "#9b5aff"], "width": 38, "amp": 16, "wave": 4, "stripe": 9},
+  "label": {"from": 0, "to": 100, "suffix": " KM"},
+  "stickers": ["☁️", "⭐", "🦋", "🍀", "💎", "🎈"],
+  "faces": ["🙂", "😊", "😃", "😍", "🤩"],
+  "finale": {"picture": "🦄", "text": ["FOUND YOU!"], "trail": "🌈⭐🦄"}
+}

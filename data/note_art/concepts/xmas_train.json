@@ -1,0 +1,18 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "The Longest Christmas Train on Piano 🚂🎄",
+  "description": "Every wagon is full of toys. And there are a lot of wagons.",
+  "question": "Did you guess the right number?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["christmas train", "longest christmas train", "longest train", "christmas piano", "christmas music", "christmas animation"],
+  "header": ["HOW LONG IS THE", "CHRISTMAS TRAIN?"],
+  "music": "jingle_bells",
+  "body": {"colors": ["#e02c3c", "#2a9d5c", "#f2b632", "#3c78e0"], "width": 28, "amp": 15, "wave": 8, "stripe": 24, "taper": false},
+  "label": {"from": 1, "to": 500, "suffix": " WAGONS"},
+  "stickers": ["🎁", "🧸", "🎄", "🍬", "🪀", "⛄"],
+  "faces": ["🙂", "😀", "😯", "😮", "🤯"],
+  "finale": {"picture": "🚂", "text": ["CHOO CHOO!"], "trail": "🚂🎁🧸"}
+}

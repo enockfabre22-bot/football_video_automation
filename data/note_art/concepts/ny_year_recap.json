@@ -1,0 +1,31 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["12-26", "12-31"],
+  "until": "2027-01-15",
+  "theme": "gold",
+  "title": "2026 Recap: 12 Months in 12 Seconds 📅 on Piano",
+  "description": "January to December, one note at a time.",
+  "question": "What was your best month of 2026?",
+  "hashtags": ["newyear", "satisfying"],
+  "tags": ["2026 recap", "year recap", "12 months", "happy new year 2027", "months of the year", "new year music"],
+  "header": ["ONE YEAR", "IN 12 PICTURES"],
+  "music": "auld_lang_syne",
+  "cards": [
+    "❄️ ; JANUARY",
+    "💘 ; FEBRUARY",
+    "🌷 ; MARCH",
+    "🐣 ; APRIL",
+    "🌻 ; MAY",
+    "☀️ ; JUNE",
+    "🏖️ ; JULY",
+    "🍦 ; AUGUST",
+    "🎒 ; SEPTEMBER",
+    "🎃 ; OCTOBER",
+    "🍂 ; NOVEMBER",
+    "🎄 ; DECEMBER"
+  ],
+  "faces": ["🥶", "🥰", "🙂", "😊", "😀", "😎", "🤿", "😋", "😩", "😱", "🍵", "🎅"],
+  "step": 3,
+  "finale": {"picture": "🎆", "text": ["SEE YOU", "IN 2027"], "trail": "🎆🎉📅"}
+}

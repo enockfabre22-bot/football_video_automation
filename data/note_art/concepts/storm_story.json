@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Tiny Boat vs Giant Storm on Piano ⛵🌊",
+  "description": "12 pictures. One tiny boat. No plan B.",
+  "question": "Would you have turned back?",
+  "hashtags": ["ocean", "satisfying"],
+  "tags": ["boat in storm", "boat vs storm", "giant waves", "sea storm", "ocean", "piano story"],
+  "header": ["A TINY BOAT", "A GIANT STORM"],
+  "music": "toreador",
+  "cards": [
+    "⛵ ; CALM SEA ; 6:00 AM",
+    "🐬 ; NEW FRIEND ; 8:00 AM",
+    "☁️ ; A CLOUD ; 10:00 AM",
+    "🌧️ ; RAIN ; 11:00 AM",
+    "⛈️ ; OH NO ; 12:00 PM",
+    "🌊 ; BIG WAVE ; 12:30 PM",
+    "🌊 🌊 ; BIGGER WAVE ; 1:00 PM",
+    "🦈 ; REALLY? ; 1:10 PM",
+    "🌀 ; WHIRLPOOL ; 1:30 PM",
+    "🐬 ; HE CAME BACK! ; 1:31 PM",
+    "🌈 ; IT IS OVER ; 3:00 PM",
+    "🏝️ ; AN ISLAND ; 4:00 PM"
+  ],
+  "faces": ["😀", "😊", "🙂", "😟", "😨", "😰", "😱", "😱", "😵", "🥹", "😌", "🤩"],
+  "finale": {"picture": "🏝️", "text": ["LAND!"], "trail": "🌊🐬⛵"}
+}

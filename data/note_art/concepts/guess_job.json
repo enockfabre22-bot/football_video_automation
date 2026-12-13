@@ -1,0 +1,14 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "gold",
+  "title": "Guess the Job by Emoji 👷 on Piano",
+  "description": "Your future job might be in here.",
+  "question": "What is your job?",
+  "hashtags": ["guessthejob", "emojiquiz"],
+  "tags": ["guess the job by emoji", "guess the job", "emoji quiz", "guess the word by emoji", "job quiz", "guess the emoji"],
+  "header": ["GUESS THE JOB", "FROM 3 EMOJIS"],
+  "music": "oh_susanna",
+  "questions": ["🔥 🚒 🪜 ; FIREFIGHTER", "🌾 🚜 🐄 ; FARMER", "🦷 🪥 😬 ; DENTIST", "🔭 ⭐ 🪐 ; ASTRONOMER", "✂️ 💇 🪞 ; HAIRDRESSER"],
+  "finale": {"picture": "💼", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "💼⭐"}
+}

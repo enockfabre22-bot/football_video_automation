@@ -1,0 +1,26 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Stacking 100 Christmas Gifts on Piano 🎁🎄",
+  "description": "Do not touch the one at the bottom.",
+  "question": "Which colour would you open first?",
+  "hashtags": ["christmas", "satisfying"],
+  "tags": ["christmas gifts", "christmas presents", "100 gifts", "stacking", "christmas piano", "christmas music", "satisfying christmas"],
+  "header": ["100 GIFTS STACKED", "DON'T SNEEZE"],
+  "music": "joy_to_the_world",
+  "width": 60,
+  "bottom": "BOX ; #c8283c ; gift #ffd850 ; 1",
+  "top": "BOX ; #f04880 ; gift #ffffff ; 1",
+  "layers": [
+    "A ; #e83244 ; gift #ffd850",
+    "B ; #28a05a ; gift #f4f6ff",
+    "C ; #3c82f0 ; gift #ffd850",
+    "D ; #a04be0 ; gift #f4f6ff",
+    "E ; #ff8c32 ; gift #ffffff"
+  ],
+  "label": {"from": 1, "to": 100, "suffix": " GIFTS"},
+  "faces": ["🙂", "😀", "😮", "😳", "😱"],
+  "finale": {"picture": "🎁", "text": ["WHICH ONE", "IS YOURS?"], "trail": "🎁🎀⭐"}
+}

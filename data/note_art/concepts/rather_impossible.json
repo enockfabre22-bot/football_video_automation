@@ -1,0 +1,24 @@
+{
+  "mechanic": "choice",
+  "format": "short",
+  "theme": "fire",
+  "title": "Would You Rather: IMPOSSIBLE Choices 😰 on Piano",
+  "description": "No right answers. Only regrets.",
+  "question": "Which one took you the longest?",
+  "hashtags": ["hardchoices", "wouldyourather"],
+  "tags": ["would you rather impossible", "would you rather", "hardest choices", "this or that", "would you rather questions", "pick one"],
+  "header": ["IMPOSSIBLE CHOICES", "LEFT OR RIGHT?"],
+  "music": "mountain_king",
+  "step": 4,
+  "pairs": [
+    "📱 ; NO PHONE | 🍕 ; NO PIZZA",
+    "🎵 ; NO MUSIC | 🎬 ; NO MOVIES",
+    "🥶 ; ALWAYS COLD | 🥵 ; ALWAYS HOT",
+    "⏪ ; RELIVE PAST | ⏩ ; SEE FUTURE",
+    "🤐 ; NEVER LIE | 🙉 ; HEAR ALL LIES",
+    "🦖 ; DINO TIME | 🤖 ; ROBOT TIME",
+    "💰 ; RICH, ALONE | 🫂 ; POOR, LOVED",
+    "🔁 ; SAME DAY | ⏭️ ; SKIP 10 YEARS"
+  ],
+  "finale": {"picture": "😵", "text": ["ANY", "REGRETS?"], "trail": "😰🤔😵"}
+}

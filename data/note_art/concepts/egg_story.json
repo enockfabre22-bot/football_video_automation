@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "forest",
+  "priority": 2,
+  "title": "What Is Inside This Egg? 🥚🤔 on Piano",
+  "description": "Nobody expected what came out of it.",
+  "question": "What did you think was inside?",
+  "hashtags": ["dinosaur", "satisfying"],
+  "tags": ["egg hatching", "what is inside the egg", "dinosaur egg", "mystery egg", "plot twist", "piano story"],
+  "header": ["WHAT IS INSIDE", "THIS EGG?"],
+  "music": "mountain_king",
+  "cards": [
+    "🥚 ; AN EGG ; DAY 1",
+    "🥚 ; STILL AN EGG ; DAY 5",
+    "🥚 ❓ ; IT MOVED ; DAY 9",
+    "🐔 ; MOM? NO ; DAY 10",
+    "🦆 ; MOM? NO ; DAY 12",
+    "🐢 ; MOM? NO ; DAY 14",
+    "🐧 ; MOM? NO ; DAY 16",
+    "🥚 💥 ; CRACK! ; DAY 20",
+    "👀 ; TWO EYES ; DAY 21",
+    "🦴 ; IT IS HUNGRY ; DAY 22",
+    "👣 ; BIG FEET ; DAY 23",
+    "🌋 ; UH OH ; DAY 24"
+  ],
+  "faces": ["🙂", "😐", "🤨", "😮", "😯", "😳", "😰", "😱"],
+  "finale": {"picture": "🦖", "text": ["MOM?"], "trail": "🥚🦴🌋"}
+}

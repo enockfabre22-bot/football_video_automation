@@ -1,0 +1,27 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "title": "Which Animal Sleeps the Most? 😴 on Piano",
+  "description": "Giraffes barely close their eyes. And then there is the last one.",
+  "question": "How many hours did you sleep?",
+  "hashtags": ["animals", "satisfying"],
+  "tags": ["which animal sleeps the most", "animal sleep", "sleeping animals", "animal comparison", "animal facts", "comparison"],
+  "header": ["WHO SLEEPS THE MOST?", "HOURS PER DAY"],
+  "music": "twinkle",
+  "bpm": [130, 180],
+  "cards": [
+    "🦒 ; GIRAFFE ; 2 H",
+    "🐘 ; ELEPHANT ; 3 H",
+    "🐄 ; COW ; 4 H",
+    "🧑 ; HUMAN ; 8 H",
+    "🐕 ; DOG ; 12 H",
+    "🐈 ; CAT ; 15 H",
+    "🦁 ; LION ; 18 H",
+    "🦇 ; BAT ; 20 H",
+    "🐨 ; KOALA ; 22 H",
+    "🙋 ; ME ON SUNDAY ; 23 H"
+  ],
+  "step": 3,
+  "faces": ["😳", "🥱", "😪", "😴", "😴", "🤤"],
+  "finale": {"picture": "🙋", "text": ["ME ON", "SUNDAY"], "trail": "💤🌙⭐"}
+}

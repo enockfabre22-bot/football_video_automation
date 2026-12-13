@@ -1,0 +1,29 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "fire",
+  "title": "Speed Comparison on Piano ⚡ Snail → Speed of Light",
+  "description": "Everything gets faster, including the piano.",
+  "question": "What surprised you the most?",
+  "hashtags": ["speedcomparison", "satisfying"],
+  "tags": ["speed comparison", "animal speed comparison", "speed of light", "top speed", "fastest animal", "comparison"],
+  "header": ["HOW FAST IS IT?", "SNAIL TO LIGHT"],
+  "music": "william_tell",
+  "faces": ["🥱", "🙂", "😃", "😮", "😲", "🤯"],
+  "cards": [
+    "🐌 ; SNAIL ; 0.05 KM/H",
+    "🐢 ; TORTOISE ; 0.3 KM/H",
+    "🚶 ; WALKING ; 5 KM/H",
+    "🏃 ; USAIN BOLT ; 44 KM/H",
+    "🐆 ; CHEETAH ; 100 KM/H",
+    "🚄 ; FAST TRAIN ; 320 KM/H",
+    "🏎️ ; RACE CAR ; 370 KM/H",
+    "🦅 ; FALCON DIVE ; 390 KM/H",
+    "✈️ ; AIRLINER ; 900 KM/H",
+    "🔊 ; SOUND ; 1,235 KM/H",
+    "🚀 ; ROCKET ; 28,000 KM/H",
+    "🌍 ; EARTH ; 107,000 KM/H",
+    "💡 ; LIGHT ; 1 BILLION"
+  ],
+  "finale": {"picture": "💡", "text": ["NOTHING", "IS FASTER"], "trail": "⚡🚀💨"}
+}

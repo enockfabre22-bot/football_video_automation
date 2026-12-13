@@ -1,0 +1,32 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "sunrise",
+  "priority": 2,
+  "title": "Your Whole Life in 14 Seconds ⏳ Age 0 → 100 on Piano",
+  "description": "It goes faster at the end. That is the point.",
+  "question": "How old are you right now?",
+  "hashtags": ["life", "satisfying"],
+  "tags": ["0 to 100 years", "life story", "your life in seconds", "age 0 to 100", "time flies", "emotional piano"],
+  "header": ["YOUR WHOLE LIFE", "AGE 0 TO 100"],
+  "music": "auld_lang_syne",
+  "cards": [
+    "👶 ; HELLO WORLD ; AGE 0",
+    "🧸 ; BEST FRIEND ; AGE 2",
+    "🎒 ; FIRST DAY ; AGE 6",
+    "🚲 ; NO HANDS! ; AGE 9",
+    "🎸 ; TOO LOUD ; AGE 15",
+    "🎓 ; FREEDOM ; AGE 18",
+    "✈️ ; ADVENTURE ; AGE 22",
+    "💍 ; FOREVER ; AGE 29",
+    "👶 ; HELLO AGAIN ; AGE 32",
+    "🏡 ; HOME ; AGE 40",
+    "🎂 ; HALFWAY? ; AGE 50",
+    "👴 👵 ; STILL US ; AGE 68",
+    "🧸 ; GRANDKIDS ; AGE 74",
+    "🌅 ; GOOD MORNING ; AGE 90",
+    "💯 ; THANK YOU ; AGE 100"
+  ],
+  "faces": ["😭", "😊", "😃", "😎", "😍", "😌", "😮", "🥲", "😄", "🥰"],
+  "finale": {"picture": "🥹", "text": ["WORTH IT."], "trail": "❤️⭐⏳"}
+}

@@ -1,0 +1,17 @@
+{
+  "_aide": "Poids du tirage par mécanique, à ajuster selon les statistiques (1 = normal, 2 = deux fois plus souvent, 0.3 = rare).",
+  "mechanic_weights": {
+    "counter": 1,
+    "mission": 1,
+    "timeline": 1,
+    "versus": 1,
+    "choice": 1,
+    "odd_one": 1,
+    "quiz": 1,
+    "chase": 1,
+    "tour": 1,
+    "countdown": 1,
+    "endless": 1,
+    "tower": 1
+  }
+}

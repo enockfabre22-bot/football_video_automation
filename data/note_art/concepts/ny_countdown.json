@@ -1,0 +1,17 @@
+{
+  "mechanic": "countdown",
+  "format": "short",
+  "season": ["12-26", "12-31"],
+  "until": "2027-01-15",
+  "theme": "gold",
+  "title": "New Year Countdown 2027 on Piano 🎆",
+  "description": "Count with me. Out loud.",
+  "question": "What is your wish for 2027?",
+  "hashtags": ["newyear", "satisfying"],
+  "tags": ["new year countdown 2027", "new year countdown", "happy new year 2027", "happy new year 2027 countdown", "new year music", "auld lang syne piano"],
+  "header": ["THE LAST SECONDS", "OF 2026"],
+  "music": "auld_lang_syne",
+  "from": 12,
+  "pics": ["📅", "⛄", "🍾", "🎈", "🕺", "💃", "🎤", "🥳", "🎉", "🥂", "🧨", "🤩"],
+  "finale": {"picture": "🎆", "text": ["HAPPY", "2027!"], "trail": "🎆🎉🥂🎇"}
+}

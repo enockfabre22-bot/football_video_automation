@@ -1,0 +1,20 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "candy",
+  "title": "Guess the Fairy Tale by Emoji 📖 on Piano",
+  "description": "Once upon a time, there were three emojis.",
+  "question": "Which one was your favourite as a kid?",
+  "hashtags": ["fairytale", "emojiquiz"],
+  "tags": ["guess the fairy tale by emoji", "guess the fairy tale", "fairy tale quiz", "emoji quiz", "emoji quiz disney", "guess the emoji"],
+  "header": ["GUESS THE TALE", "FROM EMOJIS"],
+  "music": "swan_lake",
+  "questions": [
+    "👠 🎃 🕛 ; CINDERELLA",
+    "🍎 🪞 👸 ; SNOW WHITE",
+    "🐺 👧 🧺 ; LITTLE RED RIDING HOOD",
+    "🐷 🐷 🐷 ; THE THREE LITTLE PIGS",
+    "🌱 ☁️ 👦 ; JACK AND THE BEANSTALK"
+  ],
+  "finale": {"picture": "📖", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "📖👑⭐"}
+}

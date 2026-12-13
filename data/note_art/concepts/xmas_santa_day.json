@@ -1,0 +1,31 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Santa's Christmas Eve: 24 Hours on Piano 🎅⏰",
+  "description": "December 24th, hour by hour, from the first coffee to the last chimney.",
+  "question": "At what time do you open your gifts?",
+  "hashtags": ["christmas", "santa"],
+  "tags": ["christmas eve", "santa claus", "a day in the life of santa", "december 24", "christmas piano", "christmas music", "christmas story"],
+  "header": ["SANTA'S 24 HOURS", "BEFORE CHRISTMAS"],
+  "music": "god_rest_ye",
+  "cards": [
+    "⏰ ; WAKE UP ; 6:00 AM",
+    "☕ ; BIG COFFEE ; 6:30 AM",
+    "📜 ; CHECK THE LIST ; 8:00 AM",
+    "🧝 ; WAKE THE ELVES ; 9:00 AM",
+    "🎁 ; WRAP IT ALL ; 11:00 AM",
+    "🦌 ; FEED REINDEER ; 2:00 PM",
+    "🛷 ; LOAD SLEIGH ; 5:00 PM",
+    "🌨️ ; SNOWSTORM ; 7:00 PM",
+    "🚀 ; TAKE OFF! ; 8:00 PM",
+    "🌍 ; WORLD TOUR ; 10:00 PM",
+    "🕛 ; MIDNIGHT ; 12:00 AM",
+    "🏠 ; LAST CHIMNEY ; 4:00 AM",
+    "🍪 ; COOKIES ; 5:00 AM",
+    "🛌 ; FINALLY... ; 6:00 AM"
+  ],
+  "faces": ["santa:🥱", "santa:😀", "santa:😅", "santa:🥶", "santa:😱", "santa:🥵", "santa:😌"],
+  "finale": {"picture": "santa:😴", "text": ["SEE YOU", "NEXT YEAR"], "trail": "🎁⭐💤"}
+}

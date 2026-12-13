@@ -1,0 +1,21 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Guess the Christmas Song by Emoji 🎶🎄 on Piano",
+  "description": "Five songs you know by heart, hidden behind emojis.",
+  "question": "How many did you get out of 5?",
+  "hashtags": ["christmas", "emojiquiz"],
+  "tags": ["guess the christmas song emoji", "guess the christmas song", "christmas song emoji quiz", "christmas emoji quiz", "christmas quiz", "christmas piano"],
+  "header": ["GUESS THE XMAS SONG", "FROM EMOJIS"],
+  "music": "jingle_bells",
+  "questions": [
+    "🔔 🔔 🛷 ; JINGLE BELLS",
+    "🤫 🌙 ⭐ ; SILENT NIGHT",
+    "🔴 👃 🦌 ; RUDOLPH",
+    "⛄ 🎩 🥕 ; FROSTY",
+    "🌍 🎉 👼 ; JOY TO THE WORLD"
+  ],
+  "finale": {"picture": "🎶", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🎶🔔🎄"}
+}

@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "candy",
+  "priority": 2,
+  "title": "Cat vs Dog: Who Wins? 🐱🐶 on Piano",
+  "description": "Four rounds, one crown. Choose your side before the end.",
+  "question": "Team cat or team dog?",
+  "hashtags": ["catvsdog", "satisfying"],
+  "tags": ["cat vs dog", "cats vs dogs", "cat vs dog funny", "cat person or dog person", "who would win", "comparison"],
+  "header": ["CAT vs DOG", "WHO WINS?"],
+  "music": "toreador",
+  "a": "🐱 ; CAT",
+  "b": "🐶 ; DOG",
+  "rounds": [
+    "👃 ; SMELL ; GOOD ; AMAZING ; B",
+    "🌙 ; NIGHT VISION ; AMAZING ; GOOD ; A",
+    "🎾 ; PLAYING FETCH ; NEVER ; ALWAYS ; B",
+    "😴 ; SLEEP ; 15 HOURS ; 12 HOURS ; A"
+  ],
+  "finale": {"picture": "🐱 🐶", "text": ["IT'S A DRAW!", "LOVE BOTH"], "trail": "🐾❤️"}
+}

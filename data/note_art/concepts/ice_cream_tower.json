@@ -1,0 +1,26 @@
+{
+  "mechanic": "tower",
+  "format": "short",
+  "theme": "candy",
+  "title": "The Tallest Ice Cream in the World on Piano 🍦",
+  "description": "The ice cream man did not ask any questions.",
+  "question": "What are your 3 flavours?",
+  "hashtags": ["icecream", "satisfying"],
+  "tags": ["tallest ice cream", "ice cream", "giant ice cream", "ice cream tower", "50 scoops", "satisfying food"],
+  "header": ["ONE MORE SCOOP?", "JUST ONE MORE"],
+  "music": "la_cucaracha",
+  "width": 50,
+  "bottom": "CONE ; #d89a50 ; base ; 1",
+  "top": "CHERRY ; #f02840 ; ball ; 1",
+  "layers": [
+    "STRAWBERRY ; #ff8cb4 ; ball ; 1",
+    "MINT ; #8cf0c0 ; ball ; 1",
+    "CHOCO ; #8a5030 ; ball ; 1",
+    "VANILLA ; #fff0c0 ; ball ; 1",
+    "BLUE ; #64b4ff ; ball ; 1"
+  ],
+  "label": {"from": 1, "to": 50, "suffix": " SCOOPS"},
+  "faces": ["🙂", "😋", "😍", "😮", "🥶"],
+  "steps": 32,
+  "finale": {"picture": "🍦", "text": ["BRAIN", "FREEZE!"], "trail": "🍦🍒🍓"}
+}

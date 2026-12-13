@@ -1,0 +1,31 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "space",
+  "title": "Universe Size Comparison on Piano 🐜🌌 Ant → Milky Way",
+  "description": "Each step is bigger than the last one. You are somewhere at the beginning.",
+  "question": "Do you feel small now?",
+  "hashtags": ["sizecomparison", "satisfying"],
+  "tags": ["universe size comparison", "size comparison", "size comparison smallest to biggest", "how big is the universe", "planets size comparison", "comparison"],
+  "header": ["HOW BIG IS IT?", "ANT TO GALAXY"],
+  "music": "ode_to_joy",
+  "grow": [0.3, 1.0],
+  "faces": ["🔍", "🙂", "😃", "😮", "😲", "🤯"],
+  "cards": [
+    "🐜 ; ANT ; 5 MM",
+    "🐝 ; BEE ; 1.5 CM",
+    "🐁 ; MOUSE ; 9 CM",
+    "🐈 ; CAT ; 46 CM",
+    "🧍 ; YOU ; 1.7 M",
+    "🦒 ; GIRAFFE ; 5.5 M",
+    "🦖 ; T-REX ; 12 M",
+    "🐋 ; BLUE WHALE ; 30 M",
+    "🗽 ; LIBERTY ; 93 M",
+    "🏔️ ; EVEREST ; 8.8 KM",
+    "🌕 ; MOON ; 3,474 KM",
+    "🌍 ; EARTH ; 12,742 KM",
+    "☀️ ; SUN ; 1.4M KM",
+    "🌌 ; MILKY WAY ; 100,000 LY"
+  ],
+  "finale": {"picture": "🌌", "text": ["AND YOU", "ARE HERE"], "trail": "⭐🪐🌌"}
+}

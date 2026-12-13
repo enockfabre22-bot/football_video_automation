@@ -1,0 +1,25 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "The Last Christmas Gift Runs Away From Santa 🎁💨 on Piano",
+  "description": "It does not want to be unwrapped.",
+  "question": "Would you have let it go?",
+  "hashtags": ["christmas", "santa"],
+  "tags": ["christmas gift", "santa claus", "christmas story", "funny christmas", "christmas piano", "christmas music", "santa chase"],
+  "header": ["THE LAST GIFT", "IS RUNNING AWAY!"],
+  "music": "can_can",
+  "hunter": "santa:😤",
+  "runner": "🎁",
+  "caught": true,
+  "events": [
+    "3 ; 🧊 ; ICE! ; +",
+    "5 ; 🛷 ; SLEIGH ; -",
+    "8 ; 🍪 ; COOKIE BREAK ; +",
+    "11 ; 🦌 ; REINDEER HELP ; -",
+    "13 ; 🌨️ ; SNOWSTORM ; +",
+    "15 ; 🚀 ; TURBO SANTA ; -"
+  ],
+  "finale": {"picture": "santa:😆 🎁", "text": ["GOTCHA!"], "trail": "🎁⭐🔔"}
+}

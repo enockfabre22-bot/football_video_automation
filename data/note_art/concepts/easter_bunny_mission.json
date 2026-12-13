@@ -1,0 +1,18 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "season": ["03-14", "03-29"],
+  "theme": "candy",
+  "title": "Easter Bunny Hides 90 Eggs on Piano 🐰🥚",
+  "description": "The kids wake up in one minute. The dog is already awake.",
+  "question": "Where is the best hiding place?",
+  "hashtags": ["easter", "satisfying"],
+  "tags": ["easter bunny", "easter eggs", "easter egg hunt", "happy easter", "easter song", "easter music"],
+  "header": ["90 EGGS TO HIDE", "KIDS WAKE UP SOON!"],
+  "music": "spring",
+  "count": 90,
+  "icon": "🥚",
+  "hero": "🐰",
+  "obstacle": "🐕",
+  "finale": {"picture": "🐰 🥚", "text": ["HAPPY", "EASTER!"], "trail": "🥚🐣🌷"}
+}

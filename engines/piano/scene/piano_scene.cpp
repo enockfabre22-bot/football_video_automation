@@ -231,5 +231,6 @@ Scene* create_scene() {
     if (style == "premium") return make_premium_scene();
     if (style == "neon") return make_neon_scene();
     if (style == "liquid") return make_liquid_scene();
+    if (style == "noteart") return make_noteart_scene();
     return make_falling_scene();
 }

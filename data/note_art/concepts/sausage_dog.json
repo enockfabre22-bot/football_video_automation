@@ -1,0 +1,17 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "The Longest Sausage Dog in the World on Piano 🌭🐶",
+  "description": "His tail is in Monday. His nose is in Friday.",
+  "question": "What would you name him?",
+  "hashtags": ["dachshund", "satisfying"],
+  "tags": ["longest sausage dog", "sausage dog", "dachshund", "long dog", "funny dog", "how long"],
+  "header": ["THE LONGEST", "SAUSAGE DOG"],
+  "music": "entertainer",
+  "body": {"colors": ["#b0632e", "#b0632e", "#8c4a20"], "width": 36, "amp": 14, "wave": 5, "stripe": 18, "belly": "#e0a56a"},
+  "label": {"from": 1, "to": 60, "suffix": " METERS"},
+  "stickers": ["🦴", "🎾", "🐿️", "🌭", "🥏", "🐈"],
+  "faces": ["🙂", "😊", "😄", "😂", "😍"],
+  "finale": {"picture": "🐶", "text": ["GOOD BOY!"], "trail": "🦴🐾🎾"}
+}

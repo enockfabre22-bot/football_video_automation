@@ -1,0 +1,25 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "Cupid Is Chasing Him on Piano 💘🏃 Single or Not?",
+  "description": "He said he would stay single this year.",
+  "question": "Single or taken this year?",
+  "hashtags": ["valentinesday", "satisfying"],
+  "tags": ["cupid", "valentine's day", "valentine's day funny", "single on valentine's day", "love story", "piano story"],
+  "header": ["HE WANTS TO", "STAY SINGLE"],
+  "music": "can_can",
+  "hunter": "💘",
+  "runner": "🏃",
+  "caught": true,
+  "events": [
+    "2 ; 🙉 ; NO THANKS ; +",
+    "5 ; 🌹 ; ROSES ; -",
+    "8 ; 🎮 ; GAME NIGHT ; +",
+    "10 ; 👩 ; SHE SMILES ; -",
+    "12 ; 🍕 ; PIZZA ALONE ; +",
+    "15 ; 🎻 ; VIOLIN! ; -"
+  ],
+  "finale": {"picture": "💘 😍", "text": ["GOT HIM!"], "trail": "💘❤️🌹"}
+}

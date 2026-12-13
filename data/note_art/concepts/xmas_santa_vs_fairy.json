@@ -1,0 +1,23 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Santa vs Tooth Fairy: Who Wins? 🎅🧚 on Piano",
+  "description": "Two legends, four rounds, zero days off. Well, almost.",
+  "question": "Who deserves a raise?",
+  "hashtags": ["christmas", "santa"],
+  "tags": ["santa vs tooth fairy", "santa claus", "tooth fairy", "funny christmas", "christmas piano", "comparison"],
+  "header": ["SANTA vs TOOTH FAIRY", "WHO WORKS HARDER?"],
+  "music": "toreador",
+  "a": "santa:😀 ; SANTA",
+  "b": "🧚 ; FAIRY",
+  "rounds": [
+    "📅 ; NIGHTS A YEAR ; ONLY 1 ; ALL 365 ; B",
+    "🎁 ; BEST GIFT ; TOYS ; COINS ; A",
+    "🍪 ; SNACKS ; COOKIES ; TEETH?! ; A",
+    "🤫 ; SILENCE ; HO HO HO ; NINJA ; B",
+    "🦷 ; HELPERS ; 1000 ELVES ; NOBODY ; B"
+  ],
+  "finale": {"picture": "🧚", "text": ["SHE NEVER", "TAKES A BREAK"], "trail": "🎁🦷⭐"}
+}

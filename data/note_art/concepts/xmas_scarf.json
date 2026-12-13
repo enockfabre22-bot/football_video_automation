@@ -1,0 +1,18 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Santa's Scarf Is TOO Long 🧣🎅 on Piano",
+  "description": "Mrs. Claus knitted all year long. She may have gone too far.",
+  "question": "How long did you think it was?",
+  "hashtags": ["christmas", "santa"],
+  "tags": ["santa scarf", "santa claus", "longest scarf", "funny christmas", "christmas piano", "christmas music", "how long"],
+  "header": ["HOW LONG IS", "SANTA'S SCARF?!"],
+  "music": "god_rest_ye",
+  "body": {"colors": ["#e8283a", "#f4f6ff", "#e8283a", "#1f9a55"], "width": 30, "amp": 19, "wave": 4, "stripe": 14},
+  "label": {"from": 1, "to": 300, "suffix": " METERS"},
+  "stickers": ["🦌", "🎁", "⛄", "🔔", "🍪", "🧦"],
+  "faces": ["🙂", "😄", "😯", "😮", "😳"],
+  "finale": {"picture": "santa:😅", "text": ["COZY AT LAST!"], "trail": "🧣🎁🔔"}
+}

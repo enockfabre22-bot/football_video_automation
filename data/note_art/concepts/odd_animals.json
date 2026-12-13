@@ -1,0 +1,14 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "theme": "forest",
+  "title": "Find the Odd Animal Out on Piano 🐺👀",
+  "description": "The last grid is unfair. I know.",
+  "question": "Which grid got you?",
+  "hashtags": ["eyetest", "oddoneout"],
+  "tags": ["find the odd one out", "find the odd emoji out", "animal puzzle", "odd one out emoji", "eye test", "brain test"],
+  "header": ["ONE ANIMAL", "DOESN'T BELONG"],
+  "music": "spring",
+  "puzzles": ["🐶 🐻", "🐭 🐹", "🐊 🦎", "🐬 🦈", "🐺 🦝"],
+  "finale": {"picture": "🧐", "text": ["HOW MANY", "OUT OF 5?"], "trail": "🐾🐺🐭"}
+}

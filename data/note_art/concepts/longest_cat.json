@@ -1,0 +1,17 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "candy",
+  "priority": 3,
+  "title": "The Longest Cat in the World on Piano 🐱",
+  "description": "It just keeps going. And going. And going.",
+  "question": "How long did you think it was?",
+  "hashtags": ["cat", "satisfying"],
+  "tags": ["longest cat", "longest cat in the world", "long cat", "funny cat", "cat piano", "how long"],
+  "header": ["HOW LONG IS", "THIS CAT?!"],
+  "music": "swan_lake",
+  "body": {"colors": ["#ffb03c", "#e0862a"], "width": 34, "amp": 17, "wave": 4, "belly": "#ffe2b0"},
+  "label": {"from": 1, "to": 100, "suffix": " METERS"},
+  "stickers": ["🐭", "🐟", "🧶", "🦋", "🐦", "🥛"],
+  "finale": {"picture": "🐱", "text": ["FINALLY!"], "trail": "🐟🐾🧶"}
+}

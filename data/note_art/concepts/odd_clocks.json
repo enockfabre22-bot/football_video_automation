@@ -1,0 +1,14 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "theme": "night",
+  "title": "Find the Odd Clock Out on Piano 🕐👀",
+  "description": "All the clocks agree. Except one.",
+  "question": "How fast were you?",
+  "hashtags": ["eyetest", "oddoneout"],
+  "tags": ["find the odd one out", "find the odd emoji out", "spot the difference", "odd one out emoji", "eye test", "brain test"],
+  "header": ["ONE CLOCK", "IS WRONG"],
+  "music": "symphony_5",
+  "puzzles": ["🕛 🕕", "🕒 🕘", "🕐 🕑", "🕗 🕖", "🕓 🕔"],
+  "finale": {"picture": "⏰", "text": ["HOW MANY", "OUT OF 5?"], "trail": "⏰🕐🕕"}
+}

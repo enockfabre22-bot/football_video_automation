@@ -1,0 +1,20 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "Emoji Math Quiz on Piano 🍳🧮 What Do You Cook?",
+  "description": "Ingredient plus ingredient equals what?",
+  "question": "What should I cook next?",
+  "hashtags": ["emojimath", "emojiquiz"],
+  "tags": ["emoji math", "emoji math quiz", "emoji quiz food", "emoji quiz", "guess the food by emoji", "food riddle"],
+  "header": ["EMOJI KITCHEN MATH", "WHAT DO WE GET?"],
+  "music": "yankee_doodle",
+  "questions": [
+    "🥛 🧊 🍓 ; MILKSHAKE ; 🥤",
+    "🍞 🧀 🔥 ; GRILLED CHEESE ; 🥪",
+    "🥚 🔥 🧂 ; FRIED EGG ; 🍳",
+    "🌽 🔥 💥 ; POPCORN ; 🍿",
+    "🍋 💧 🍬 ; LEMONADE ; 🧃"
+  ],
+  "finale": {"picture": "🍳", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🍳🥤🍿"}
+}

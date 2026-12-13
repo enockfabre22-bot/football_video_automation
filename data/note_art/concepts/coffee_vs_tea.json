@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "Coffee vs Tea: Who Wins? ☕🍵 on Piano",
+  "description": "Five rounds before breakfast.",
+  "question": "Coffee or tea?",
+  "hashtags": ["coffee", "satisfying"],
+  "tags": ["coffee vs tea", "coffee or tea", "coffee vs tea caffeine", "coffee", "tea", "comparison"],
+  "header": ["COFFEE vs TEA", "THE FINAL BATTLE"],
+  "music": "entertainer",
+  "a": "☕ ; COFFEE",
+  "b": "🍵 ; TEA",
+  "rounds": [
+    "⚡ ; CAFFEINE ; 95 MG ; 47 MG ; A",
+    "📜 ; AGE ; 600 YEARS ; 5,000 YEARS ; B",
+    "🌍 ; WORLD RANK ; NUMBER 3 ; NUMBER 2 ; B",
+    "⏰ ; MONDAY 7 AM ; LIFESAVER ; NICE TRY ; A",
+    "🎨 ; ART ON TOP ; HEARTS ; NOPE ; A"
+  ],
+  "finale": {"picture": "☕", "text": ["COFFEE WINS", "...TODAY"], "trail": "☕🍵🍪"}
+}

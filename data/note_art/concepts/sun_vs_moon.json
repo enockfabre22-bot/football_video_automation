@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "space",
+  "title": "Sun vs Moon: Who Wins? ☀️🌙 on Piano",
+  "description": "One of them has had visitors.",
+  "question": "Are you a day or a night person?",
+  "hashtags": ["moon", "satisfying"],
+  "tags": ["sun vs moon", "sun and moon", "day or night", "morning person or night owl", "space facts", "comparison"],
+  "header": ["SUN vs MOON", "DAY OR NIGHT?"],
+  "music": "swan_lake",
+  "a": "☀️ ; SUN",
+  "b": "🌙 ; MOON",
+  "rounds": [
+    "📏 ; SIZE ; 1.4M KM ; 3,474 KM ; A",
+    "👣 ; HUMAN VISITS ; NEVER ; 6 LANDINGS ; B",
+    "🏖️ ; TAN ; PERFECT ; IMPOSSIBLE ; A",
+    "💋 ; FIRST KISS ; TOO BRIGHT ; PERFECT ; B",
+    "🌊 ; MOVES OCEANS ; A LITTLE ; EVERY DAY ; B"
+  ],
+  "finale": {"picture": "🌙", "text": ["GOOD", "NIGHT"], "trail": "🌙☀️⭐"}
+}

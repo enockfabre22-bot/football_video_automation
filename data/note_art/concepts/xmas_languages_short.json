@@ -1,0 +1,32 @@
+{
+  "mechanic": "tour",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Merry Christmas in Different Languages 🎄🌍 on Piano",
+  "description": "Can you say all of them?",
+  "question": "How do you say Merry Christmas in your language?",
+  "hashtags": ["christmas", "flags"],
+  "tags": ["merry christmas in different languages", "merry christmas in all languages", "christmas around the world", "christmas piano", "languages", "flags of the world"],
+  "header": ["MERRY CHRISTMAS", "IN 14 LANGUAGES"],
+  "music": "joy_to_the_world",
+  "hero": "santa",
+  "faces": ["😀", "😄", "😊", "🤗", "🥳"],
+  "stops": [
+    "fr JOYEUX NOEL",
+    "es FELIZ NAVIDAD",
+    "it BUON NATALE",
+    "de FROHE WEIHNACHTEN",
+    "pt FELIZ NATAL",
+    "se GOD JUL",
+    "fi HYVAA JOULUA",
+    "pl WESOLYCH SWIAT",
+    "jp MERII KURISUMASU",
+    "id SELAMAT NATAL",
+    "ph MALIGAYANG PASKO",
+    "gr KALA CHRISTOUGENNA",
+    "ie NOLLAIG SHONA",
+    "gb MERRY CHRISTMAS"
+  ],
+  "finale": {"picture": "🎄 🌍", "text": ["AND IN YOUR", "LANGUAGE?"], "trail": "🎄🔔⭐🎁"}
+}

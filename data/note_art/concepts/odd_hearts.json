@@ -1,0 +1,15 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "Find the Odd Heart Out on Piano ❤️👀",
+  "description": "Someone is hiding in every grid.",
+  "question": "Did you find all 5?",
+  "hashtags": ["valentinesday", "oddoneout"],
+  "tags": ["find the odd one out", "find the odd heart", "valentine's day", "valentine's day game", "odd one out emoji", "eye test"],
+  "header": ["FIND THE", "DIFFERENT HEART"],
+  "music": "bridal_chorus",
+  "puzzles": ["❤️ ♥️", "💗 💖", "💕 💞", "🌹 🌷", "😍 🥰"],
+  "finale": {"picture": "💘", "text": ["HOW MANY", "OUT OF 5?"], "trail": "❤️💖💞"}
+}

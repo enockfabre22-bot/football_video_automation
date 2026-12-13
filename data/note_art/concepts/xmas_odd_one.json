@@ -1,0 +1,15 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Find the Odd One Out: Christmas Edition 🎄👀 on Piano",
+  "description": "One intruder hides in every grid.",
+  "question": "How many did you find?",
+  "hashtags": ["christmas", "oddoneout"],
+  "tags": ["find the odd one out christmas", "find the odd one out", "christmas puzzle", "christmas game", "find the odd emoji out", "christmas piano"],
+  "header": ["FIND THE", "CHRISTMAS INTRUDER"],
+  "music": "jingle_bells_short",
+  "puzzles": ["🎅 🤶", "🎄 🌲", "🔔 🛎️", "🍪 🥠", "⛄ ☃️"],
+  "finale": {"picture": "🧐", "text": ["HOW MANY", "OUT OF 5?"], "trail": "🎄🔔🍪"}
+}

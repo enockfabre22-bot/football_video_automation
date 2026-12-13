@@ -38,6 +38,12 @@ def mux(video, audio, work):
 
 
 def thumbnail(video, work, meta):
+    raw = work / "piano" / "thumb_raw.png"
+    if meta.get("thumb_text") and raw.exists():              # note art 16:9 : image rendue par la scène, piano bien visible
+        import noteart_thumb
+        noteart_thumb.finish(raw, meta["thumb_text"], work / "thumbnail_source.jpg")
+        log("Miniature générée (images sur le piano + texte)")
+        return
     frame = work / "piano" / "thumb_frame.png"
     res = subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
                           "-ss", f"{meta.get('thumb_time', 3.0):.2f}", "-i", str(video),

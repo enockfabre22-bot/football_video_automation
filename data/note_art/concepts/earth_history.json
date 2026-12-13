@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "rise",
+  "title": "History of Earth on Piano 🌍 4.5 Billion Years in 13 Seconds",
+  "description": "Dinosaurs show up late. You show up at the very last note.",
+  "question": "Which era would you visit?",
+  "hashtags": ["earth", "satisfying"],
+  "tags": ["history of earth", "history of the world", "evolution of the world", "dinosaurs", "earth timeline", "evolution"],
+  "header": ["EARTH'S LIFE STORY", "IN 13 SECONDS"],
+  "music": "ode_to_joy",
+  "cards": [
+    "☄️ ; A HOT ROCK ; 4.5B YEARS",
+    "🌊 ; OCEANS ; 4B YEARS",
+    "🦠 ; FIRST LIFE ; 3.7B YEARS",
+    "🪼 ; JELLYFISH ; 600M YEARS",
+    "🐟 ; FISH ; 500M YEARS",
+    "🐸 ; ON LAND! ; 370M YEARS",
+    "🦕 ; DINOSAURS ; 230M YEARS",
+    "🐦 ; BIRDS ; 150M YEARS",
+    "💥 ; BAD DAY ; 66M YEARS",
+    "🧍 ; HUMANS ; 300K YEARS",
+    "🔺 ; PYRAMIDS ; 4,500 YEARS",
+    "📱 ; PHONES ; YESTERDAY"
+  ],
+  "faces": ["🥵", "😮", "🔬", "🙂", "😯", "😲", "😱", "😎"],
+  "finale": {"picture": "🌍", "text": ["AND NOW:", "YOU"], "trail": "🌍🦕⭐"}
+}

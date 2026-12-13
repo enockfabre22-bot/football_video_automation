@@ -1,0 +1,20 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "priority": 2,
+  "title": "Guess the Country by Emoji 🌍 on Piano",
+  "description": "Three clues, three seconds, one flag.",
+  "question": "Is your country on the list?",
+  "hashtags": ["guessthecountry", "emojiquiz"],
+  "tags": ["guess the country by emoji", "guess the country", "emoji quiz countries", "emoji quiz", "geography quiz", "guess the emoji"],
+  "header": ["GUESS THE COUNTRY", "FROM 3 EMOJIS"],
+  "music": "can_can",
+  "questions": [
+    "🥐 🧀 🎨 ; FRANCE ; flag:fr",
+    "🍣 🗻 🌸 ; JAPAN ; flag:jp",
+    "🦘 🐨 🏄 ; AUSTRALIA ; flag:au",
+    "🌮 🌵 💀 ; MEXICO ; flag:mx",
+    "🐫 🏜️ 🔺 ; EGYPT ; flag:eg"
+  ],
+  "finale": {"picture": "🌍", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🌍⭐"}
+}

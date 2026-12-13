@@ -1,0 +1,17 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "fire",
+  "title": "The Longest Noodle in the World on Piano 🍜 Don't Break It!",
+  "description": "Grandpa's rule: never cut the noodle.",
+  "question": "Could you eat it in one go?",
+  "hashtags": ["ramen", "satisfying"],
+  "tags": ["longest noodle", "longest noodle in the world", "ramen", "satisfying food", "noodles", "how long"],
+  "header": ["ONE NOODLE", "HOW LONG IS IT?"],
+  "music": "drunken_sailor",
+  "body": {"colors": ["#ffe6a0", "#ffd778"], "width": 16, "amp": 26, "wave": 2.5, "stripe": 30},
+  "label": {"from": 1, "to": 999, "suffix": " METERS"},
+  "stickers": ["🥢", "🥚", "🍤", "🌶️", "🥕", "🍥"],
+  "faces": ["😋", "😯", "😮", "😳", "🥵"],
+  "finale": {"picture": "🍜", "text": ["SLURP!"], "trail": "🍜🥢🌶️"}
+}

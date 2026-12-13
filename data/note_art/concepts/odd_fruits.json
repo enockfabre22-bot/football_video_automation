@@ -1,0 +1,14 @@
+{
+  "mechanic": "odd_one",
+  "format": "short",
+  "theme": "forest",
+  "title": "Find the Odd One Out on Piano 🍎👀 Can You Get 5/5?",
+  "description": "Five grids, one intruder in each. It gets bigger.",
+  "question": "How many did you find?",
+  "hashtags": ["eyetest", "oddoneout"],
+  "tags": ["find the odd one out", "find the odd emoji out", "fruit puzzle", "odd one out emoji", "eye test", "brain test"],
+  "header": ["FIND THE", "DIFFERENT ONE"],
+  "music": "eine_kleine",
+  "puzzles": ["🍎 🍅", "🍋 🍌", "🍓 🍒", "🥑 🥝", "🍊 🍑"],
+  "finale": {"picture": "🧐", "text": ["HOW MANY", "OUT OF 5?"], "trail": "🍎🍋🍓🥝"}
+}

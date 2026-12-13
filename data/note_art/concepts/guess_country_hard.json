@@ -1,0 +1,20 @@
+{
+  "mechanic": "quiz",
+  "format": "short",
+  "theme": "fire",
+  "title": "Guess the Country by Emoji: HARD 🌍🔥 on Piano",
+  "description": "The clues are fair. You will still be angry.",
+  "question": "How many did you really get?",
+  "hashtags": ["guessthecountry", "emojiquiz"],
+  "tags": ["guess the country by emoji hard", "guess the country by emoji", "guess the country", "emoji quiz hard", "geography quiz", "emoji quiz"],
+  "header": ["GUESS THE COUNTRY", "HARD MODE"],
+  "music": "mountain_king",
+  "questions": [
+    "🦙 🥔 ⛰️ ; PERU ; flag:pe",
+    "🌋 🧊 🐴 ; ICELAND ; flag:is",
+    "🍫 ⌚ 🏔️ ; SWITZERLAND ; flag:ch",
+    "🐘 🍵 🏏 ; SRI LANKA ; flag:lk",
+    "🌷 🚲 🧀 ; NETHERLANDS ; flag:nl"
+  ],
+  "finale": {"picture": "🥵", "text": ["YOUR SCORE", "OUT OF 5?"], "trail": "🌍🔥"}
+}

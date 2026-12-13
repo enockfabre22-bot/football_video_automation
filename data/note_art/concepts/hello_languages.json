@@ -1,0 +1,30 @@
+{
+  "mechanic": "tour",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Hello in Different Languages 👋🌍 on Piano",
+  "description": "You can be polite in 14 more countries now.",
+  "question": "Say hello in your language!",
+  "hashtags": ["languages", "flags"],
+  "tags": ["hello in different languages", "how to say hello in different languages", "hello in 14 languages", "languages", "flags of the world", "countries of the world"],
+  "header": ["SAY HELLO", "IN 14 LANGUAGES"],
+  "music": "ode_to_joy",
+  "faces": ["👋", "😀", "😊", "🤗"],
+  "stops": [
+    "us HELLO",
+    "fr BONJOUR",
+    "es HOLA",
+    "it CIAO",
+    "de HALLO",
+    "br OLA",
+    "jp KONNI CHIWA",
+    "cn NI HAO",
+    "kr ANNYEONG",
+    "in NAMASTE",
+    "sa MARHABA",
+    "tr MERHABA",
+    "ke JAMBO",
+    "th SAWASDEE"
+  ],
+  "finale": {"picture": "👋 🌍", "text": ["SAY IT IN", "YOUR LANGUAGE"], "trail": "👋🌍⭐"}
+}

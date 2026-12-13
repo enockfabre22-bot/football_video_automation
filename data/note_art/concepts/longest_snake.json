@@ -1,0 +1,18 @@
+{
+  "mechanic": "endless",
+  "format": "short",
+  "theme": "forest",
+  "priority": 2,
+  "title": "The Longest Snake in the World on Piano 🐍 It Ate Everything",
+  "description": "A shoe, a guitar, a whole birthday cake. Where is its head?",
+  "question": "What was the weirdest thing it ate?",
+  "hashtags": ["snake", "satisfying"],
+  "tags": ["longest snake", "longest snake in the world", "snake game", "giant snake", "funny animals", "how long"],
+  "header": ["THIS SNAKE", "ATE EVERYTHING"],
+  "music": "mountain_king",
+  "body": {"colors": ["#46c84a", "#1f9436", "#f0d23c"], "width": 24, "amp": 22, "wave": 3, "stripe": 9},
+  "label": {"from": 1, "to": 80, "suffix": " METERS"},
+  "stickers": ["👟", "🎸", "🎂", "⏰", "🧸", "🍔", "📺", "🪑"],
+  "faces": ["🙂", "😯", "😮", "😱", "🤢"],
+  "finale": {"picture": "🐍", "text": ["BURP!"], "trail": "🐍👟🎂"}
+}

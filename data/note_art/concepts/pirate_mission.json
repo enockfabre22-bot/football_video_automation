@@ -1,0 +1,17 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "theme": "ocean",
+  "title": "Pirate Treasure on a Sinking Ship 🏴‍☠️💰 on Piano",
+  "description": "80 coins. One minute. One giant octopus.",
+  "question": "Gold or your life?",
+  "hashtags": ["pirate", "satisfying"],
+  "tags": ["pirate treasure", "pirate", "sinking ship", "treasure hunt", "pirate music", "drunken sailor piano"],
+  "header": ["80 COINS TO SAVE", "THE SHIP IS SINKING"],
+  "music": "drunken_sailor",
+  "count": 80,
+  "icon": "🪙",
+  "hero": "🦜",
+  "obstacle": "🐙",
+  "finale": {"picture": "🦜 💰", "text": ["HE FORGOT", "THE BOAT"], "trail": "🪙⚓💎"}
+}

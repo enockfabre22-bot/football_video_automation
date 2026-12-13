@@ -1,0 +1,32 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "priority": 2,
+  "title": "A Love Story in 14 Pictures on Piano ❤️",
+  "description": "They met because of the rain. Keep watching until the last one.",
+  "question": "How did you meet yours?",
+  "hashtags": ["valentinesday", "satisfying"],
+  "tags": ["love story", "love story piano", "valentine's day", "valentine's day piano", "romantic piano", "emotional piano"],
+  "header": ["A LOVE STORY", "IN 14 PICTURES"],
+  "music": "swan_lake",
+  "cards": [
+    "🌧️ ; IT RAINS ; DAY 1",
+    "☂️ ; ONE UMBRELLA ; DAY 1",
+    "👀 ; HELLO ; DAY 1",
+    "☕ ; COFFEE? ; DAY 3",
+    "💬 ; 47 MESSAGES ; DAY 4",
+    "🎬 ; SAME MOVIE ; DAY 9",
+    "💋 ; FINALLY ; DAY 16",
+    "💔 ; A FIGHT ; DAY 200",
+    "🌹 ; SORRY ; DAY 201",
+    "💍 ; YES! ; YEAR 3",
+    "👰 🤵 ; PARTY ; YEAR 4",
+    "👶 ; NUMBER 3 ; YEAR 6",
+    "🏡 ; NOISY HOME ; YEAR 12",
+    "☂️ ; SAME UMBRELLA ; YEAR 50"
+  ],
+  "faces": ["🙂", "😯", "😊", "😍", "😚", "🥰", "😭", "🥹", "😍", "🥳", "🥲"],
+  "finale": {"picture": "👴 ❤️ 👵", "text": ["STILL RAINING"], "trail": "❤️☂️🌹"}
+}

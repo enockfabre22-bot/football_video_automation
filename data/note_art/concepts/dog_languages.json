@@ -1,0 +1,31 @@
+{
+  "mechanic": "tour",
+  "format": "short",
+  "theme": "candy",
+  "priority": 2,
+  "title": "Dog Sounds in Different Countries 🐶🌍 on Piano",
+  "description": "Same dog. Fourteen different opinions.",
+  "question": "What does a dog say in your language?",
+  "hashtags": ["dog", "flags"],
+  "tags": ["dog sounds in different countries", "animal sounds in different languages", "dog barks in different countries", "dog barking", "languages", "flags of the world"],
+  "header": ["HOW DOGS BARK", "AROUND THE WORLD"],
+  "music": "yankee_doodle",
+  "faces": ["🐶", "🐕", "🐩", "🦮"],
+  "stops": [
+    "us WOOF",
+    "fr OUAF",
+    "es GUAU",
+    "it BAU",
+    "de WAU",
+    "pt AU AU",
+    "pl HAU",
+    "tr HAV",
+    "ru GAV",
+    "vn GAU",
+    "cn WANG",
+    "kr MUNG",
+    "jp WAN WAN",
+    "id GUK GUK"
+  ],
+  "finale": {"picture": "🐶", "text": ["WHAT ABOUT", "YOURS?"], "trail": "🐾🦴"}
+}

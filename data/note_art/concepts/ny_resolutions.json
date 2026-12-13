@@ -1,0 +1,31 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "season": ["12-28", "01-12"],
+  "until": "2027-01-15",
+  "theme": "gold",
+  "title": "New Year's Resolutions Be Like 😂 on Piano",
+  "description": "January 1st: new me. January 9th: let's not talk about it.",
+  "question": "How long did yours last?",
+  "hashtags": ["newyear", "satisfying"],
+  "tags": ["new year's resolutions", "new year's resolutions be like", "new year 2027", "funny new year", "gym in january", "relatable"],
+  "header": ["MY 2027 RESOLUTIONS", "DAY BY DAY"],
+  "music": "can_can",
+  "cards": [
+    "🎆 ; NEW ME! ; DAY 1",
+    "🏋️ ; GYM ; DAY 2",
+    "🥗 ; SALAD ; DAY 3",
+    "🏃 ; 10 KM RUN ; DAY 4",
+    "🧘 ; YOGA AT 5 AM ; DAY 5",
+    "🤕 ; EVERYTHING HURTS ; DAY 6",
+    "🌧️ ; IT RAINS ; DAY 7",
+    "🛌 ; REST DAY ; DAY 8",
+    "🍪 ; JUST ONE ; DAY 9",
+    "🍕 ; IT HAS VEGGIES ; DAY 10",
+    "🎮 ; FINGER WORKOUT ; DAY 11",
+    "🍟 🍔 🍩 ; CHEAT DAY ; DAY 12",
+    "🛋️ ; OLD ME ; DAY 13"
+  ],
+  "faces": ["🤩", "💪", "😤", "🥵", "😇", "🤕", "😒", "😴", "🤭", "😅", "😎", "😋", "🙃"],
+  "finale": {"picture": "🛋️ 🍕", "text": ["MAYBE", "IN 2028"], "trail": "🍕🛋️💤"}
+}

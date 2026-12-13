@@ -1,0 +1,23 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "season": ["02-01", "02-14"],
+  "theme": "love",
+  "title": "Single vs Couple on Valentine's Day 💔❤️ on Piano",
+  "description": "Five rounds. Somebody is eating the chocolate alone, and happy.",
+  "question": "Team single or team couple?",
+  "hashtags": ["valentinesday", "satisfying"],
+  "tags": ["single vs couple", "valentine's day", "valentine's day funny", "single on valentine's day", "relationship", "comparison"],
+  "header": ["SINGLE vs COUPLE", "WHO WINS?"],
+  "music": "entertainer",
+  "a": "😎 ; SINGLE",
+  "b": "🥰 ; COUPLE",
+  "rounds": [
+    "🛏️ ; BED SPACE ; 100% ; 12% ; A",
+    "🍟 ; FRIES ; ALL MINE ; STOLEN ; A",
+    "🥶 ; COLD NIGHTS ; BLANKET ; HUGS ; B",
+    "📺 ; WHAT TO WATCH ; 1 SECOND ; 2 HOURS ; A",
+    "📸 ; PHOTOS ; SELFIE ; SO CUTE ; B"
+  ],
+  "finale": {"picture": "🍫", "text": ["CHOCOLATE", "WINS"], "trail": "🍫❤️😎"}
+}

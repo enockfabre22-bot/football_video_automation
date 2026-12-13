@@ -1,0 +1,22 @@
+{
+  "mechanic": "versus",
+  "format": "short",
+  "theme": "night",
+  "title": "Human Brain vs Phone 🧠📱 Who Wins? on Piano",
+  "description": "One of them has a better battery.",
+  "question": "Who do you trust more?",
+  "hashtags": ["brain", "satisfying"],
+  "tags": ["human brain vs phone", "brain vs phone", "brain vs computer", "human brain facts", "comparison", "who would win"],
+  "header": ["BRAIN vs PHONE", "WHO IS SMARTER?"],
+  "music": "turkish_march",
+  "a": "🧠 ; BRAIN",
+  "b": "📱 ; PHONE",
+  "rounds": [
+    "🧮 ; MATH ; SLOW ; INSTANT ; B",
+    "🔋 ; BATTERY ; 80 YEARS ; 1 DAY ; A",
+    "🧭 ; DIRECTIONS ; LOST ; PERFECT ; B",
+    "💭 ; DREAMS ; EVERY NIGHT ; ERROR ; A",
+    "😂 ; JOKES ; GENIUS ; COPY PASTE ; A"
+  ],
+  "finale": {"picture": "🧠", "text": ["CHARGE IT", "WITH SLEEP"], "trail": "🧠⚡📱"}
+}

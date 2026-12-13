@@ -1,0 +1,28 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "night",
+  "title": "Evolution of Phones on Piano 📞📱 150 Years",
+  "description": "It got smaller, then bigger, then we forgot it makes calls.",
+  "question": "What was your first phone?",
+  "hashtags": ["evolution", "satisfying"],
+  "tags": ["evolution of phones", "phone evolution", "history of phones", "iphone evolution", "evolution of"],
+  "header": ["150 YEARS", "OF PHONES"],
+  "music": "entertainer",
+  "step": 3,
+  "bpm": [138, 200],
+  "cards": [
+    "☎️ ; FIRST CALL ; 1876",
+    "📞 ; AT HOME ; 1920",
+    "📟 ; PAGER ; 1980",
+    "🧱 ; THE BRICK ; 1984",
+    "📠 ; FAX ; 1990",
+    "🐍 ; SNAKE GAME ; 1998",
+    "📸 ; WITH CAMERA ; 2002",
+    "📱 ; NO BUTTONS ; 2007",
+    "🤳 ; SELFIES ; 2013",
+    "🤖 ; IT TALKS BACK ; 2025"
+  ],
+  "faces": ["😮", "🙂", "😐", "🤨", "💪", "😍", "😀", "🤩", "😘", "😳"],
+  "finale": {"picture": "📵", "text": ["CAN YOU", "LIVE WITHOUT?"], "trail": "📱📞📟"}
+}

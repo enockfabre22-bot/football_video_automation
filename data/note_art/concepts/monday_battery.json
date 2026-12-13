@@ -1,0 +1,25 @@
+{
+  "mechanic": "timeline",
+  "format": "short",
+  "theme": "candy",
+  "title": "Your Battery From Monday to Sunday on Piano 🔋",
+  "description": "This is scientifically accurate.",
+  "question": "What is your battery at right now?",
+  "hashtags": ["monday", "satisfying"],
+  "tags": ["monday mood", "weekly energy", "work week", "weekend", "relatable", "battery"],
+  "header": ["MY BATTERY", "EVERY WEEK"],
+  "music": "entertainer",
+  "step": 3,
+  "cards": [
+    "☕ ; MONDAY ; 12%",
+    "😵 ; TUESDAY ; 9%",
+    "🐫 ; WEDNESDAY ; 21%",
+    "🤏 ; THURSDAY ; 38%",
+    "🎉 ; FRIDAY 5 PM ; 100%",
+    "🕺 ; SATURDAY ; 140%",
+    "🛋️ ; SUNDAY AM ; 80%",
+    "😰 ; SUNDAY 8 PM ; 4%"
+  ],
+  "faces": ["😩", "😵", "😐", "🙂", "🤩", "😎", "😌", "😱"],
+  "finale": {"picture": "😱", "text": ["IT'S MONDAY", "AGAIN"], "trail": "🔋☕🎉"}
+}

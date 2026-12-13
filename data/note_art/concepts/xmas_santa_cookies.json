@@ -1,0 +1,17 @@
+{
+  "mechanic": "counter",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "title": "Santa Eats 1,000,000 Cookies on Piano 🍪🎅",
+  "description": "One cookie per house. That is the deal.",
+  "question": "How many could you eat?",
+  "hashtags": ["christmas", "santa"],
+  "tags": ["santa cookies", "santa eating cookies", "santa claus", "christmas cookies", "1 million cookies", "christmas piano", "christmas music"],
+  "header": ["SANTA EATS", "1,000,000 COOKIES"],
+  "music": "jingle_bells_short",
+  "label": {"from": 1, "to": 1000000},
+  "center": {"type": "fill", "emoji": "🍪"},
+  "faces": ["santa:😀", "santa:😋", "santa:😋", "santa:🙂", "santa:😐", "santa:😓", "santa:🥴", "santa:🤢"],
+  "finale": {"picture": "santa:🤢", "text": ["TOO MANY", "COOKIES"], "trail": "🍪🥛"}
+}

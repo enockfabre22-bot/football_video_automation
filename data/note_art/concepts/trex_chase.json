@@ -1,0 +1,24 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "theme": "fire",
+  "priority": 2,
+  "title": "Can You Outrun a T-Rex? 🦖 on Piano",
+  "description": "Short arms. Long legs. Very bad mood.",
+  "question": "Would you survive?",
+  "hashtags": ["trex", "satisfying"],
+  "tags": ["t-rex chase", "can you outrun a t-rex", "t-rex", "dinosaur", "dinosaur chase", "piano story"],
+  "header": ["CAN HE OUTRUN", "A T-REX?"],
+  "music": "mountain_king",
+  "hunter": "🦖",
+  "runner": "🏃",
+  "events": [
+    "2 ; 🪨 ; HE TRIPS ; -",
+    "4 ; 🌴 ; TREE DODGE ; +",
+    "7 ; 🍌 ; DINO SLIPS ; +",
+    "9 ; 🕳️ ; A HOLE! ; -",
+    "12 ; 🥵 ; OUT OF BREATH ; -",
+    "14 ; 🌋 ; ERUPTION! ; +"
+  ],
+  "finale": {"picture": "🌋 😮", "text": ["SAVED BY", "A VOLCANO"], "trail": "🦖🌋🦴"}
+}

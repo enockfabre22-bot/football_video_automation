@@ -1,0 +1,24 @@
+{
+  "mechanic": "chase",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "You vs Your Alarm Clock on Piano ⏰😴",
+  "description": "Five more minutes. Just five.",
+  "question": "How many alarms do you need?",
+  "hashtags": ["alarmclock", "satisfying"],
+  "tags": ["alarm clock", "5 more minutes", "monday morning", "waking up", "relatable", "funny piano"],
+  "header": ["YOU vs YOUR ALARM", "5 MORE MINUTES"],
+  "music": "turkish_march",
+  "hunter": "⏰",
+  "runner": "🛌",
+  "caught": true,
+  "events": [
+    "2 ; 😴 ; SNOOZE ; +",
+    "5 ; 🐓 ; ROOSTER ; -",
+    "7 ; 😴 ; SNOOZE AGAIN ; +",
+    "10 ; ☀️ ; SUNLIGHT ; -",
+    "12 ; 🙈 ; PILLOW SHIELD ; +",
+    "15 ; 👩 ; MOM ENTERS ; -"
+  ],
+  "finale": {"picture": "⏰ 😭", "text": ["GOOD", "MORNING"], "trail": "⏰💤☀️"}
+}

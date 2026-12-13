@@ -1,0 +1,81 @@
+{
+  "name": "note_art_short",
+  "enabled": true,
+  "accounts": [
+    "youtube_piano"
+  ],
+  "requires_match_data": false,
+  "exclude_from_random": true,
+  "inputs": [
+    "note_art"
+  ],
+  "note_art": {
+    "format": "short",
+    "season_share": 0.75,
+    "repeat_days": 180
+  },
+  "min_free_disk_gb": 3,
+  "metadata": {
+    "titles": [
+      "{na_title}"
+    ],
+    "descriptions": [
+      "{na_topic} | Piano Note Art 🎹\n{na_description}\n\n💬 {na_question}\n\n🎹 This is piano note art (MIDI art): every picture is made of falling piano notes. Each pixel that touches a key plays it, and the golden notes play the melody.\n🎵 Music: {na_music}\n\n🔔 Subscribe for a new piano animation every day!"
+    ],
+    "hashtags": [
+      "#{na_tag1}",
+      "#{na_tag2}",
+      "#piano",
+      "#midiart"
+    ],
+    "youtube_tags": [
+      "{na_kw1}",
+      "{na_kw2}",
+      "{na_kw3}",
+      "{na_kw4}",
+      "{na_kw5}",
+      "{na_kw6}",
+      "{na_kw7}",
+      "{na_kw8}",
+      "piano",
+      "piano note art",
+      "midi art",
+      "note art",
+      "piano midi",
+      "piano animation",
+      "falling piano notes",
+      "satisfying piano",
+      "emoji piano",
+      "piano art",
+      "synthesia",
+      "piano shorts"
+    ]
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation note art (images, mélodie dorée, son des notes)",
+      "script": "engines/piano/noteart_prepare.py",
+      "args": []
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib (note art)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/piano/scene",
+      "seed": "random",
+      "video_from": "piano/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Assemblage vidéo + piano + miniature",
+      "script": "engines/piano/finalize.py",
+      "args": [
+        "--thumbnail"
+      ]
+    }
+  ]
+}

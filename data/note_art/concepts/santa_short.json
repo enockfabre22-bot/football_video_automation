@@ -1,0 +1,19 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "season": ["12-01", "12-25"],
+  "theme": "snow",
+  "published": "2026-12-13",
+  "title": "Santa Has 100 Gifts and 1 Minute Left 🎅🎁",
+  "description": "100 gifts, 1 minute to midnight, and a snowstorm in the way.",
+  "question": "Did you think he would make it?",
+  "hashtags": ["christmas", "christmas"],
+  "tags": ["christmas piano", "santa claus", "jingle bells piano", "story", "will he make it"],
+  "header": ["SANTA HAS 100 GIFTS", "1 MINUTE TO MIDNIGHT!"],
+  "music": "jingle_bells_short",
+  "count": 100,
+  "icon": "🎁",
+  "hero": "santa",
+  "obstacle": "🌨️",
+  "finale": {"picture": "santa:🤩", "text": ["HE MADE IT!"], "trail": "🎁⭐🔔🎄"}
+}

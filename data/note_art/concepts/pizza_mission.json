@@ -1,0 +1,17 @@
+{
+  "mechanic": "mission",
+  "format": "short",
+  "theme": "sunrise",
+  "title": "50 Pizzas in 60 Seconds on Piano 🍕🛵",
+  "description": "Every pizza must arrive hot. Then the red light happened.",
+  "question": "Would you tip him?",
+  "hashtags": ["pizza", "satisfying"],
+  "tags": ["pizza delivery", "pizza", "60 seconds", "race against time", "food delivery", "piano story"],
+  "header": ["50 PIZZAS TO DELIVER", "60 SECONDS!"],
+  "music": "la_cucaracha",
+  "count": 50,
+  "icon": "🍕",
+  "hero": "🛵",
+  "obstacle": "🚦",
+  "finale": {"picture": "🍕", "text": ["ALL", "DELIVERED!"], "trail": "🍕🛵⭐"}
+}

@@ -7,9 +7,12 @@
 // ============================================================================
 #include "piano_common.h"
 
+// espace anonyme obligatoire : liquid_scene.cpp a aussi une structure Wisp, d'une autre taille (sinon mémoire corrompue sous Linux)
+namespace {
 struct Shot { float t, x0, keys; };
 struct VNote { Rectangle r; Color c; int idx; bool active, black; };
 struct Wisp { float x, y, vx, vy, life, max_life, size; Color col; };
+}
 
 class PureScene : public Scene {
     Settings cfg;

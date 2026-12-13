@@ -11,7 +11,8 @@ Choix d'un morceau (choose_song) :
   3. tirage d'une catégorie selon `category_weights` (variété), puis d'un morceau pondéré par sa
      notoriété (3 -> x9, 2 -> x4, 1 -> x1) : les morceaux très recherchés passent plus souvent.
 Réglages par animation (config.json) : "library": {"categories": [...], "min_duration": 90,
-"category_weights": {...}, "repeat_days": 45}.
+"category_weights": {...}, "repeat_days": 45, "playable": "full" | "chorus"}
+("playable" = seulement les chansons que les mains dessinées jouent proprement dans cette version : data/hands/songs.json).
 """
 import json
 import random
@@ -22,6 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 LIBRARY_DIR = BASE_DIR / "assets" / "library"
 CATALOG = LIBRARY_DIR / "library.json"
 HISTORY = BASE_DIR / "data" / "song_history.json"
+PLAYABLE = BASE_DIR / "data" / "hands" / "songs.json"
 
 CATEGORIES = ["pop", "film", "anime", "game", "tv", "classical", "modern_piano", "holiday"]
 DEFAULT_WEIGHTS = {"pop": 0.40, "film": 0.16, "classical": 0.14, "modern_piano": 0.08, "anime": 0.08,
@@ -69,6 +71,12 @@ def remember(account, entry, day=None):
         json.dump(hist, f, indent=1, ensure_ascii=False)
 
 
+def playable_files(mode):
+    """Chansons jouées proprement par les mains dessinées (scripts/hands_catalog.py), version "full" ou "chorus"."""
+    with open(PLAYABLE, "r", encoding="utf-8") as f:
+        return {name for name, s in json.load(f)["songs"].items() if mode in s["modes"]}
+
+
 def choose_song(account, settings=None, rng=None):
     """Retourne une entrée du catalogue (+ "path" absolu), ou None si rien ne convient."""
     settings = settings or {}
@@ -81,6 +89,9 @@ def choose_song(account, settings=None, rng=None):
             if e.get("enabled", True) and e["category"] in allowed and e.get("duration", 0) >= min_dur
             and (e["category"] != "holiday" or in_season)
             and (LIBRARY_DIR / e["file"]).exists()]
+    if settings.get("playable"):
+        playable = playable_files(settings["playable"])
+        pool = [e for e in pool if e["file"] in playable]
     if not pool:
         return None
     used = recently_used(account, int(settings.get("repeat_days", 45)))

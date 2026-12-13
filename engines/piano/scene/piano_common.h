@@ -606,6 +606,7 @@ Scene* make_neon_scene();
 Scene* make_liquid_scene();
 Scene* make_noteart_scene();
 Scene* make_tutorial_scene();
+Scene* make_hands_scene();
 
 static const char* NOTE_NAMES[12] = {"C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"};
 static const char* NOTE_NAMES_FLAT[12] = {"C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"};

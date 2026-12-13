@@ -420,6 +420,16 @@ def prepare_daily_videos(account_name="tiktok_main"):
             tutorials.release(account_name, match_data["resources"].pop("tutorial", None))
             if old_tutorial:
                 match_data["resources"]["tutorial"] = old_tutorial
+            # bibliothèque MIDI : même chanson (et même fond) que le titre déjà rédigé
+            old_match = job.get("match") or {}
+            old_res = old_match.get("resources") or {}
+            if old_res.get("midi_file") and Path(old_res["midi_file"]).exists():
+                for key in ("midi_file", "bg_image"):
+                    if old_res.get(key):
+                        match_data["resources"][key] = old_res[key]
+                for key in ("song_title", "song", "song_author"):
+                    if key in old_match:
+                        match_data[key] = old_match[key]
             old_lineup = ((job.get("match") or {}).get("resources") or {}).get("football_lineup")
             if old_lineup:
                 match_data["resources"]["football_lineup"] = old_lineup

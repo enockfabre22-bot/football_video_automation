@@ -89,6 +89,9 @@ def main():
     if a.style == "tutorial":
         run([py, ENGINE / "tutorial_prepare.py", job_file, "--mode", a.mode]
             + (["--start", a.start] if a.start else []) + (["--theme", a.theme] if a.theme else []))
+    elif a.style == "hands":
+        run([py, ENGINE / "hands_prepare.py", job_file, "--max-seconds", a.max_seconds, "--excerpt", "full" if a.excerpt == "full" else "chorus"]
+            + (["--start", a.start] if a.start else []) + (["--theme", a.theme] if a.theme else []))
     elif a.concept:
         run([py, ENGINE / "noteart_prepare.py", job_file, "--concept", a.concept])
     else:

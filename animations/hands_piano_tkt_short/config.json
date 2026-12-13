@@ -1,0 +1,77 @@
+{
+  "name": "hands_piano_tkt_short",
+  "enabled": true,
+  "accounts": [
+    "tiktok_ItPiano"
+  ],
+  "requires_match_data": false,
+  "inputs": [
+    "library"
+  ],
+  "min_free_disk_gb": 3,
+  "metadata": {
+    "titles": [
+      "{title} - {artist} (Piano Tutorial)"
+    ],
+    "descriptions": [
+      ""
+    ],
+    "hashtags": [
+      "#{artist_tag}",
+      "#piano",
+      "#pianotutorial",
+      "#easypiano",
+      "#synthesia",
+      "#pianocover",
+      "#fyp"
+    ],
+    "youtube_tags": []
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation (mains dessinées : doigté, mouvement, piano)",
+      "script": "engines/piano/hands_prepare.py",
+      "args": [
+        "--excerpt",
+        "chorus",
+        "--max-seconds",
+        "45"
+      ]
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib (mains qui jouent)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/piano/scene",
+      "seed": "random",
+      "video_from": "piano/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Assemblage vidéo + piano + miniature",
+      "script": "engines/piano/finalize.py",
+      "args": [
+        "--thumbnail"
+      ]
+    }
+  ],
+  "library": {
+    "playable": "chorus",
+    "repeat_days": 60,
+    "category_weights": {
+      "pop": 0.46,
+      "film": 0.14,
+      "anime": 0.07,
+      "game": 0.07,
+      "tv": 0.08,
+      "classical": 0.1,
+      "modern_piano": 0.08,
+      "holiday": 0.25
+    }
+  },
+  "exclude_from_random": true
+}

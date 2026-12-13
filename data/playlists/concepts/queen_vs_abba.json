@@ -1,0 +1,15 @@
+{
+ "kind": "duel",
+ "title": ["QUEEN OR ABBA:", "ONE MUST GO"],
+ "end": ["WHO STAYS?", "COMMENT YOUR CHOICE"],
+ "accent": "#ffd23f",
+ "columns": [{"name": "QUEEN", "color": "#ffd23f"}, {"name": "ABBA", "color": "#ff7ac6"}],
+ "caption": "Queen or ABBA: one must go 😱",
+ "hashtags": ["#queen", "#abba", "#oldies"],
+ "songs": [
+  "champions",
+  "dancing_queen",
+  "bohemian",
+  "mamma_mia"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "kind": "duel",
+ "title": ["CHRISTMAS OR", "HALLOWEEN?"],
+ "end": ["WHICH ONE WINS?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "season": ["10-25", "12-24"],
+ "priority": 2,
+ "columns": [{"name": "CHRISTMAS", "color": "#38e08a"}, {"name": "HALLOWEEN", "color": "#ff9f43"}],
+ "caption": "Christmas or Halloween? 🎄🎃 Vote in the comments",
+ "hashtags": ["#christmas", "#halloween", "#christmassongs"],
+ "songs": [
+  "jingle_bells",
+  {"hook": "spooky", "name": "Spooky Skeletons"},
+  "last_christmas",
+  {"hook": "toccata", "name": "Toccata"},
+  "carol_bells",
+  "wednesday",
+  "let_it_snow",
+  "stranger_things"
+ ]
+}

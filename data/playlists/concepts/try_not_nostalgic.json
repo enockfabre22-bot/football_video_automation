@@ -1,0 +1,19 @@
+{
+ "kind": "percent",
+ "title": ["TRY NOT TO", "GET NOSTALGIC"],
+ "end": ["WHERE DID YOU LOSE?", "COMMENT YOUR %"],
+ "accent": "#4cc9f0",
+ "priority": 3,
+ "caption": "Try not to get nostalgic 🥲 Where did you lose?",
+ "hashtags": ["#nostalgia", "#childhood", "#nostalgic"],
+ "songs": [
+  {"label": "10%", "hook": "heathens"},
+  {"label": "25%", "hook": "faded"},
+  {"label": "40%", "hook": "angry_birds"},
+  {"label": "50%", "hook": "see_you_again"},
+  {"label": "65%", "hook": "levels"},
+  {"label": "80%", "hook": "pirates"},
+  {"label": "90%", "hook": "gravity_falls"},
+  {"label": "100%", "hook": "minecraft"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "grid",
+ "title": ["12 SONGS", "IN 60 SECONDS"],
+ "end": ["HOW MANY DID YOU GET?", "COMMENT YOUR SCORE /12"],
+ "accent": "#ff4d6d",
+ "priority": 3,
+ "sec": 4.6,
+ "reveal": 2.0,
+ "layout": "grid",
+ "caption": "12 songs in 60 seconds ⏱️ How many did you get?",
+ "hashtags": ["#speedrun", "#guessthesong", "#musicquiz"],
+ "songs": [
+  "blinding_lights",
+  {"hook": "mario", "name": "Super Mario"},
+  "fur_elise",
+  "shape_of_you",
+  {"hook": "pirates", "name": "Pirates"},
+  "take_on_me",
+  {"hook": "bella_ciao", "name": "Bella Ciao"},
+  "jingle_bells",
+  "bad_guy",
+  "can_can",
+  "stay",
+  "star_wars"
+ ]
+}

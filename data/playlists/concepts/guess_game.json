@@ -1,0 +1,18 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE GAME", "BEFORE THE NAME"],
+ "end": ["REAL GAMER?", "COMMENT YOUR SCORE"],
+ "accent": "#38e08a",
+ "priority": 2,
+ "caption": "Guess the game before the name appears 🎮",
+ "hashtags": ["#gaming", "#videogames", "#gamer"],
+ "songs": [
+  "mario",
+  "angry_birds",
+  "minecraft",
+  "undertale",
+  "pokemon",
+  "kingdom_hearts",
+  "witcher"
+ ]
+}

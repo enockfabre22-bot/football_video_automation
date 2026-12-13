@@ -1,0 +1,19 @@
+{
+ "kind": "pick",
+ "title": ["PICK YOUR MAIN", "CHARACTER MUSIC"],
+ "end": ["WHICH ONE IS YOURS?", "COMMENT THE NUMBER"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "caption": "Pick your main character music 😎 Which number?",
+ "hashtags": ["#maincharacter", "#aesthetic", "#vibes"],
+ "songs": [
+  "golden_hour",
+  "pirates",
+  "where_mind",
+  "experience",
+  "skyfall",
+  "wednesday",
+  "inception",
+  "unstoppable"
+ ]
+}

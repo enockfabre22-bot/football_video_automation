@@ -1,0 +1,19 @@
+{
+ "kind": "test",
+ "title": ["ONLY GEN Z", "KNOWS ALL 8"],
+ "end": ["ARE YOU GEN Z?", "COMMENT YOUR SCORE"],
+ "accent": "#38e08a",
+ "priority": 2,
+ "caption": "Only Gen Z knows all 8 👀 What is your score?",
+ "hashtags": ["#genz", "#genztest", "#guessthesong"],
+ "songs": [
+  "stay",
+  "drivers_license",
+  "golden_hour",
+  "heathens",
+  "apt",
+  "lovely",
+  "wednesday",
+  "see_you_tyler"
+ ]
+}

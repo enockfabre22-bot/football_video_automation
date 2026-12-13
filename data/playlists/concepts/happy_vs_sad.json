@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["HAPPY OR SAD", "MUSIC?"],
+ "end": ["WHICH SIDE ARE YOU?", "HAPPY OR SAD"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "columns": [{"name": "HAPPY", "color": "#ffd23f"}, {"name": "SAD", "color": "#4cc9f0"}],
+ "caption": "Happy or sad music? 😊😢 Which side are you?",
+ "hashtags": ["#sadsongs", "#happysongs", "#music"],
+ "songs": [
+  {"hook": "mario", "name": "Super Mario"},
+  "another_love",
+  "entertainer",
+  "lovely",
+  "dancing_queen",
+  "night_we_met",
+  "high_hopes",
+  "glimpse"
+ ]
+}

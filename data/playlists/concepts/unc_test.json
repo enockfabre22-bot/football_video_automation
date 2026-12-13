@@ -1,0 +1,19 @@
+{
+ "kind": "test",
+ "title": ["UNC TEST:", "KNOW 5 = YOU'RE UNC"],
+ "end": ["ARE YOU UNC?", "COMMENT YOUR SCORE"],
+ "accent": "#ff9f43",
+ "priority": 3,
+ "caption": "Unc test 👴 If you know 5 of these, I have bad news",
+ "hashtags": ["#unctest", "#unc", "#nostalgia"],
+ "songs": [
+  "i_want_it",
+  "mockingbird",
+  "africa",
+  "clocks",
+  "smoke",
+  "lose_yourself",
+  "hey_soul",
+  "zombie"
+ ]
+}

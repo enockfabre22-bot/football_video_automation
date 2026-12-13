@@ -1,0 +1,19 @@
+{
+ "kind": "duel",
+ "title": ["ROCK OR POP:", "WHO WINS?"],
+ "end": ["ROCK OR POP?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "columns": [{"name": "ROCK", "color": "#ff4d6d"}, {"name": "POP", "color": "#ff7ac6"}],
+ "caption": "Rock or pop? 🎸🎤 Vote in the comments",
+ "hashtags": ["#rock", "#pop", "#music"],
+ "songs": [
+  "smoke",
+  "bad_guy",
+  "nothing_else",
+  "blinding_lights",
+  "zombie",
+  "espresso",
+  "child_o_mine",
+  "shape_of_you"
+ ]
+}

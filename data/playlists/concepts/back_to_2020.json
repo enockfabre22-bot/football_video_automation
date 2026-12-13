@@ -1,0 +1,19 @@
+{
+ "kind": "test",
+ "title": ["SONGS THAT BRING", "2020 BACK"],
+ "end": ["DID YOU SURVIVE 2020?", "COMMENT BELOW"],
+ "accent": "#38e08a",
+ "priority": 1,
+ "caption": "You can smell 2020 with these songs 😷",
+ "hashtags": ["#2020", "#throwback", "#nostalgia"],
+ "songs": [
+  "blinding_lights",
+  "dance_monkey",
+  "wellerman",
+  "drivers_license",
+  "save_your_tears",
+  "watermelon",
+  "shinunoga",
+  "stay"
+ ]
+}

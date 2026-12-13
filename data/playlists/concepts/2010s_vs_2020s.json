@@ -1,0 +1,19 @@
+{
+ "kind": "duel",
+ "title": ["2010s OR 2020s:", "WHO WINS?"],
+ "end": ["2010s OR 2020s?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "columns": [{"name": "2010s", "color": "#a78bfa"}, {"name": "2020s", "color": "#38e08a"}],
+ "caption": "2010s or 2020s? Be honest 👇",
+ "hashtags": ["#2010s", "#2020s", "#music"],
+ "songs": [
+  "titanium",
+  "as_it_was",
+  "see_you_again",
+  "flowers",
+  "heathens",
+  "golden_hour",
+  "despacito",
+  "apt"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "levels",
+ "title": ["CHRISTMAS QUIZ:", "EASY TO HARD"],
+ "end": ["WHAT IS YOUR LEVEL?", "MERRY CHRISTMAS"],
+ "accent": "#ff4d6d",
+ "season": ["11-20", "12-25"],
+ "priority": 3,
+ "caption": "Christmas song quiz from easy to hard 🎅 Where did you stop?",
+ "hashtags": ["#christmas", "#christmasquiz", "#guessthesong"],
+ "songs": [
+  {"label": "LVL 1", "hook": "jingle_bells"},
+  {"label": "LVL 2", "hook": "wish_merry"},
+  {"label": "LVL 3", "hook": "last_christmas"},
+  {"label": "LVL 4", "hook": "silent_night"},
+  {"label": "LVL 5", "hook": "let_it_snow"},
+  {"label": "LVL 6", "hook": "carol_bells"},
+  {"label": "LVL 7", "hook": "holly_jolly"},
+  {"label": "LVL 8", "hook": "white_christmas"}
+ ]
+}

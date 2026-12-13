@@ -35,6 +35,7 @@ sys.path.insert(0, str(BASE_DIR / "app"))
 import football_data  # noqa: E402
 import midi_library  # noqa: E402
 import note_art  # noqa: E402
+import playlists  # noqa: E402
 import tutorials  # noqa: E402
 from animation_manager import AnimationManager, apply_metadata_override  # noqa: E402
 from main import apply_song_metadata, metadata_config, setup_logging  # noqa: E402
@@ -73,7 +74,7 @@ def main():
     ap.add_argument("--animation", help="nom de l'animation à imposer")
     ap.add_argument("--pack", help="foot : groupe d'équipes imposé (premier_league, laliga, champions_league...)")
     ap.add_argument("--count", type=int, help="foot : nombre d'équipes imposé")
-    ap.add_argument("--concept", help="note art : id du concept imposé (data/note_art/concepts/<id>.json)")
+    ap.add_argument("--concept", help="note art ou playlist : id du concept imposé (data/note_art/concepts/ ou data/playlists/concepts/)")
     ap.add_argument("--song", help="tutoriel : chanson imposée (partie du nom de fichier)")
     ap.add_argument("--mode", choices=["song", "medley", "code", "hands", "levels", "guess"], help="tutoriel : format imposé")
     ap.add_argument("--home", help="duel : équipe à domicile (nom du logo ou nom anglais)")
@@ -135,6 +136,11 @@ def main():
         if not extra:
             sys.exit("Aucun concept note art disponible (ou id inconnu).")
         print(f"Concept   : {match_data['resources']['note_art_concept']}")
+    if "playlist" in inputs:
+        extra = playlists.pick_for_job(first, anim_cfg, match_data, concept_id=a.concept, keep=False)
+        if not extra:
+            sys.exit("Aucun concept playlist disponible (ou id inconnu).")
+        print(f"Concept   : {match_data['resources']['playlist_concept']}")
     if "tutorial" in inputs:
         extra = tutorials.pick_for_job(first, anim_cfg, match_data, keep=False, mode=a.mode, song=a.song)
         if not extra:
@@ -196,6 +202,8 @@ def main():
                                                      .relative_to(midi_library.LIBRARY_DIR)).replace("\\", "/")})
         if match_data["resources"].get("note_art_concept"):
             note_art.remember(name, note_art.get_concept(match_data["resources"]["note_art_concept"]))
+        if match_data["resources"].get("playlist_concept"):
+            playlists.remember(name, playlists.get_concept(match_data["resources"]["playlist_concept"]))
         if match_data["resources"].get("tutorial"):
             tutorials.remember(name, match_data["resources"]["tutorial"])
         lineup = match_data["resources"].get("football_lineup")

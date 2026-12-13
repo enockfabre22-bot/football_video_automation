@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["THE SCARIEST", "PIANO PLAYLIST"],
+ "end": ["WHICH ONE IS THE SCARIEST?", "COMMENT BELOW"],
+ "accent": "#ff9f43",
+ "season": ["10-05", "10-31"],
+ "priority": 3,
+ "caption": "The scariest piano playlist 🎃 Which one wins?",
+ "hashtags": ["#halloween", "#spookyseason", "#spooky"],
+ "songs": [
+  "spooky",
+  "toccata",
+  "stranger_things",
+  "wednesday",
+  "mountain_king",
+  "moonlight",
+  "bloody_mary"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["YOU KNOW THE SONG", "BUT NOT THE NAME"],
+ "end": ["HOW MANY NAMES?", "COMMENT YOUR SCORE"],
+ "accent": "#4cc9f0",
+ "priority": 3,
+ "caption": "You know the song, but not the name 👀 How many?",
+ "hashtags": ["#classicalmusic", "#guessthesong", "#didyouknow"],
+ "songs": [
+  "can_can",
+  "turkish",
+  "mountain_king",
+  "entertainer",
+  {"hook": "nocturne", "name": "Nocturne Op. 9 No. 2"},
+  "spooky",
+  "canon",
+  "hungarian5",
+  "la_foule"
+ ]
+}

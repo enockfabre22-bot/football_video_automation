@@ -1,0 +1,19 @@
+{
+ "kind": "test",
+ "title": ["YOUR BACK HURTS", "IF YOU KNOW 5"],
+ "end": ["HOW IS YOUR BACK?", "COMMENT YOUR SCORE"],
+ "accent": "#ff4d6d",
+ "priority": 2,
+ "caption": "If you know 5 of these songs, please stretch 🦴",
+ "hashtags": ["#nostalgia", "#80smusic", "#oldies"],
+ "songs": [
+  "take_on_me",
+  "dancing_queen",
+  "sweet_dreams",
+  "hotel_california",
+  "friends",
+  "hello_richie",
+  "smoke",
+  "bohemian"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "grid",
+ "title": ["YOUR BIRTH MONTH", "= YOUR SONG"],
+ "end": ["COMMENT YOUR MONTH", "IS IT YOU?"],
+ "accent": "#4cc9f0",
+ "priority": 3,
+ "sec": 5.5,
+ "reveal": 0.9,
+ "layout": "grid",
+ "caption": "Your birth month = your song 🎂 Is it you?",
+ "hashtags": ["#birthmonth", "#birthday", "#yoursong"],
+ "songs": [
+  {"label": "JAN", "hook": "champions"},
+  {"label": "FEB", "hook": "perfect"},
+  {"label": "MAR", "hook": "vivaldi_spring"},
+  {"label": "APR", "hook": "angry_birds"},
+  {"label": "MAY", "hook": "flowers"},
+  {"label": "JUN", "hook": "levels"},
+  {"label": "JUL", "hook": "despacito"},
+  {"label": "AUG", "hook": "watermelon", "name": "Watermelon Sugar"},
+  {"label": "SEP", "hook": "counting_stars"},
+  {"label": "OCT", "hook": "spooky", "name": "Spooky Skeletons"},
+  {"label": "NOV", "hook": "another_love"},
+  {"label": "DEC", "hook": "last_christmas"}
+ ]
+}

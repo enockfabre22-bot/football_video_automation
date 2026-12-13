@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["YOU ONLY KNOW THEM", "FROM MEMES"],
+ "end": ["MEME EXPERT?", "COMMENT YOUR SCORE"],
+ "accent": "#38e08a",
+ "priority": 3,
+ "caption": "You only know them from memes 💀",
+ "hashtags": ["#meme", "#memes", "#funny"],
+ "songs": [
+  "can_can",
+  "spooky",
+  "rush_e",
+  "mountain_king",
+  "chipi",
+  "toccata",
+  "pedro",
+  "entertainer"
+ ]
+}

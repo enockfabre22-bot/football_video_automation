@@ -1,0 +1,62 @@
+{
+  "name": "playlist_tkt",
+  "enabled": true,
+  "accounts": [
+    "tiktok_ItPiano"
+  ],
+  "requires_match_data": false,
+  "inputs": [
+    "playlist"
+  ],
+  "min_free_disk_gb": 3,
+  "metadata": {
+    "titles": [
+      "{pl_caption}"
+    ],
+    "descriptions": [
+      ""
+    ],
+    "hashtags": [
+      "#{pl_tag1}",
+      "#{pl_tag2}",
+      "#{pl_tag3}",
+      "#piano",
+      "#guessthesong",
+      "#musicquiz",
+      "#pianocover",
+      "#fyp"
+    ],
+    "youtube_tags": []
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation (jeu musical : passages, piano, panneau)",
+      "script": "engines/piano/playlist_prepare.py"
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib (jeu musical)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/piano/scene",
+      "seed": "random",
+      "video_from": "piano/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Assemblage vidéo + piano + miniature",
+      "script": "engines/piano/finalize.py",
+      "args": [
+        "--thumbnail"
+      ]
+    }
+  ],
+  "exclude_from_random": true,
+  "playlist": {
+    "season_share": 0.7,
+    "repeat_days": 150
+  }
+}

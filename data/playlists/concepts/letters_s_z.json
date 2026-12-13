@@ -1,0 +1,22 @@
+{
+ "kind": "sign",
+ "title": ["YOUR FIRST LETTER", "= YOUR SONG (S-Z)"],
+ "end": ["WHAT IS YOUR LETTER?", "COMMENT IT"],
+ "accent": "#ff4d6d",
+ "priority": 1,
+ "sec": 7,
+ "reveal": 1.0,
+ "after": "letters_j_r",
+ "caption": "The first letter of your name = your song 👀 Part 3",
+ "hashtags": ["#yourname", "#firstletter", "#guessthesong"],
+ "songs": [
+  {"label": "S", "hook": "stay"},
+  {"label": "T", "hook": "take_on_me"},
+  {"label": "U", "hook": "unstoppable"},
+  {"label": "V", "hook": "vivaldi_spring", "name": "Vivaldi - Spring"},
+  {"label": "W", "hook": "wellerman"},
+  {"label": "X", "hook": "sad_xxx", "name": "XXXTENTACION - SAD!"},
+  {"label": "Y", "hook": "yesterday"},
+  {"label": "Z", "hook": "zombie"}
+ ]
+}

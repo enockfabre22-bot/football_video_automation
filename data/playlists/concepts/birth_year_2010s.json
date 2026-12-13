@@ -1,0 +1,20 @@
+{
+ "kind": "years",
+ "title": ["YOUR BIRTH YEAR", "= YOUR SONG"],
+ "end": ["DID YOU GET A GOOD ONE?", "COMMENT YOUR YEAR"],
+ "accent": "#4cc9f0",
+ "priority": 2,
+ "caption": "Born between 2009 and 2017? This one is for you 🎂",
+ "hashtags": ["#birthyear", "#2010s", "#genz"],
+ "songs": [
+  {"label": "2009", "hook": "hey_soul"},
+  {"label": "2010", "hook": "inception"},
+  {"label": "2011", "hook": "levels"},
+  {"label": "2012", "hook": "let_her_go"},
+  {"label": "2013", "hook": "counting_stars"},
+  {"label": "2014", "hook": "love_story_indila"},
+  {"label": "2015", "hook": "faded"},
+  {"label": "2016", "hook": "heathens"},
+  {"label": "2017", "hook": "despacito"}
+ ]
+}

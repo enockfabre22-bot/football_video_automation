@@ -1,0 +1,19 @@
+{
+ "kind": "duel",
+ "title": ["WHICH SIDE", "WINS?"],
+ "end": ["MOVIES OR SERIES?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "columns": [{"name": "MOVIES", "color": "#ff9f43"}, {"name": "SERIES", "color": "#a78bfa"}],
+ "caption": "Movies or series? 🎬📺 Vote in the comments",
+ "hashtags": ["#movies", "#tvshow", "#series"],
+ "songs": [
+  "star_wars",
+  "stranger_things",
+  {"hook": "pirates", "name": "Pirates"},
+  "friends",
+  "godfather",
+  "wednesday",
+  "interstellar",
+  "bella_ciao"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "test",
+ "title": ["ONLY 2010s KIDS", "REMEMBER THESE"],
+ "end": ["YOUR CHILDHOOD?", "COMMENT YOUR SCORE"],
+ "accent": "#4cc9f0",
+ "priority": 2,
+ "caption": "Only 2010s kids will remember these 🥹",
+ "hashtags": ["#2010s", "#childhood", "#nostalgia"],
+ "songs": [
+  "faded",
+  "counting_stars",
+  "see_you_again",
+  "angry_birds",
+  "shape_of_you",
+  "makes_beautiful",
+  "gravity_falls",
+  "high_hopes",
+  "minecraft"
+ ]
+}

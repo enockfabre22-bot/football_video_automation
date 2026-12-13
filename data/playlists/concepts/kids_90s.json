@@ -1,0 +1,20 @@
+{
+ "kind": "test",
+ "title": ["ONLY 90s KIDS", "REMEMBER THESE"],
+ "end": ["YOUR CHILDHOOD?", "COMMENT YOUR SCORE"],
+ "accent": "#a78bfa",
+ "priority": 2,
+ "caption": "Only 90s kids will remember these 📼",
+ "hashtags": ["#90skids", "#90s", "#nostalgia"],
+ "songs": [
+  "baby_one_more",
+  "friends",
+  {"hook": "mario", "name": "Super Mario"},
+  "teen_spirit",
+  "i_want_it",
+  "beauty",
+  "spooky",
+  "zombie",
+  "titanic"
+ ]
+}

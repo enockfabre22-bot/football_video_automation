@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE LEGEND", "IN 3 SECONDS"],
+ "end": ["HOW MANY LEGENDS?", "COMMENT YOUR SCORE"],
+ "accent": "#ffd23f",
+ "show": "by",
+ "caption": "Guess the legend in 3 seconds 👑",
+ "hashtags": ["#legends", "#oldies", "#guessthesong"],
+ "songs": [
+  "let_it_be",
+  "champions",
+  "dancing_queen",
+  "cant_help",
+  "hotel_california",
+  "take_on_me",
+  "teen_spirit",
+  "fly_me"
+ ]
+}

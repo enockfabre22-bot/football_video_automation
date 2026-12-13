@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["CHRISTMAS SONGS", "EVERYONE KNOWS"],
+ "end": ["HOW MANY DID YOU KNOW?", "MERRY CHRISTMAS"],
+ "accent": "#ff4d6d",
+ "season": ["11-20", "12-25"],
+ "priority": 3,
+ "caption": "Christmas songs everyone knows 🎄 How many can you name?",
+ "hashtags": ["#christmas", "#christmassongs", "#christmasmusic"],
+ "songs": [
+  "jingle_bells",
+  "last_christmas",
+  "wish_merry",
+  "silent_night",
+  "let_it_snow",
+  "carol_bells",
+  "frosty",
+  "christmas_tree"
+ ]
+}

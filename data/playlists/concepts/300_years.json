@@ -1,0 +1,20 @@
+{
+ "kind": "years",
+ "title": ["300 YEARS OF MUSIC", "IN ONE MINUTE"],
+ "end": ["WHICH CENTURY WINS?", "COMMENT BELOW"],
+ "accent": "#ff9f43",
+ "priority": 2,
+ "caption": "300 years of music in one minute 🎹 Which century wins?",
+ "hashtags": ["#musichistory", "#classicalmusic", "#musicevolution"],
+ "songs": [
+  {"label": "1704", "hook": "toccata"},
+  {"label": "1810", "hook": "fur_elise"},
+  {"label": "1866", "hook": "blue_danube"},
+  {"label": "1902", "hook": "entertainer"},
+  {"label": "1954", "hook": "sandman"},
+  {"label": "1965", "hook": "yesterday"},
+  {"label": "1976", "hook": "dancing_queen"},
+  {"label": "1999", "hook": "i_want_it"},
+  {"label": "2022", "hook": "golden_hour"}
+ ]
+}

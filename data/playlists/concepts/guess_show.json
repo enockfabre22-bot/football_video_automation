@@ -1,0 +1,18 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE SERIES", "BEFORE THE NAME"],
+ "end": ["SERIES ADDICT?", "COMMENT YOUR SCORE"],
+ "accent": "#a78bfa",
+ "priority": 2,
+ "caption": "Guess the series before the name appears 📺",
+ "hashtags": ["#series", "#tvshow", "#guess"],
+ "songs": [
+  "friends",
+  "stranger_things",
+  "bella_ciao",
+  "wednesday",
+  "gravity_falls",
+  "mandalorian",
+  "formula1"
+ ]
+}

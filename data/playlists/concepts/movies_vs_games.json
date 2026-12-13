@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["WHICH SIDE", "WINS?"],
+ "end": ["MOVIES OR GAMES?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "MOVIES", "color": "#ff4d6d"}, {"name": "GAMES", "color": "#38e08a"}],
+ "caption": "Movies or games? 🎬🎮 Vote in the comments",
+ "hashtags": ["#movies", "#gaming", "#videogames"],
+ "songs": [
+  {"hook": "pirates", "name": "Pirates"},
+  {"hook": "mario", "name": "Super Mario"},
+  "star_wars",
+  "angry_birds",
+  {"hook": "pink_panther", "name": "Pink Panther"},
+  "undertale",
+  "titanic",
+  "minecraft"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["SONGS TIKTOK", "MADE FAMOUS AGAIN"],
+ "end": ["HOW MANY DID YOU USE?", "COMMENT BELOW"],
+ "accent": "#4cc9f0",
+ "priority": 3,
+ "caption": "Songs TikTok made famous again 👀",
+ "hashtags": ["#tiktoksongs", "#viral", "#trending"],
+ "songs": [
+  "where_mind",
+  "la_foule",
+  "pedro",
+  "bloody_mary",
+  "another_love",
+  "wellerman",
+  "chipi",
+  "love_story_indila"
+ ]
+}

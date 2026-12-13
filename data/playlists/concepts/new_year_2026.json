@@ -1,0 +1,23 @@
+{
+ "kind": "years",
+ "title": ["GOODBYE 2026", "THE 2020s SO FAR"],
+ "end": ["BEST YEAR OF MUSIC?", "COMMENT BELOW"],
+ "accent": "#ffd23f",
+ "season": ["12-27", "01-07"],
+ "until": "2027-01-10",
+ "priority": 3,
+ "caption": "Saying goodbye to 2026 with the hits that made the decade 🎆",
+ "hashtags": ["#newyear", "#throwback", "#2026"],
+ "songs": [
+  {"label": "2020", "hook": "blinding_lights"},
+  {"label": "2021", "hook": "wellerman"},
+  {"label": "2021", "hook": "stay"},
+  {"label": "2022", "hook": "as_it_was"},
+  {"label": "2022", "hook": "golden_hour"},
+  {"label": "2023", "hook": "flowers"},
+  {"label": "2023", "hook": "made_for"},
+  {"label": "2024", "hook": "espresso"},
+  {"label": "2024", "hook": "die_smile"},
+  {"label": "2025", "hook": "ordinary"}
+ ]
+}

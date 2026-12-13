@@ -49,6 +49,16 @@
         "thu",
         "sat"
       ]
+    },
+    {
+      "id": "tiktok_ItPiano_soir",
+      "window": {
+        "start": "18:00",
+        "end": "20:00"
+      },
+      "animation_strategy": "fixed",
+      "target_animation": "playlist_tkt",
+      "fallback_animation": "hands_piano_tkt_short"
     }
   ],
   "timezone": "Europe/Paris"

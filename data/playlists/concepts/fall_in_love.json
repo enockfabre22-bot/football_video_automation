@@ -1,0 +1,20 @@
+{
+ "kind": "pick",
+ "title": ["SONGS THAT MAKE", "PEOPLE FALL IN LOVE"],
+ "end": ["SEND IT TO", "YOUR PERSON"],
+ "accent": "#ff4d6d",
+ "season": ["01-25", "02-16"],
+ "priority": 3,
+ "caption": "Play one of these and wait 😍 Send it to your person",
+ "hashtags": ["#valentinesday", "#love", "#lovesongs"],
+ "songs": [
+  "perfect",
+  "golden_hour",
+  "river_flows",
+  "all_of_me",
+  "die_smile",
+  "cant_help",
+  "ordinary",
+  "birds"
+ ]
+}

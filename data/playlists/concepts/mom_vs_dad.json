@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["YOUR MOM OR", "YOUR DAD?"],
+ "end": ["WHOSE PLAYLIST WINS?", "COMMENT MOM OR DAD"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "columns": [{"name": "MOM", "color": "#ff7ac6"}, {"name": "DAD", "color": "#4cc9f0"}],
+ "caption": "Mom's playlist or dad's playlist? 🚗 Who wins?",
+ "hashtags": ["#momanddad", "#nostalgia", "#familytime"],
+ "songs": [
+  "dancing_queen",
+  "smoke",
+  {"hook": "titanic", "name": "Titanic"},
+  "child_o_mine",
+  "hello_richie",
+  "hotel_california",
+  "i_want_it",
+  "champions"
+ ]
+}

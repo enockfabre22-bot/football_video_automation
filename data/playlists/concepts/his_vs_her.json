@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["HIS SONGS OR", "HER SONGS?"],
+ "end": ["WHO SINGS BETTER?", "COMMENT BELOW"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "HIS", "color": "#4cc9f0"}, {"name": "HER", "color": "#ff7ac6"}],
+ "caption": "His songs or her songs? 👀 Who wins?",
+ "hashtags": ["#lovesongs", "#popmusic", "#guessthesong"],
+ "songs": [
+  "perfect",
+  "someone_like_you",
+  "someone_loved",
+  "flowers",
+  "as_it_was",
+  "bad_guy",
+  "let_her_go",
+  "drivers_license"
+ ]
+}

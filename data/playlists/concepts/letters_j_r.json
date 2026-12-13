@@ -1,0 +1,23 @@
+{
+ "kind": "sign",
+ "title": ["YOUR FIRST LETTER", "= YOUR SONG (J-R)"],
+ "end": ["WHAT IS YOUR LETTER?", "COMMENT IT"],
+ "accent": "#38e08a",
+ "priority": 2,
+ "sec": 7,
+ "reveal": 1.0,
+ "after": "letters_a_i",
+ "caption": "The first letter of your name = your song 👀 Part 2",
+ "hashtags": ["#yourname", "#firstletter", "#guessthesong"],
+ "songs": [
+  {"label": "J", "hook": "jingle_bells"},
+  {"label": "K", "hook": "kiss_rain"},
+  {"label": "L", "hook": "levels"},
+  {"label": "M", "hook": "mamma_mia"},
+  {"label": "N", "hook": "nothing_else"},
+  {"label": "O", "hook": "ocean_eyes"},
+  {"label": "P", "hook": "perfect"},
+  {"label": "Q", "hook": "champions", "name": "Queen - We Are the Champions"},
+  {"label": "R", "hook": "rush_e"}
+ ]
+}

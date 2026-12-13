@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["YOUR COUNTRY", "= YOUR SONG"],
+ "end": ["WHERE ARE YOU FROM?", "COMMENT YOUR COUNTRY"],
+ "accent": "#38e08a",
+ "priority": 3,
+ "caption": "Your country = your song 🌍 Where are you from?",
+ "hashtags": ["#world", "#country", "#music"],
+ "songs": [
+  {"label": "FRANCE", "hook": "la_foule"},
+  {"label": "ITALY", "hook": "bella_ciao", "name": "Bella Ciao"},
+  {"label": "JAPAN", "hook": "shinunoga"},
+  {"label": "KOREA", "hook": "apt"},
+  {"label": "SWEDEN", "hook": "dancing_queen"},
+  {"label": "NORWAY", "hook": "take_on_me"},
+  {"label": "AUSTRIA", "hook": "blue_danube"},
+  {"label": "IRELAND", "hook": "zombie"},
+  {"label": "UK", "hook": "bohemian"}
+ ]
+}

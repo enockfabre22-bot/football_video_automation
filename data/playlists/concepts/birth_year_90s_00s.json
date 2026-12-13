@@ -1,0 +1,20 @@
+{
+ "kind": "years",
+ "title": ["YOUR BIRTH YEAR", "= YOUR SONG"],
+ "end": ["DID YOU GET A GOOD ONE?", "COMMENT YOUR YEAR"],
+ "accent": "#ff7ac6",
+ "priority": 3,
+ "caption": "Your birth year = your song 🎂 Which one did you get?",
+ "hashtags": ["#birthyear", "#nostalgia", "#2000s"],
+ "songs": [
+  {"label": "1997", "hook": "titanic", "name": "My Heart Will Go On"},
+  {"label": "1998", "hook": "baby_one_more"},
+  {"label": "1999", "hook": "i_want_it"},
+  {"label": "2001", "hook": "river_flows"},
+  {"label": "2002", "hook": "lose_yourself"},
+  {"label": "2003", "hook": "my_immortal"},
+  {"label": "2004", "hook": "somewhere_only"},
+  {"label": "2005", "hook": "save_a_life"},
+  {"label": "2009", "hook": "hey_soul"}
+ ]
+}

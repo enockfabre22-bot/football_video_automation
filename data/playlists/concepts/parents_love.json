@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["SONGS YOUR PARENTS", "FELL IN LOVE TO"],
+ "end": ["ASK YOUR PARENTS", "WHICH ONE IT WAS"],
+ "accent": "#ff7ac6",
+ "priority": 2,
+ "caption": "Songs your parents fell in love to 🥹 Ask them which one",
+ "hashtags": ["#parents", "#lovesongs", "#nostalgia"],
+ "songs": [
+  "hello_richie",
+  {"hook": "titanic", "name": "My Heart Will Go On"},
+  "right_here",
+  "every_breath",
+  "cant_help",
+  "wicked_game",
+  "i_want_it",
+  "fly_me"
+ ]
+}

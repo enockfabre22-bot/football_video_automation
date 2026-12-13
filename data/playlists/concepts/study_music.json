@@ -1,0 +1,17 @@
+{
+ "kind": "pick",
+ "title": ["PICK YOUR", "STUDY MUSIC"],
+ "end": ["WHICH ONE HELPS YOU?", "COMMENT THE NUMBER"],
+ "accent": "#38e08a",
+ "caption": "Pick your study music 📚 Which number?",
+ "hashtags": ["#study", "#studymusic", "#relaxing"],
+ "songs": [
+  "minecraft",
+  "river_flows",
+  "experience",
+  "interstellar",
+  "moonlight",
+  "kiss_rain",
+  "golden_hour"
+ ]
+}

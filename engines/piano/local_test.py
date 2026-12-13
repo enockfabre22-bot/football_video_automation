@@ -92,6 +92,8 @@ def main():
     elif a.style == "hands":
         run([py, ENGINE / "hands_prepare.py", job_file, "--max-seconds", a.max_seconds, "--excerpt", "full" if a.excerpt == "full" else "chorus"]
             + (["--start", a.start] if a.start else []) + (["--theme", a.theme] if a.theme else []))
+    elif a.style == "playlist":
+        run([py, ENGINE / "playlist_prepare.py", job_file, "--concept", a.concept])
     elif a.concept:
         run([py, ENGINE / "noteart_prepare.py", job_file, "--concept", a.concept])
     else:

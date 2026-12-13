@@ -1,0 +1,19 @@
+{
+ "kind": "sign",
+ "title": ["YOUR ZODIAC SIGN", "= YOUR SONG (1/2)"],
+ "end": ["IS IT YOU?", "COMMENT YOUR SIGN"],
+ "accent": "#a78bfa",
+ "priority": 3,
+ "sec": 8,
+ "reveal": 1.0,
+ "caption": "Your zodiac sign = your song ♈ Part 1",
+ "hashtags": ["#zodiac", "#zodiacsigns", "#astrology"],
+ "songs": [
+  {"label": "ARIES", "hook": "unstoppable"},
+  {"label": "TAURUS", "hook": "perfect"},
+  {"label": "GEMINI", "hook": "stressed_out"},
+  {"label": "CANCER", "hook": "lovely"},
+  {"label": "LEO", "hook": "champions"},
+  {"label": "VIRGO", "hook": "canon"}
+ ]
+}

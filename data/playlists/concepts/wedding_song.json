@@ -1,0 +1,18 @@
+{
+ "kind": "pick",
+ "title": ["WHICH ONE FOR", "YOUR WEDDING?"],
+ "end": ["WHICH ONE IS YOURS?", "COMMENT THE NUMBER"],
+ "accent": "#ff7ac6",
+ "priority": 2,
+ "caption": "Which one for your wedding? 💍",
+ "hashtags": ["#wedding", "#weddingsong", "#lovesongs"],
+ "songs": [
+  "canon",
+  "perfect",
+  "all_of_me",
+  "cant_help",
+  "golden_hour",
+  "beauty",
+  "die_smile"
+ ]
+}

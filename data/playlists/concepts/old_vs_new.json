@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["OLD vs NEW", "PICK YOUR SIDE"],
+ "end": ["OLD OR NEW?", "COMMENT YOUR SIDE"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "OLD", "color": "#ff9f43"}, {"name": "NEW", "color": "#4cc9f0"}],
+ "caption": "Old music or new music? Pick your side 👇",
+ "hashtags": ["#oldies", "#newmusic", "#nostalgia"],
+ "songs": [
+  "bohemian",
+  "as_it_was",
+  "dancing_queen",
+  "espresso",
+  "let_it_be",
+  "flowers",
+  "africa",
+  "birds"
+ ]
+}

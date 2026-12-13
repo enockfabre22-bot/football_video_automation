@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["UK OR USA:", "WHO WINS?"],
+ "end": ["UK OR USA?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "UK", "color": "#ff4d6d"}, {"name": "USA", "color": "#4cc9f0"}],
+ "caption": "UK or USA: who makes the best music? 🇬🇧🇺🇸",
+ "hashtags": ["#uk", "#usa", "#music"],
+ "songs": [
+  "bohemian",
+  "hotel_california",
+  "clocks",
+  "teen_spirit",
+  "shape_of_you",
+  "flowers",
+  "let_it_be",
+  "lose_yourself"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["HOW TO IMPRESS", "KIDS vs ADULTS"],
+ "end": ["WHO DO YOU IMPRESS?", "COMMENT BELOW"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "columns": [{"name": "KIDS", "color": "#38e08a"}, {"name": "ADULTS", "color": "#ff7ac6"}],
+ "caption": "How to impress kids vs adults on piano 🎹",
+ "hashtags": ["#pianolesson", "#impress", "#pianist"],
+ "songs": [
+  {"hook": "mario", "name": "Super Mario"},
+  "fur_elise",
+  "angry_birds",
+  {"hook": "nocturne", "name": "Nocturne"},
+  "minecraft",
+  "clair_lune",
+  "rush_e",
+  "turkish"
+ ]
+}

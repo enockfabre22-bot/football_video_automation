@@ -1,0 +1,19 @@
+{
+ "kind": "pick",
+ "title": ["SONGS THAT HIT", "DIFFERENT AT 2 AM"],
+ "end": ["WHICH ONE IS YOURS?", "COMMENT THE NUMBER"],
+ "accent": "#a78bfa",
+ "priority": 2,
+ "caption": "These songs hit different at 2 AM 🌙",
+ "hashtags": ["#2am", "#latenight", "#sadsongs"],
+ "songs": [
+  "night_we_met",
+  "lovely",
+  "another_love",
+  "where_mind",
+  "glimpse",
+  "creep",
+  "mockingbird",
+  "kiss_rain"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "levels",
+ "title": ["GUESS THE SONG:", "EASY TO IMPOSSIBLE"],
+ "end": ["WHAT IS YOUR LEVEL?", "COMMENT BELOW"],
+ "accent": "#ff4d6d",
+ "priority": 3,
+ "caption": "Guess the song from easy to impossible 💀 Where did you stop?",
+ "hashtags": ["#guessthesong", "#musicquiz", "#songquiz"],
+ "songs": [
+  {"label": "LVL 1", "hook": "jingle_bells"},
+  {"label": "LVL 2", "hook": "mario", "name": "Super Mario"},
+  {"label": "LVL 3", "hook": "shape_of_you"},
+  {"label": "LVL 4", "hook": "bella_ciao", "name": "Bella Ciao"},
+  {"label": "LVL 5", "hook": "another_love"},
+  {"label": "LVL 6", "hook": "kingdom_hearts"},
+  {"label": "LVL 7", "hook": "gymnopedie"},
+  {"label": "LVL 8", "hook": "witcher"}
+ ]
+}

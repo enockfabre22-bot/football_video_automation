@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["ROCK LEGENDS", "ON PIANO"],
+ "end": ["HOW MANY DID YOU KNOW?", "COMMENT YOUR SCORE"],
+ "accent": "#ff4d6d",
+ "priority": 2,
+ "caption": "Rock legends on piano 🎸 How many do you know?",
+ "hashtags": ["#rock", "#classicrock", "#guitar"],
+ "songs": [
+  "smoke",
+  "child_o_mine",
+  "nothing_else",
+  "zombie",
+  "teen_spirit",
+  "hotel_california",
+  "dream_on",
+  "bohemian"
+ ]
+}

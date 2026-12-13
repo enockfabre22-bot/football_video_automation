@@ -1,0 +1,19 @@
+{
+ "kind": "levels",
+ "title": ["MUSIC IQ TEST:", "HOW HIGH IS YOURS?"],
+ "end": ["WHAT IS YOUR MUSIC IQ?", "COMMENT BELOW"],
+ "accent": "#a78bfa",
+ "priority": 3,
+ "caption": "Music IQ test 🧠 What is yours?",
+ "hashtags": ["#iqtest", "#musicquiz", "#brain"],
+ "songs": [
+  {"label": "IQ 70", "hook": "ode_joy"},
+  {"label": "IQ 80", "hook": "titanic"},
+  {"label": "IQ 90", "hook": "africa"},
+  {"label": "IQ 100", "hook": "canon"},
+  {"label": "IQ 110", "hook": "where_mind"},
+  {"label": "IQ 120", "hook": "hungarian5"},
+  {"label": "IQ 140", "hook": "gymnopedie"},
+  {"label": "IQ 160", "hook": "winner"}
+ ]
+}

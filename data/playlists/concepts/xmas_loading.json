@@ -1,0 +1,20 @@
+{
+ "kind": "percent",
+ "title": ["CHRISTMAS SPIRIT", "LOADING..."],
+ "end": ["ARE YOU READY?", "MERRY CHRISTMAS"],
+ "accent": "#ffd23f",
+ "season": ["11-20", "12-25"],
+ "priority": 3,
+ "caption": "Christmas spirit loading... 🎄 What is your %?",
+ "hashtags": ["#christmas", "#christmasspirit", "#christmaspiano"],
+ "songs": [
+  {"label": "10%", "hook": "christmas_tree"},
+  {"label": "25%", "hook": "silent_night"},
+  {"label": "40%", "hook": "white_christmas"},
+  {"label": "50%", "hook": "frosty"},
+  {"label": "65%", "hook": "let_it_snow"},
+  {"label": "80%", "hook": "wish_merry"},
+  {"label": "90%", "hook": "jingle_bells"},
+  {"label": "100%", "hook": "last_christmas"}
+ ]
+}

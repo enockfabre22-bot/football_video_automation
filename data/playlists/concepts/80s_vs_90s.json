@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["80s OR 90s:", "WHO WINS?"],
+ "end": ["80s OR 90s?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "80s", "color": "#ff7ac6"}, {"name": "90s", "color": "#38e08a"}],
+ "caption": "80s or 90s? Only one can win 👇",
+ "hashtags": ["#80s", "#90s", "#nostalgia"],
+ "songs": [
+  "take_on_me",
+  "zombie",
+  "sweet_dreams",
+  "teen_spirit",
+  "africa",
+  "baby_one_more",
+  "every_breath",
+  "creep"
+ ]
+}

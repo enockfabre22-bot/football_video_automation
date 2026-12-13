@@ -1,0 +1,19 @@
+{
+ "kind": "years",
+ "title": ["HOW OLD IS", "YOUR MUSIC TASTE?"],
+ "end": ["HOW FAR DID YOU GET?", "COMMENT YOUR SCORE /8"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "caption": "How old is your music taste? 👀 Stop at the first song you don't know",
+ "hashtags": ["#musictaste", "#nostalgia", "#guessthesong"],
+ "songs": [
+  {"label": "2020", "hook": "blinding_lights"},
+  {"label": "2017", "hook": "despacito"},
+  {"label": "2015", "hook": "see_you_again"},
+  {"label": "2002", "hook": "clocks"},
+  {"label": "1997", "hook": "titanic", "name": "My Heart Will Go On"},
+  {"label": "1983", "hook": "sweet_dreams"},
+  {"label": "1970", "hook": "let_it_be"},
+  {"label": "1961", "hook": "cant_help"}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["SONGS THAT SMELL", "LIKE SUMMER"],
+ "end": ["YOUR SUMMER SONG?", "COMMENT BELOW"],
+ "accent": "#ffd23f",
+ "season": ["06-01", "08-31"],
+ "priority": 3,
+ "caption": "Songs that smell like summer ☀️ Which one is yours?",
+ "hashtags": ["#summer", "#summervibes", "#throwback"],
+ "songs": [
+  "despacito",
+  "watermelon",
+  "levels",
+  "senorita",
+  "as_it_was",
+  "havana",
+  "espresso",
+  {"hook": "kikujiro", "name": "Summer (Kikujiro)"}
+ ]
+}

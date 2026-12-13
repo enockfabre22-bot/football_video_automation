@@ -1,0 +1,19 @@
+{
+ "kind": "percent",
+ "title": ["TRY NOT TO CRY", "(IMPOSSIBLE)"],
+ "end": ["WHERE DID YOU LOSE?", "COMMENT YOUR %"],
+ "accent": "#4cc9f0",
+ "priority": 2,
+ "caption": "Try not to cry 😭 Impossible after 80%",
+ "hashtags": ["#sadsongs", "#sad", "#emotional"],
+ "songs": [
+  {"label": "10%", "hook": "someone_like_you"},
+  {"label": "25%", "hook": "night_we_met"},
+  {"label": "40%", "hook": "glimpse"},
+  {"label": "50%", "hook": "another_love"},
+  {"label": "65%", "hook": "see_you_again"},
+  {"label": "80%", "hook": "made_for"},
+  {"label": "90%", "hook": "interstellar"},
+  {"label": "100%", "hook": "titanic"}
+ ]
+}

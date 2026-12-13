@@ -1,0 +1,19 @@
+{
+ "kind": "years",
+ "title": ["EVERY DECADE", "IN ONE MINUTE"],
+ "end": ["WHAT IS YOUR DECADE?", "COMMENT BELOW"],
+ "accent": "#a78bfa",
+ "priority": 2,
+ "caption": "One song for every decade 🎹 What is your decade?",
+ "hashtags": ["#throwback", "#musicevolution", "#oldies"],
+ "songs": [
+  {"label": "1950s", "hook": "sandman"},
+  {"label": "1960s", "hook": "cant_help"},
+  {"label": "1970s", "hook": "bohemian"},
+  {"label": "1980s", "hook": "take_on_me"},
+  {"label": "1990s", "hook": "zombie"},
+  {"label": "2000s", "hook": "my_immortal"},
+  {"label": "2010s", "hook": "let_her_go"},
+  {"label": "2020s", "hook": "flowers"}
+ ]
+}

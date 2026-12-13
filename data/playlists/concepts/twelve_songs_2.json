@@ -1,0 +1,26 @@
+{
+ "kind": "grid",
+ "title": ["12 SONGS", "IN 60 SECONDS"],
+ "end": ["HOW MANY DID YOU GET?", "COMMENT YOUR SCORE /12"],
+ "accent": "#4cc9f0",
+ "priority": 2,
+ "sec": 4.6,
+ "reveal": 2.0,
+ "layout": "grid",
+ "caption": "12 songs in 60 seconds ⏱️ Only legends get 12",
+ "hashtags": ["#speedrun", "#guessthesong", "#musicquiz"],
+ "songs": [
+  "despacito",
+  "smoke",
+  "turkish",
+  "heathens",
+  "friends",
+  "angry_birds",
+  "levels",
+  {"hook": "pink_panther", "name": "Pink Panther"},
+  "wellerman",
+  "africa",
+  "ode_joy",
+  "apt"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["ONLY MOVIE FANS", "KNOW ALL 8"],
+ "end": ["MOVIE EXPERT?", "COMMENT YOUR SCORE"],
+ "accent": "#38e08a",
+ "priority": 2,
+ "caption": "Only real movie fans know all 8 🍿",
+ "hashtags": ["#guessthemovie", "#movie", "#soundtrack"],
+ "songs": [
+  "inception",
+  "skyfall",
+  "la_la_land",
+  "avengers",
+  "shallow",
+  "totoro",
+  "kikujiro",
+  "godfather"
+ ]
+}

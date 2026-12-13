@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["WHAT YOUR CRUSH", "PLAYS ON PIANO"],
+ "end": ["RED OR GREEN FLAG?", "COMMENT YOUR SONG"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "columns": [{"name": "RED FLAG", "color": "#ff4d6d"}, {"name": "GREEN FLAG", "color": "#38e08a"}],
+ "caption": "What your crush plays on piano: red flag or green flag? 🚩",
+ "hashtags": ["#redflag", "#greenflag", "#crush"],
+ "songs": [
+  "creep",
+  "perfect",
+  {"hook": "where_mind", "name": "Where Is My Mind?"},
+  "golden_hour",
+  "bad_guy",
+  "river_flows",
+  "rush_e",
+  "canon"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "sign",
+ "title": ["YOUR ZODIAC SIGN", "= YOUR SONG (2/2)"],
+ "end": ["IS IT YOU?", "COMMENT YOUR SIGN"],
+ "accent": "#4cc9f0",
+ "priority": 3,
+ "sec": 8,
+ "reveal": 1.0,
+ "after": "zodiac_1",
+ "caption": "Your zodiac sign = your song ♎ Part 2",
+ "hashtags": ["#zodiac", "#zodiacsigns", "#astrology"],
+ "songs": [
+  {"label": "LIBRA", "hook": "die_smile"},
+  {"label": "SCORPIO", "hook": "bad_guy"},
+  {"label": "SAGITTARIUS", "hook": "despacito"},
+  {"label": "CAPRICORN", "hook": "believer"},
+  {"label": "AQUARIUS", "hook": "where_mind"},
+  {"label": "PISCES", "hook": "ocean_eyes"}
+ ]
+}

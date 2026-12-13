@@ -1,0 +1,21 @@
+{
+ "kind": "years",
+ "title": ["200 YEARS OF", "CHRISTMAS SONGS"],
+ "end": ["WHICH ONE IS THE BEST?", "MERRY CHRISTMAS"],
+ "accent": "#38e08a",
+ "season": ["11-20", "12-25"],
+ "priority": 3,
+ "caption": "200 years of Christmas songs in one minute 🎄",
+ "hashtags": ["#christmas", "#christmassongs", "#musichistory"],
+ "songs": [
+  {"label": "1818", "hook": "silent_night"},
+  {"label": "1824", "hook": "christmas_tree"},
+  {"label": "1857", "hook": "jingle_bells"},
+  {"label": "1914", "hook": "carol_bells"},
+  {"label": "1942", "hook": "white_christmas"},
+  {"label": "1945", "hook": "let_it_snow"},
+  {"label": "1950", "hook": "frosty"},
+  {"label": "1964", "hook": "holly_jolly"},
+  {"label": "1984", "hook": "last_christmas"}
+ ]
+}

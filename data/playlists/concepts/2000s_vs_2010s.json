@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["2000s OR 2010s:", "WHO WINS?"],
+ "end": ["2000s OR 2010s?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "2000s", "color": "#ff9f43"}, {"name": "2010s", "color": "#4cc9f0"}],
+ "caption": "2000s or 2010s? Only one can win 👇",
+ "hashtags": ["#2000s", "#2010s", "#nostalgia"],
+ "songs": [
+  "my_immortal",
+  "counting_stars",
+  "lose_yourself",
+  "faded",
+  "clocks",
+  "levels",
+  "somewhere_only",
+  "shape_of_you"
+ ]
+}

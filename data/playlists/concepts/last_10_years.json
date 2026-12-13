@@ -1,0 +1,22 @@
+{
+ "kind": "years",
+ "title": ["ONE SONG FROM", "EVERY YEAR"],
+ "end": ["WHICH YEAR WAS THE BEST?", "COMMENT BELOW"],
+ "accent": "#38e08a",
+ "until": "2027-12-31",
+ "priority": 2,
+ "caption": "10 years of music in 70 seconds 🎹 Which year was the best?",
+ "hashtags": ["#throwback", "#musicevolution", "#hits"],
+ "songs": [
+  {"label": "2016", "hook": "heathens"},
+  {"label": "2017", "hook": "shape_of_you"},
+  {"label": "2018", "hook": "high_hopes"},
+  {"label": "2019", "hook": "dance_monkey"},
+  {"label": "2020", "hook": "save_your_tears"},
+  {"label": "2021", "hook": "stay"},
+  {"label": "2022", "hook": "as_it_was"},
+  {"label": "2023", "hook": "flowers"},
+  {"label": "2024", "hook": "apt"},
+  {"label": "2025", "hook": "ordinary"}
+ ]
+}

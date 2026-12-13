@@ -41,6 +41,7 @@ output/.render.lock
 data/song_history.json
 data/note_art_history.json
 data/tutorial_history.json
+data/playlist_history.json
 data/football_history.json
 data/matches_api.json
 data/football_packs_live.json

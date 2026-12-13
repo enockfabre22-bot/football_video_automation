@@ -1,0 +1,19 @@
+{
+ "kind": "percent",
+ "title": ["TRY NOT TO", "DANCE"],
+ "end": ["WHERE DID YOU LOSE?", "COMMENT YOUR %"],
+ "accent": "#ff7ac6",
+ "priority": 2,
+ "caption": "Try not to dance 🕺 Where did you lose?",
+ "hashtags": ["#dance", "#happysongs", "#party"],
+ "songs": [
+  {"label": "10%", "hook": "as_it_was"},
+  {"label": "25%", "hook": "shape_of_you"},
+  {"label": "40%", "hook": "espresso"},
+  {"label": "50%", "hook": "levels"},
+  {"label": "65%", "hook": "take_on_me"},
+  {"label": "80%", "hook": "dancing_queen"},
+  {"label": "90%", "hook": "can_can"},
+  {"label": "100%", "hook": "pedro"}
+ ]
+}

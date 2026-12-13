@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE MOVIE", "BEFORE THE NAME"],
+ "end": ["MOVIE EXPERT?", "COMMENT YOUR SCORE"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "caption": "Guess the movie before the name appears 🎬",
+ "hashtags": ["#guessthemovie", "#movie", "#moviequiz"],
+ "songs": [
+  "pirates",
+  "star_wars",
+  "titanic",
+  "pink_panther",
+  "interstellar",
+  "beauty",
+  "godfather",
+  "forrest"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["MADE IN JAPAN:", "HOW MANY DO YOU KNOW?"],
+ "end": ["COMMENT YOUR SCORE", "AND YOUR FAVORITE"],
+ "accent": "#ff4d6d",
+ "priority": 2,
+ "caption": "Made in Japan 🇯🇵 How many do you know?",
+ "hashtags": ["#japan", "#anime", "#ghibli"],
+ "songs": [
+  "totoro",
+  "mario",
+  "one_piece",
+  "shinunoga",
+  "howl",
+  "pokemon",
+  "castle_sky",
+  "kingdom_hearts"
+ ]
+}

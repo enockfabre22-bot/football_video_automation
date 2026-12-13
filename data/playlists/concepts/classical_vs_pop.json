@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["300 YEARS OLD", "OR 3 YEARS OLD?"],
+ "end": ["CLASSICAL OR MODERN?", "VOTE IN THE COMMENTS"],
+ "accent": "#ffd23f",
+ "priority": 2,
+ "columns": [{"name": "CLASSICAL", "color": "#ff9f43"}, {"name": "MODERN", "color": "#4cc9f0"}],
+ "caption": "Classical or modern? 🎻🎧 Which side wins?",
+ "hashtags": ["#classicalmusic", "#popmusic", "#pianist"],
+ "songs": [
+  {"hook": "mountain_king", "name": "Mountain King"},
+  "golden_hour",
+  "turkish",
+  "apt",
+  "fur_elise",
+  "flowers",
+  {"hook": "toccata", "name": "Toccata"},
+  "wednesday"
+ ]
+}

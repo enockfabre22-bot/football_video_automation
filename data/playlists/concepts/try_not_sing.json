@@ -1,0 +1,19 @@
+{
+ "kind": "percent",
+ "title": ["TRY NOT TO", "SING ALONG"],
+ "end": ["WHERE DID YOU LOSE?", "COMMENT YOUR %"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "caption": "Try not to sing along 🎤 Nobody survives the last one",
+ "hashtags": ["#singalong", "#singing", "#karaoke"],
+ "songs": [
+  {"label": "10%", "hook": "let_her_go"},
+  {"label": "25%", "hook": "flowers"},
+  {"label": "40%", "hook": "someone_loved", "name": "Someone You Loved"},
+  {"label": "50%", "hook": "despacito"},
+  {"label": "65%", "hook": "i_want_it"},
+  {"label": "80%", "hook": "zombie"},
+  {"label": "90%", "hook": "champions"},
+  {"label": "100%", "hook": "bohemian"}
+ ]
+}

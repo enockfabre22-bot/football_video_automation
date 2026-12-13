@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["CLASSICAL SONGS", "EVERYONE KNOWS"],
+ "end": ["HOW MANY DID YOU KNOW?", "COMMENT YOUR SCORE"],
+ "accent": "#ff9f43",
+ "priority": 2,
+ "caption": "Classical songs everyone knows 🎻 How many can you name?",
+ "hashtags": ["#classicalmusic", "#classicalpiano", "#musicquiz"],
+ "songs": [
+  "fur_elise",
+  "ode_joy",
+  "symphony5",
+  "vivaldi_spring",
+  "canon",
+  "moonlight",
+  "blue_danube",
+  "turkish"
+ ]
+}

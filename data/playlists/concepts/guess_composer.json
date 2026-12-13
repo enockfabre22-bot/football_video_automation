@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["WHO WROTE THIS?", "GUESS THE COMPOSER"],
+ "end": ["ARE YOU A REAL PIANIST?", "COMMENT YOUR SCORE"],
+ "accent": "#a78bfa",
+ "priority": 2,
+ "show": "by",
+ "caption": "Guess the composer 🎻 Only real pianists get all 8",
+ "hashtags": ["#classicalmusic", "#composer", "#pianist"],
+ "songs": [
+  "fur_elise",
+  "canon",
+  "nocturne",
+  "turkish",
+  "clair_lune",
+  "entertainer",
+  "mountain_king",
+  "toccata"
+ ]
+}

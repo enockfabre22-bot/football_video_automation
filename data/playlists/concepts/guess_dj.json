@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE ARTIST", "2010s EDITION"],
+ "end": ["HOW MANY ARTISTS?", "COMMENT YOUR SCORE"],
+ "accent": "#4cc9f0",
+ "show": "by",
+ "caption": "Guess the artist: 2010s edition 🎧",
+ "hashtags": ["#2010s", "#guesstheartist", "#nostalgia"],
+ "songs": [
+  "faded",
+  "levels",
+  "titanium",
+  "believer",
+  "counting_stars",
+  "heathens",
+  "let_her_go",
+  "despacito"
+ ]
+}

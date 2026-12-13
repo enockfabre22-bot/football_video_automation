@@ -1,0 +1,20 @@
+{
+ "kind": "duel",
+ "title": ["ARE YOU NEW GEN", "OR UNC?"],
+ "end": ["NEW GEN OR UNC?", "COMMENT YOUR SIDE"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "columns": [{"name": "NEW GEN", "color": "#4cc9f0"}, {"name": "UNC", "color": "#ff9f43"}],
+ "caption": "New gen or unc? 👀 Be honest in the comments",
+ "hashtags": ["#unc", "#newgen", "#nostalgia"],
+ "songs": [
+  "apt",
+  "champions",
+  "espresso",
+  "take_on_me",
+  "golden_hour",
+  "smoke",
+  "stay",
+  "africa"
+ ]
+}

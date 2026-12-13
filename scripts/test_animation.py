@@ -5,6 +5,7 @@ Usage (depuis la racine du projet) :
     python scripts/test_animation.py <nom_animation> [fichier.mid]
     python scripts/test_animation.py fb_duel ["real madrid" barcelona]   # animations foot
     python scripts/test_animation.py note_art_short [cat_vs_dog]          # note art (concept imposé ou tiré)
+    python scripts/test_animation.py playlist_tkt [guess_movie]           # jeu musical (concept imposé ou tiré)
     python scripts/test_animation.py tutorial_short [code|hands|levels|guess] ["Last Christmas"]   # tutoriel (song|medley : tutorial_long)
 
 Les animations qui demandent des "inputs" (midi, jpg...) reçoivent un fichier tiré au hasard,
@@ -78,6 +79,12 @@ def main():
         if not texts:
             sys.exit("[ERREUR] Aucun concept note art disponible (ou id inconnu).")
         print(f"Concept : {match_data['resources']['note_art_concept']} — {texts['na_title']}")
+    if "playlist" in inputs:
+        import playlists
+        texts = playlists.pick_for_job("test", cfg, match_data, concept_id=sys.argv[2] if len(sys.argv) > 2 else None, keep=False)
+        if not texts:
+            sys.exit("[ERREUR] Aucun concept playlist disponible (ou id inconnu).")
+        print(f"Concept : {match_data['resources']['playlist_concept']} — {texts['pl_title']}")
     if "tutorial" in inputs:
         import tutorials
         texts = tutorials.pick_for_job("test", cfg, match_data, keep=False, mode=sys.argv[2] if len(sys.argv) > 2 else None,

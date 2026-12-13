@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["SONGS YOUR TEACHER", "IS TIRED OF"],
+ "end": ["WHICH ONE DID YOU PLAY?", "BE HONEST"],
+ "accent": "#ff4d6d",
+ "priority": 3,
+ "caption": "Songs your piano teacher is tired of 😭 Which one did you play?",
+ "hashtags": ["#pianoteacher", "#pianostudent", "#pianist"],
+ "songs": [
+  "fur_elise",
+  "river_flows",
+  "golden_hour",
+  "ode_joy",
+  "interstellar",
+  "canon",
+  "minuet_g",
+  "turkish",
+  "moonlight"
+ ]
+}

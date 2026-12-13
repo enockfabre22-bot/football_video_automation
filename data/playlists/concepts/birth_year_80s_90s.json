@@ -1,0 +1,20 @@
+{
+ "kind": "years",
+ "title": ["YOUR BIRTH YEAR", "= YOUR SONG"],
+ "end": ["DID YOU GET A GOOD ONE?", "COMMENT YOUR YEAR"],
+ "accent": "#ff9f43",
+ "priority": 2,
+ "caption": "Your birth year = your song 🎂 80s and 90s edition",
+ "hashtags": ["#birthyear", "#80s", "#90s"],
+ "songs": [
+  {"label": "1980", "hook": "winner"},
+  {"label": "1982", "hook": "africa"},
+  {"label": "1983", "hook": "every_breath"},
+  {"label": "1984", "hook": "hello_richie"},
+  {"label": "1985", "hook": "take_on_me"},
+  {"label": "1987", "hook": "child_o_mine"},
+  {"label": "1989", "hook": "right_here"},
+  {"label": "1991", "hook": "teen_spirit"},
+  {"label": "1994", "hook": "zombie"}
+ ]
+}

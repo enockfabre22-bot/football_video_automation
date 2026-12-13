@@ -1,0 +1,22 @@
+{
+ "kind": "sign",
+ "title": ["YOUR FIRST LETTER", "= YOUR SONG (A-I)"],
+ "end": ["WHAT IS YOUR LETTER?", "COMMENT IT"],
+ "accent": "#ffd23f",
+ "priority": 3,
+ "sec": 7,
+ "reveal": 1.0,
+ "caption": "The first letter of your name = your song 👀 Part 1",
+ "hashtags": ["#yourname", "#firstletter", "#guessthesong"],
+ "songs": [
+  {"label": "A", "hook": "africa"},
+  {"label": "B", "hook": "believer"},
+  {"label": "C", "hook": "clocks"},
+  {"label": "D", "hook": "despacito"},
+  {"label": "E", "hook": "espresso"},
+  {"label": "F", "hook": "faded"},
+  {"label": "G", "hook": "golden_hour"},
+  {"label": "H", "hook": "havana"},
+  {"label": "I", "hook": "i_want_it"}
+ ]
+}

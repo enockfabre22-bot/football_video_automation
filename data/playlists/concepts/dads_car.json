@@ -1,0 +1,19 @@
+{
+ "kind": "quiz",
+ "title": ["YOUR DAD'S", "CAR PLAYLIST"],
+ "end": ["TAG YOUR DAD", "HOW MANY DOES HE KNOW?"],
+ "accent": "#ff9f43",
+ "priority": 2,
+ "caption": "Your dad's car playlist 🚗 Send it to him",
+ "hashtags": ["#dad", "#nostalgia", "#classicrock"],
+ "songs": [
+  "hotel_california",
+  "smoke",
+  "every_breath",
+  "africa",
+  "champions",
+  "child_o_mine",
+  "dream_on",
+  "piano_man"
+ ]
+}

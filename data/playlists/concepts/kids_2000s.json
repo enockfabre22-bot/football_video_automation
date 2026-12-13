@@ -1,0 +1,19 @@
+{
+ "kind": "test",
+ "title": ["ONLY 2000s KIDS", "REMEMBER THESE"],
+ "end": ["YOUR CHILDHOOD?", "COMMENT YOUR SCORE"],
+ "accent": "#ff7ac6",
+ "priority": 2,
+ "caption": "Only 2000s kids will remember these 🥹",
+ "hashtags": ["#2000s", "#childhood", "#nostalgia"],
+ "songs": [
+  "pirates",
+  "my_immortal",
+  "hey_soul",
+  "lose_yourself",
+  {"hook": "mario", "name": "Super Mario"},
+  "clocks",
+  "pokemon",
+  "save_a_life"
+ ]
+}

@@ -234,5 +234,6 @@ Scene* create_scene() {
     if (style == "noteart") return make_noteart_scene();
     if (style == "tutorial") return make_tutorial_scene();
     if (style == "hands") return make_hands_scene();
+    if (style == "playlist") return make_playlist_scene();
     return make_falling_scene();
 }

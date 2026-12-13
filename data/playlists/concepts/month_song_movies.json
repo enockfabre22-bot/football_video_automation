@@ -1,0 +1,26 @@
+{
+ "kind": "grid",
+ "title": ["YOUR BIRTH MONTH", "= YOUR MOVIE"],
+ "end": ["COMMENT YOUR MONTH", "IS IT YOU?"],
+ "accent": "#ff9f43",
+ "priority": 3,
+ "sec": 6,
+ "reveal": 0.9,
+ "layout": "grid",
+ "caption": "Your birth month = your movie 🎬 Is it you?",
+ "hashtags": ["#birthmonth", "#movie", "#birthday"],
+ "songs": [
+  {"label": "JAN", "hook": "star_wars"},
+  {"label": "FEB", "hook": "titanic"},
+  {"label": "MAR", "hook": "interstellar"},
+  {"label": "APR", "hook": "pink_panther", "name": "Pink Panther"},
+  {"label": "MAY", "hook": "beauty"},
+  {"label": "JUN", "hook": "pirates", "name": "Pirates"},
+  {"label": "JUL", "hook": "totoro", "name": "Totoro"},
+  {"label": "AUG", "hook": "kikujiro"},
+  {"label": "SEP", "hook": "forrest"},
+  {"label": "OCT", "hook": "skyfall"},
+  {"label": "NOV", "hook": "godfather"},
+  {"label": "DEC", "hook": "inception"}
+ ]
+}

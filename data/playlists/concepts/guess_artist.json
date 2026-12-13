@@ -1,0 +1,20 @@
+{
+ "kind": "quiz",
+ "title": ["GUESS THE ARTIST", "IN 3 SECONDS"],
+ "end": ["HOW MANY ARTISTS?", "COMMENT YOUR SCORE"],
+ "accent": "#ff7ac6",
+ "priority": 2,
+ "show": "by",
+ "caption": "Guess the artist in 3 seconds 🎤",
+ "hashtags": ["#guesstheartist", "#guessthesong", "#musicquiz"],
+ "songs": [
+  "shape_of_you",
+  "someone_like_you",
+  "bad_guy",
+  "clocks",
+  "blinding_lights",
+  "flowers",
+  "as_it_was",
+  "mockingbird"
+ ]
+}

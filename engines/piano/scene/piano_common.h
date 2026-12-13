@@ -22,7 +22,7 @@
 // Formes arrondies anticrénelées (champ de distance) :
 // 0 note lumineuse, 1 touche blanche, 2 touche noire laquée, 5 note en verre (premium),
 // 9 note néon pleine, 10 touche jouée colorée, 11 touche 2D plate, 12 touche noire 2D plate,
-// 13 note "liquide" (veines lumineuses animées).
+// 13 note "liquide" (veines lumineuses animées), 14 note plate vive, 15 encre sur papier (pure).
 static const char* SHAPE_FS = R"(#version 330
 in vec2 fragTexCoord;
 in vec4 fragColor;
@@ -115,6 +115,15 @@ void main() {
         // touche noire 2D plate : légèrement plus claire vers le bas
         col = base + vec3(0.07) * smoothstep(0.55, 1.0, uv.y);
         col = mix(col, base * 0.6, smoothstep(-1.4, -0.3, d) * 0.5);
+    } else if (style == 14) {
+        // note vive et plate (style pure) : à peine plus claire en haut, bord fin éclairci
+        col = base * mix(1.0, 0.90, uv.y);
+        col = mix(col, min(base * 0.8 + 0.30, vec3(1.0)), smoothstep(-2.6, -1.0, d) * 0.55);
+    } else if (style == 15) {
+        // encre sur papier : aplat de couleur, contour noir épais, petit reflet
+        float hl = smoothstep(0.17, 0.21, uv.x) * (1.0 - smoothstep(0.27, 0.31, uv.x)) * step(9.0, -d);
+        col = mix(base, vec3(1.0), hl * 0.35);
+        col = mix(col, vec3(0.085, 0.075, 0.105), smoothstep(-5.0, -3.8, d));
     } else {
         col = base;
     }
@@ -608,6 +617,7 @@ Scene* make_noteart_scene();
 Scene* make_tutorial_scene();
 Scene* make_hands_scene();
 Scene* make_playlist_scene();
+Scene* make_pure_scene();
 
 static const char* NOTE_NAMES[12] = {"C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"};
 static const char* NOTE_NAMES_FLAT[12] = {"C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"};

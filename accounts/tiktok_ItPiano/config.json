@@ -28,7 +28,7 @@
         "end": "16:00"
       },
       "animation_strategy": "fixed",
-      "target_animation": "hands_piano_tkt",
+      "target_animation": "pure_piano_tkt",
       "days": [
         "mon",
         "wed",

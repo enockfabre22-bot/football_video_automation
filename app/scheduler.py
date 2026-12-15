@@ -232,7 +232,8 @@ class AutomationScheduler:
 
             # On lance la préparation 300 minutes avant le premier créneau du compte
             prep_dt = datetime.strptime(earliest_start, "%H:%M") - timedelta(minutes=300)
-            prep_time_str = prep_dt.strftime("%H:%M")
+            # ("prepare_at" du compte : heure imposée, pour les rendus longs ; après minuit, le jour même des publications)
+            prep_time_str = cfg.get("prepare_at") or prep_dt.strftime("%H:%M")
 
             print(f"   ⚙️  [{acc_name}] Heure de préparation calée à {prep_time_str}")
 

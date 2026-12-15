@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--mode", default="song", help="style tutorial : song|medley|code|hands|levels|guess (medley : --midi a;b;c)")
     ap.add_argument("--song", help="style tutorial : choix comme en production (partie du nom, ou \"\" = tirage)")
     ap.add_argument("--theme", help="style tutorial : décor (engines/piano/tutorial_themes.py)")
-    ap.add_argument("--look", help="style pure : mono|duo|liquid|paper")
+    ap.add_argument("--look", help="style pure : mono|duo|liquid|paper ; style hands3d : blanc|couleur")
     ap.add_argument("--framing", help="style pure : close|wide")
     ap.add_argument("--color", help="style pure : numéro de couleur du look")
     ap.add_argument("--start", help="style tutorial : début du passage dans le MIDI (s)")
@@ -95,6 +95,9 @@ def main():
     elif a.style == "hands":
         run([py, ENGINE / "hands_prepare.py", job_file, "--max-seconds", a.max_seconds, "--excerpt", "full" if a.excerpt == "full" else "chorus"]
             + (["--start", a.start] if a.start else []) + (["--theme", a.theme] if a.theme else []))
+    elif a.style == "hands3d":
+        run([py, ENGINE / "hands3d_prepare.py", job_file, "--max-seconds", a.max_seconds, "--excerpt", "full" if a.excerpt == "full" else "chorus"]
+            + (["--start", a.start] if a.start else []) + (["--look", a.look] if a.look else []))
     elif a.style == "pure":
         run([py, ENGINE / "pure_prepare.py", job_file, "--max-seconds", a.max_seconds] + (["--start", a.start] if a.start else [])
             + (["--look", a.look] if a.look else []) + (["--framing", a.framing] if a.framing else [])

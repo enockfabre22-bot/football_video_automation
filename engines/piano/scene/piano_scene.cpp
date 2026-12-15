@@ -236,5 +236,6 @@ Scene* create_scene() {
     if (style == "hands") return make_hands_scene();
     if (style == "playlist") return make_playlist_scene();
     if (style == "pure") return make_pure_scene();
+    if (style == "hands3d") return make_hands3d_scene();
     return make_falling_scene();
 }

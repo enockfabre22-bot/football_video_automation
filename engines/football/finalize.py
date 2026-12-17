@@ -54,6 +54,7 @@ def main():
     ap.add_argument("--music-gain-db", type=float, default=-15.0)
     ap.add_argument("--music-file", help="musique déjà prête (chemin relatif au dossier de travail), mixée telle quelle")
     ap.add_argument("--quiz-thumbnail", action="store_true", help="miniature YouTube personnalisée du quiz")
+    ap.add_argument("--build-thumbnail", action="store_true", help="miniature YouTube de « Build your team »")
     a = ap.parse_args()
     with open(a.job, "r", encoding="utf-8") as f:
         job = json.load(f)
@@ -149,6 +150,12 @@ def main():
             log("Miniature du quiz générée")
         except Exception as e:
             log(f"Miniature du quiz impossible ({e}) : image de la vidéo conservée")
+    if a.build_thumbnail:
+        try:
+            import build_thumb
+            log(f"Miniature générée (composition {build_thumb.make(work, work / 'thumbnail_source.jpg')})")
+        except Exception as e:
+            log(f"Miniature impossible ({e}) : image de la vidéo conservée")
     return 0
 
 

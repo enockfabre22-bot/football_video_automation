@@ -1,0 +1,59 @@
+{
+  "name": "quiz_build_team",
+  "enabled": true,
+  "accounts": [
+    "youtube_avantfoot"
+  ],
+  "requires_match_data": false,
+  "exclude_from_random": true,
+  "inputs": [],
+  "min_free_disk_gb": 4,
+  "metadata": {
+    "titles": [
+      "BUILD YOUR DREAM TEAM ⚽ Pick a Pack & Reveal Your Player 🏆 Football Quiz"
+    ],
+    "descriptions": [
+      "Pick one pack for each position, reveal your player and add up your points! Comment your total 👇"
+    ],
+    "hashtags": [
+      "#footballquiz",
+      "#buildyourteam",
+      "#football"
+    ],
+    "youtube_tags": [
+      "build your team",
+      "football quiz",
+      "pick a pack"
+    ]
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation (tirage des joueurs, cartes, pochettes, minutage, chapitres, crédits)",
+      "script": "engines/football/build_prepare.py"
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib 16:9 (build your team)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/football/scene",
+      "sounds_dir": "../../assets/sounds/football",
+      "seed": "random",
+      "video_from": "football/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Musique, mixage -14 LUFS, miniature personnalisée",
+      "script": "engines/football/finalize.py",
+      "args": [
+        "--no-bed",
+        "--music-dir",
+        "assets/music/quiz",
+        "--build-thumbnail"
+      ]
+    }
+  ]
+}

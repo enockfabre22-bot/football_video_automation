@@ -1,0 +1,5128 @@
+{
+ "Q107365": {
+  "qid": "Q107365",
+  "name": "Manuel Neuer",
+  "short": "Neuer",
+  "pos": [
+   "GK"
+  ],
+  "pts": 10,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1986",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg"
+  }
+ },
+ "Q68060": {
+  "qid": "Q68060",
+  "name": "Gianluigi Buffon",
+  "short": "Buffon",
+  "pos": [
+   "GK"
+  ],
+  "pts": 10,
+  "club": "juventus",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1978",
+  "credit": {
+   "author": "Original:  Doha Stadium Plus Qatar from Doha, Qatar\nDerivative work:  Alza08\nAuthor:",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942)_(cropped).jpg"
+  }
+ },
+ "Q73360": {
+  "qid": "Q73360",
+  "name": "Thibaut Courtois",
+  "short": "Courtois",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "real madrid",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_(cropped).jpg"
+  }
+ },
+ "Q20830808": {
+  "qid": "Q20830808",
+  "name": "Gianluigi Donnarumma",
+  "short": "Donnarumma",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "manchester city",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1999",
+  "credit": {
+   "author": "Original:  MichaelEmilio / Derivative work:  Danyele",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_33_-_Gianluigi_Donnarumma_(close-up).jpg"
+  }
+ },
+ "Q11584": {
+  "qid": "Q11584",
+  "name": "Iker Casillas",
+  "short": "Casillas",
+  "pos": [
+   "GK"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1981",
+  "credit": {
+   "author": "Зайцев Антон",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Iker_Casillas_2.jpg"
+  }
+ },
+ "Q18237361": {
+  "qid": "Q18237361",
+  "name": "Alisson Becker",
+  "short": "Alisson",
+  "pos": [
+   "GK"
+  ],
+  "pts": 8,
+  "club": "liverpool",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alisson_Becker_Brazil_V_Morocco_13_June_2026-117_(cropped).jpg"
+  }
+ },
+ "Q2058682": {
+  "qid": "Q2058682",
+  "name": "Jan Oblak",
+  "short": "Oblak",
+  "pos": [
+   "GK"
+  ],
+  "pts": 8,
+  "club": "atletico madrid",
+  "iso": "si",
+  "nation": "Slovenia",
+  "birth": "1993",
+  "credit": {
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
+  }
+ },
+ "Q160472": {
+  "qid": "Q160472",
+  "name": "Marc-André ter Stegen",
+  "short": "ter Stegen",
+  "pos": [
+   "GK"
+  ],
+  "pts": 6,
+  "club": "Ajax",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1992",
+  "credit": {
+   "author": "Government of Catalonia",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
+  }
+ },
+ "Q3275904": {
+  "qid": "Q3275904",
+  "name": "Emiliano Martínez",
+  "short": "E. Martínez",
+  "pos": [
+   "GK"
+  ],
+  "pts": 7,
+  "club": "chelsea",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg"
+  }
+ },
+ "Q969423": {
+  "qid": "Q969423",
+  "name": "Keylor Navas",
+  "short": "Navas",
+  "pos": [
+   "GK"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "cr",
+  "nation": "Costa Rica",
+  "birth": "1986",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Keylor_Navas_2018_(cropped).jpg"
+  }
+ },
+ "Q150268": {
+  "qid": "Q150268",
+  "name": "David de Gea",
+  "short": "De Gea",
+  "pos": [
+   "GK"
+  ],
+  "pts": 6,
+  "club": "fiorentina",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1990",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:David_de_Gea_2017.jpg"
+  }
+ },
+ "Q483137": {
+  "qid": "Q483137",
+  "name": "Petr Čech",
+  "short": "Čech",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "chelsea",
+  "iso": "cz",
+  "nation": "Czech Republic",
+  "birth": "1982",
+  "credit": {
+   "author": "Warrenfish",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Petr_%C4%8Cech_Chelsea_2013.jpg"
+  }
+ },
+ "Q482955": {
+  "qid": "Q482955",
+  "name": "Edwin van der Sar",
+  "short": "Van der Sar",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1970",
+  "credit": {
+   "author": "Paul Blank",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_side.jpg"
+  }
+ },
+ "Q182314": {
+  "qid": "Q182314",
+  "name": "Peter Schmeichel",
+  "short": "Schmeichel",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "dk",
+  "nation": "Denmark",
+  "birth": "1963",
+  "credit": {
+   "author": "Carlsberg",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Peter_Schmeichel_2012-01-25_001.jpg"
+  }
+ },
+ "Q131261": {
+  "qid": "Q131261",
+  "name": "Oliver Kahn",
+  "short": "Kahn",
+  "pos": [
+   "GK"
+  ],
+  "pts": 9,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1969",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg"
+  }
+ },
+ "Q1907": {
+  "qid": "Q1907",
+  "name": "Hugo Lloris",
+  "short": "Lloris",
+  "pos": [
+   "GK"
+  ],
+  "pts": 6,
+  "club": "tottenham",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1986",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hugo_Lloris_NYCFC_v_LAFC_17_October_2026-053_(cropped).jpg"
+  }
+ },
+ "Q19665907": {
+  "qid": "Q19665907",
+  "name": "David Raya",
+  "short": "Raya",
+  "pos": [
+   "GK"
+  ],
+  "pts": 7,
+  "club": "arsenal",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1995",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:David_Raya_Argentina_v_Spain_19_July_2026-003_(cropped).jpg"
+  }
+ },
+ "Q13014035": {
+  "qid": "Q13014035",
+  "name": "Jordan Pickford",
+  "short": "Pickford",
+  "pos": [
+   "GK"
+  ],
+  "pts": 5,
+  "club": "everton",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jordan_Pickford_England_v_Ghana_23_June_2026-049.jpg"
+  }
+ },
+ "Q215522": {
+  "qid": "Q215522",
+  "name": "Guillermo Ochoa",
+  "short": "Ochoa",
+  "pos": [
+   "GK"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "mx",
+  "nation": "Mexico",
+  "birth": "1985",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(1)_(cropped).jpg"
+  }
+ },
+ "Q19116103": {
+  "qid": "Q19116103",
+  "name": "André Onana",
+  "short": "Onana",
+  "pos": [
+   "GK"
+  ],
+  "pts": 3,
+  "club": null,
+  "iso": "cm",
+  "nation": "Cameroon",
+  "birth": "1996",
+  "credit": {
+   "author": "Franco237",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Onana.jpg"
+  }
+ },
+ "Q188997": {
+  "qid": "Q188997",
+  "name": "Wojciech Szczęsny",
+  "short": "Szczęsny",
+  "pos": [
+   "GK"
+  ],
+  "pts": 5,
+  "club": "barcelona",
+  "iso": "pl",
+  "nation": "Poland",
+  "birth": "1990",
+  "credit": {
+   "author": "La Gazzetta dello Sport",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wojciech_Szcz%C4%99sny.png"
+  }
+ },
+ "Q17274709": {
+  "qid": "Q17274709",
+  "name": "Mike Maignan",
+  "short": "Maignan",
+  "pos": [
+   "GK"
+  ],
+  "pts": 7,
+  "club": "ac milan",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1995",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mike_Maignan_France_v_Norway_26_June_26-132_(cropped).jpg"
+  }
+ },
+ "Q3571952": {
+  "qid": "Q3571952",
+  "name": "Yassine Bounou",
+  "short": "Bounou",
+  "pos": [
+   "GK"
+  ],
+  "pts": 7,
+  "club": null,
+  "iso": "ma",
+  "nation": "Morocco",
+  "birth": "1991",
+  "credit": {
+   "author": "Laloumance",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Yassine_Bono_(cropped).jpg"
+  }
+ },
+ "Q187184": {
+  "qid": "Q187184",
+  "name": "Joe Hart",
+  "short": "Hart",
+  "pos": [
+   "GK"
+  ],
+  "pts": 4,
+  "club": "manchester city",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1987",
+  "credit": {
+   "author": "Голубович Дмитрий",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Joe_Hart_69775.jpg"
+  }
+ },
+ "Q339252": {
+  "qid": "Q339252",
+  "name": "Loris Karius",
+  "short": "Karius",
+  "pos": [
+   "GK"
+  ],
+  "pts": 2,
+  "club": "fc schalke 04",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1993",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Loris_Karius.jpg"
+  }
+ },
+ "Q26932598": {
+  "qid": "Q26932598",
+  "name": "Achraf Hakimi",
+  "short": "Hakimi",
+  "pos": [
+   "RB"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "ma",
+  "nation": "Morocco",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg"
+  }
+ },
+ "Q178683": {
+  "qid": "Q178683",
+  "name": "Cafu",
+  "short": "Cafu",
+  "pos": [
+   "RB"
+  ],
+  "pts": 10,
+  "club": "as roma",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1970",
+  "credit": {
+   "author": "Lula Oficial",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cafu_-_26.02.2026_-_Cerim%C3%B4nia_de_apresenta%C3%A7%C3%A3o_das_ta%C3%A7as_da_Copa_do_Mundo_de_2026.jpg"
+  }
+ },
+ "Q43682": {
+  "qid": "Q43682",
+  "name": "Philipp Lahm",
+  "short": "Lahm",
+  "pos": [
+   "RB"
+  ],
+  "pts": 10,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1983",
+  "credit": {
+   "author": "Elena Ternovaja",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Philipp_Lahm_auf_der_Berlinale_2024,_Ausschnitt.jpg"
+  }
+ },
+ "Q59108": {
+  "qid": "Q59108",
+  "name": "Kyle Walker",
+  "short": "Walker",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "burnley",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1990",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kyle_Walker.jpg"
+  }
+ },
+ "Q27569376": {
+  "qid": "Q27569376",
+  "name": "Trent Alexander-Arnold",
+  "short": "Alexander-Arnold",
+  "pos": [
+   "RB"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1998",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Trent_Alexander-Arnold_2018_(cropped).jpg"
+  }
+ },
+ "Q127452": {
+  "qid": "Q127452",
+  "name": "Dani Carvajal",
+  "short": "Carvajal",
+  "pos": [
+   "RB"
+  ],
+  "pts": 8,
+  "club": "getafe",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1992",
+  "credit": {
+   "author": "Rolandhino1",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_Dani_Carvajal_10_(cropped).jpg"
+  }
+ },
+ "Q6298063": {
+  "qid": "Q6298063",
+  "name": "João Cancelo",
+  "short": "Cancelo",
+  "pos": [
+   "RB"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Cancelo_USMNT_v_Portugal_Mar_31_2026-30_(cropped).jpg"
+  }
+ },
+ "Q39076401": {
+  "qid": "Q39076401",
+  "name": "Reece James",
+  "short": "R. James",
+  "pos": [
+   "RB"
+  ],
+  "pts": 7,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1999",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Reece_James_England_v_Ghana_23_June_2026-248_(cropped).jpg"
+  }
+ },
+ "Q47170176": {
+  "qid": "Q47170176",
+  "name": "Jules Koundé",
+  "short": "Koundé",
+  "pos": [
+   "RB",
+   "CB"
+  ],
+  "pts": 8,
+  "club": "barcelona",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Senegal_16_June_2026-449_(cropped).jpg"
+  }
+ },
+ "Q52876": {
+  "qid": "Q52876",
+  "name": "Javier Zanetti",
+  "short": "Zanetti",
+  "pos": [
+   "RB"
+  ],
+  "pts": 9,
+  "club": "inter",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1973",
+  "credit": {
+   "author": "Давиденко Валерий",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Javier_Adelmar_Zanetti.jpg"
+  }
+ },
+ "Q348857": {
+  "qid": "Q348857",
+  "name": "Gary Neville",
+  "short": "G. Neville",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1975",
+  "credit": {
+   "author": "University of Salford Press Office",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gary_Neville_2014_(cropped).jpg"
+  }
+ },
+ "Q1083432": {
+  "qid": "Q1083432",
+  "name": "Kieran Trippier",
+  "short": "Trippier",
+  "pos": [
+   "RB"
+  ],
+  "pts": 5,
+  "club": "wolves",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1990",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018-07-14_1.jpg"
+  }
+ },
+ "Q19882816": {
+  "qid": "Q19882816",
+  "name": "Denzel Dumfries",
+  "short": "Dumfries",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "real madrid",
+  "iso": "nl",
+  "nation": "Aruba",
+  "birth": "1996",
+  "credit": {
+   "author": "Erjonallaraj",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Edison_ndreca_inter_egnati_(cropped_Denzel_Dumfries).jpg"
+  }
+ },
+ "Q44080929": {
+  "qid": "Q44080929",
+  "name": "Pedro Porro",
+  "short": "Porro",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "tottenham",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1999",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pedro_Porro_Argentina_v_Spain_19_July_2026-177_(cropped).jpg"
+  }
+ },
+ "Q67198835": {
+  "qid": "Q67198835",
+  "name": "Jeremie Frimpong",
+  "short": "Frimpong",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "liverpool",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "2000",
+  "credit": {
+   "author": "Timmy96",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jeremie_Frimpong_04012026_(3)_(cropped).jpg"
+  }
+ },
+ "Q19599124": {
+  "qid": "Q19599124",
+  "name": "Benjamin Pavard",
+  "short": "Pavard",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "inter",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1996",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Pavard_20180709.jpg"
+  }
+ },
+ "Q50137347": {
+  "qid": "Q50137347",
+  "name": "Aaron Wan-Bissaka",
+  "short": "Wan-Bissaka",
+  "pos": [
+   "RB"
+  ],
+  "pts": 4,
+  "club": "aston villa",
+  "iso": "cd",
+  "nation": "England",
+  "birth": "1997",
+  "credit": {
+   "author": "Egghead06",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aaron_Wan-Bissaka_of_West_Ham_United.jpeg"
+  }
+ },
+ "Q60605": {
+  "qid": "Q60605",
+  "name": "Serge Aurier",
+  "short": "Aurier",
+  "pos": [
+   "RB"
+  ],
+  "pts": 3,
+  "club": "tottenham",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1992",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3707_by_Stepro_(cropped).jpg"
+  }
+ },
+ "Q483309": {
+  "qid": "Q483309",
+  "name": "Sergio Ramos",
+  "short": "S. Ramos",
+  "pos": [
+   "CB"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1986",
+  "credit": {
+   "author": "Real Madrid",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_Interview_2021_(cropped).jpg"
+  }
+ },
+ "Q483837": {
+  "qid": "Q483837",
+  "name": "Luka Modrić",
+  "short": "Modrić",
+  "pos": [
+   "CM"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "hr",
+  "nation": "Croatia",
+  "birth": "1985",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg"
+  }
+ },
+ "Q131234": {
+  "qid": "Q131234",
+  "name": "Toni Kroos",
+  "short": "Kroos",
+  "pos": [
+   "CM"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1990",
+  "credit": {
+   "author": "https://www.youtube.com/@realmadrid",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Toni_Kroos_Real_Madrid_2021.jpg"
+  }
+ },
+ "Q43729": {
+  "qid": "Q43729",
+  "name": "Andrés Iniesta",
+  "short": "Iniesta",
+  "pos": [
+   "CM"
+  ],
+  "pts": 10,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1984",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg"
+  }
+ },
+ "Q1835": {
+  "qid": "Q1835",
+  "name": "Zinedine Zidane",
+  "short": "Zidane",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1972",
+  "credit": {
+   "author": "Hadi Abyar",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg"
+  }
+ },
+ "Q39444": {
+  "qid": "Q39444",
+  "name": "Ronaldinho",
+  "short": "Ronaldinho",
+  "pos": [
+   "CAM",
+   "LW"
+  ],
+  "pts": 10,
+  "club": "barcelona",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1980",
+  "credit": {
+   "author": "Marcos Corrêa/PR",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ronaldinho_in_2019.jpg"
+  }
+ },
+ "Q615": {
+  "qid": "Q615",
+  "name": "Lionel Messi",
+  "short": "Messi",
+  "pos": [
+   "RW"
+  ],
+  "pts": 10,
+  "club": "Inter Miami",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1987",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  }
+ },
+ "Q142794": {
+  "qid": "Q142794",
+  "name": "Neymar",
+  "short": "Neymar",
+  "pos": [
+   "LW"
+  ],
+  "pts": 10,
+  "club": "barcelona",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
+  }
+ },
+ "Q45901": {
+  "qid": "Q45901",
+  "name": "Thierry Henry",
+  "short": "Henry",
+  "pos": [
+   "LW",
+   "ST"
+  ],
+  "pts": 10,
+  "club": "arsenal",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1977",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg"
+  }
+ },
+ "Q11571": {
+  "qid": "Q11571",
+  "name": "Cristiano Ronaldo",
+  "short": "Ronaldo",
+  "pos": [
+   "ST",
+   "LW"
+  ],
+  "pts": 10,
+  "club": null,
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1985",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+  }
+ },
+ "Q529207": {
+  "qid": "Q529207",
+  "name": "Ronaldo",
+  "short": "R9",
+  "pos": [
+   "ST"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1976",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg"
+  }
+ },
+ "Q21621995": {
+  "qid": "Q21621995",
+  "name": "Kylian Mbappé",
+  "short": "Mbappé",
+  "pos": [
+   "ST",
+   "LW"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg"
+  }
+ },
+ "Q28967995": {
+  "qid": "Q28967995",
+  "name": "Erling Haaland",
+  "short": "Haaland",
+  "pos": [
+   "ST"
+  ],
+  "pts": 10,
+  "club": "manchester city",
+  "iso": "no",
+  "nation": "Norway",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008_(cropped).jpg"
+  }
+ },
+ "Q133903": {
+  "qid": "Q133903",
+  "name": "Virgil van Dijk",
+  "short": "Van Dijk",
+  "pos": [
+   "CB"
+  ],
+  "pts": 9,
+  "club": "liverpool",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1991",
+  "credit": {
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "url": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_(cropped).jpg"
+  }
+ },
+ "Q20994118": {
+  "qid": "Q20994118",
+  "name": "Rodri",
+  "short": "Rodri",
+  "pos": [
+   "CDM",
+   "CM"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1996",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg"
+  }
+ },
+ "Q16665941": {
+  "qid": "Q16665941",
+  "name": "N'Golo Kanté",
+  "short": "Kanté",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 9,
+  "club": "chelsea",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1991",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:N%27Golo_Kante_France_v_Senegal_16_June_2026-397.jpg"
+  }
+ },
+ "Q43926": {
+  "qid": "Q43926",
+  "name": "Andrea Pirlo",
+  "short": "Pirlo",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "juventus",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1979",
+  "credit": {
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Andrea_Pirlo_(cropped).jpg"
+  }
+ },
+ "Q531814": {
+  "qid": "Q531814",
+  "name": "Kaká",
+  "short": "Kaká",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 9,
+  "club": "ac milan",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1982",
+  "credit": {
+   "author": "José Cruz/ABr (cropped by tales.ebner)",
+   "license": "CC BY 3.0 br",
+   "url": "https://commons.wikimedia.org/wiki/File:Ricardo_Izecson_dos_Santos_Leite_(Kak%C3%A1)_01.jpg"
+  }
+ },
+ "Q357984": {
+  "qid": "Q357984",
+  "name": "Kevin De Bruyne",
+  "short": "De Bruyne",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 9,
+  "club": "napoli",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1991",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg"
+  }
+ },
+ "Q1354960": {
+  "qid": "Q1354960",
+  "name": "Mohamed Salah",
+  "short": "Salah",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": null,
+  "iso": "eg",
+  "nation": "Egypt",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg"
+  }
+ },
+ "Q43913": {
+  "qid": "Q43913",
+  "name": "Arjen Robben",
+  "short": "Robben",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": "bayern munchen",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1984",
+  "credit": {
+   "author": "Дмитрий Садовников",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Arjen_Robben_2013.jpg"
+  }
+ },
+ "Q10520": {
+  "qid": "Q10520",
+  "name": "David Beckham",
+  "short": "Beckham",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1975",
+  "credit": {
+   "author": "The Democratic Alliance",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:David_Beckham_2009.jpg"
+  }
+ },
+ "Q20851003": {
+  "qid": "Q20851003",
+  "name": "Ousmane Dembélé",
+  "short": "Dembélé",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Senegal_16_June_2026-341_(cropped).jpg"
+  }
+ },
+ "Q28973866": {
+  "qid": "Q28973866",
+  "name": "Vinícius Júnior",
+  "short": "Vini Jr",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "real madrid",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg"
+  }
+ },
+ "Q1918": {
+  "qid": "Q1918",
+  "name": "Franck Ribéry",
+  "short": "Ribéry",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "bayern munchen",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1983",
+  "credit": {
+   "author": "Sven Mandel",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Franck_Ribery_2019_(cropped).jpg"
+  }
+ },
+ "Q214204": {
+  "qid": "Q214204",
+  "name": "Eden Hazard",
+  "short": "Hazard",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "chelsea",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1991",
+  "credit": {
+   "author": "Amir Hosseini",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Baku_before_2019_UEFA_Europe_League_Final.jpg"
+  }
+ },
+ "Q61780902": {
+  "qid": "Q61780902",
+  "name": "Khvicha Kvaratskhelia",
+  "short": "Kvaratskhelia",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "ge",
+  "nation": "Georgia",
+  "birth": "2001",
+  "credit": {
+   "author": "Paté kroute",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kvaratskhelia_asse_psg_2425.png"
+  }
+ },
+ "Q151269": {
+  "qid": "Q151269",
+  "name": "Robert Lewandowski",
+  "short": "Lewandowski",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": null,
+  "iso": "pl",
+  "nation": "Poland",
+  "birth": "1988",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_2018,_JAP-POL_(cropped).jpg"
+  }
+ },
+ "Q1912": {
+  "qid": "Q1912",
+  "name": "Karim Benzema",
+  "short": "Benzema",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1987",
+  "credit": {
+   "author": "Real Madrid YouTube channel",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021_(2)_(cropped).jpg"
+  }
+ },
+ "Q969725": {
+  "qid": "Q969725",
+  "name": "Harry Kane",
+  "short": "Kane",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "bayern munchen",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1993",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg"
+  }
+ },
+ "Q26517": {
+  "qid": "Q26517",
+  "name": "Luis Suárez",
+  "short": "L. Suárez",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "Inter Miami",
+  "iso": "uy",
+  "nation": "Uruguay",
+  "birth": "1987",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_NE_Revolution_Inter_Miami_7.9.25-053_(cropped).jpg"
+  }
+ },
+ "Q46896": {
+  "qid": "Q46896",
+  "name": "Zlatan Ibrahimović",
+  "short": "Ibrahimović",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "ac milan",
+  "iso": "se",
+  "nation": "Sweden",
+  "birth": "1981",
+  "credit": {
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg"
+  }
+ },
+ "Q266613": {
+  "qid": "Q266613",
+  "name": "Wayne Rooney",
+  "short": "Rooney",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1985",
+  "credit": {
+   "author": "Дмитрий Голубович",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wayne-Rooney-2015-10-21.jpg"
+  }
+ },
+ "Q1255625": {
+  "qid": "Q1255625",
+  "name": "Samuel Eto'o",
+  "short": "Eto'o",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "cm",
+  "nation": "Cameroon",
+  "birth": "1981",
+  "credit": {
+   "author": "BACHELOR45",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sammuel_Eto%27o_Fils_02.jpg"
+  }
+ },
+ "Q48892": {
+  "qid": "Q48892",
+  "name": "Didier Drogba",
+  "short": "Drogba",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "chelsea",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1978",
+  "credit": {
+   "author": "Y.Leclercq©",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped).jpg"
+  }
+ },
+ "Q119562": {
+  "qid": "Q119562",
+  "name": "Sergio Agüero",
+  "short": "Agüero",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "manchester city",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1988",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ag%C3%BCero_in_2018.jpg"
+  }
+ },
+ "Q41244": {
+  "qid": "Q41244",
+  "name": "Andriy Shevchenko",
+  "short": "Shevchenko",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "ac milan",
+  "iso": "ua",
+  "nation": "Ukraine",
+  "birth": "1976",
+  "credit": {
+   "author": "Міністерство молоді та спорту України",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_2024_(cropped).png"
+  }
+ },
+ "Q184277": {
+  "qid": "Q184277",
+  "name": "Yaya Touré",
+  "short": "Y. Touré",
+  "pos": [
+   "CDM",
+   "CM"
+  ],
+  "pts": 8,
+  "club": "manchester city",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1983",
+  "credit": {
+   "author": "Puma",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Yaya_Tour%C3%A9_(cropped).jpg"
+  }
+ },
+ "Q484909": {
+  "qid": "Q484909",
+  "name": "Clarence Seedorf",
+  "short": "Seedorf",
+  "pos": [
+   "CM"
+  ],
+  "pts": 8,
+  "club": "ac milan",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1976",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Clarence_Seedorf_2021.jpg"
+  }
+ },
+ "Q66241169": {
+  "qid": "Q66241169",
+  "name": "Jude Bellingham",
+  "short": "Bellingham",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2003",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg"
+  }
+ },
+ "Q184586": {
+  "qid": "Q184586",
+  "name": "Gareth Bale",
+  "short": "Bale",
+  "pos": [
+   "RW"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "gb-wls",
+  "nation": "Wales",
+  "birth": "1989",
+  "credit": {
+   "author": "Дмитрий Журавель",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gareth_Bale_2015_(1).jpg"
+  }
+ },
+ "Q251683": {
+  "qid": "Q251683",
+  "name": "Ángel Di María",
+  "short": "Di María",
+  "pos": [
+   "RW"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1988",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:NIG-ARG_(5).jpg"
+  }
+ },
+ "Q209942": {
+  "qid": "Q209942",
+  "name": "Sadio Mané",
+  "short": "Mané",
+  "pos": [
+   "LW"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "sn",
+  "nation": "Senegal",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg"
+  }
+ },
+ "Q439722": {
+  "qid": "Q439722",
+  "name": "Son Heung-min",
+  "short": "Son",
+  "pos": [
+   "LW"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "kr",
+  "nation": "South Korea",
+  "birth": "1992",
+  "credit": {
+   "author": "Ujishadow",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:BFA_2023_-2_Heung-Min_Son_(cropped).jpg"
+  }
+ },
+ "Q455462": {
+  "qid": "Q455462",
+  "name": "Antoine Griezmann",
+  "short": "Griezmann",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1991",
+  "credit": {
+   "author": "Biser  Todorov (User:Biso) from Sofia, Bulgaria",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_(51100409504)_(cropped).jpg"
+  }
+ },
+ "Q167790": {
+  "qid": "Q167790",
+  "name": "Edinson Cavani",
+  "short": "Cavani",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "paris saint germain",
+  "iso": "uy",
+  "nation": "Uruguay",
+  "birth": "1987",
+  "credit": {
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Edinson_Cavani_2018_(cropped).jpg"
+  }
+ },
+ "Q21484126": {
+  "qid": "Q21484126",
+  "name": "Lautaro Martínez",
+  "short": "Lautaro",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "inter",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_(cropped).jpg"
+  }
+ },
+ "Q25253293": {
+  "qid": "Q25253293",
+  "name": "Victor Osimhen",
+  "short": "Osimhen",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "galatasaray",
+  "iso": "ng",
+  "nation": "Nigeria",
+  "birth": "1998",
+  "credit": {
+   "author": "Fédération Guinéenne Football",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Victor-osimhen-nigeria-2024-3-4.jpg"
+  }
+ },
+ "Q42731": {
+  "qid": "Q42731",
+  "name": "Fernando Torres",
+  "short": "Torres",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "liverpool",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1984",
+  "credit": {
+   "author": "cristina cifuentes",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fernando_Torres_2017.jpg"
+  }
+ },
+ "Q45626": {
+  "qid": "Q45626",
+  "name": "Ruud van Nistelrooy",
+  "short": "Van Nistelrooy",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "manchester united",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1976",
+  "credit": {
+   "author": "Ardfern",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ruud_van_Nistelrooy_2017.jpg"
+  }
+ },
+ "Q96755": {
+  "qid": "Q96755",
+  "name": "Antonio Rüdiger",
+  "short": "Rüdiger",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1993",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-055_(cropped).jpg"
+  }
+ },
+ "Q161571": {
+  "qid": "Q161571",
+  "name": "Javier Mascherano",
+  "short": "Mascherano",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1984",
+  "credit": {
+   "author": "Not credited",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mascherano_casagob.jpg"
+  }
+ },
+ "Q185115": {
+  "qid": "Q185115",
+  "name": "Edgar Davids",
+  "short": "Davids",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 7,
+  "club": "juventus",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1973",
+  "credit": {
+   "author": "Paul Blank",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Edgar_Davids.jpg"
+  }
+ },
+ "Q129027": {
+  "qid": "Q129027",
+  "name": "Paul Pogba",
+  "short": "Pogba",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "juventus",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1993",
+  "credit": {
+   "author": "Gilzetbase",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Cannes_2025.jpg"
+  }
+ },
+ "Q192671": {
+  "qid": "Q192671",
+  "name": "Arturo Vidal",
+  "short": "Vidal",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": null,
+  "iso": "cl",
+  "nation": "Chile",
+  "birth": "1987",
+  "credit": {
+   "author": "Дмитрий Садовников",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chile_VS._Australia_(13)_2017-6-25_Arturo_Vidal.jpg"
+  }
+ },
+ "Q17499": {
+  "qid": "Q17499",
+  "name": "Cesc Fàbregas",
+  "short": "Fàbregas",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "arsenal",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1987",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2023_-_Cesc_Fabregas_(cropped).jpg"
+  }
+ },
+ "Q115453": {
+  "qid": "Q115453",
+  "name": "Ivan Rakitić",
+  "short": "Rakitić",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "ch",
+  "nation": "Switzerland",
+  "birth": "1988",
+  "credit": {
+   "author": "Дмитрий Пукалик",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ivan_Rakiti%C4%87_2020_(cropped).jpg"
+  }
+ },
+ "Q83488": {
+  "qid": "Q83488",
+  "name": "Mesut Özil",
+  "short": "Özil",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "arsenal",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1988",
+  "credit": {
+   "author": "Amir Hosseini",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg"
+  }
+ },
+ "Q4979316": {
+  "qid": "Q4979316",
+  "name": "Bruno Fernandes",
+  "short": "B. Fernandes",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "manchester united",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_(cropped).jpg"
+  }
+ },
+ "Q16902219": {
+  "qid": "Q16902219",
+  "name": "Martin Ødegaard",
+  "short": "Ødegaard",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "arsenal",
+  "iso": "no",
+  "nation": "Norway",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Martin_Odegaard_Morocco_v_Norway_7_June_2026-56_(cropped).jpg"
+  }
+ },
+ "Q15521306": {
+  "qid": "Q15521306",
+  "name": "Bernardo Silva",
+  "short": "B. Silva",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg"
+  }
+ },
+ "Q124086": {
+  "qid": "Q124086",
+  "name": "Wesley Sneijder",
+  "short": "Sneijder",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "inter",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1984",
+  "credit": {
+   "author": "Dmitry Neimyrok",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wesley2012.JPG"
+  }
+ },
+ "Q8338725": {
+  "qid": "Q8338725",
+  "name": "Riyad Mahrez",
+  "short": "Mahrez",
+  "pos": [
+   "RW"
+  ],
+  "pts": 7,
+  "club": null,
+  "iso": "dz",
+  "nation": "Algeria",
+  "birth": "1991",
+  "credit": {
+   "author": "Jeanpierrekepseu",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahrez_2021.jpg"
+  }
+ },
+ "Q30055335": {
+  "qid": "Q30055335",
+  "name": "Rafael Leão",
+  "short": "R. Leão",
+  "pos": [
+   "LW"
+  ],
+  "pts": 7,
+  "club": "galatasaray",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1999",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_(cropped).jpg"
+  }
+ },
+ "Q3192187": {
+  "qid": "Q3192187",
+  "name": "Kalidou Koulibaly",
+  "short": "Koulibaly",
+  "pos": [
+   "CB"
+  ],
+  "pts": 6,
+  "club": null,
+  "iso": "sn",
+  "nation": "Senegal",
+  "birth": "1991",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kalidou_Koulibaly_France_v_Senegal_16_June_2026-370_(cropped).jpg"
+  }
+ },
+ "Q151260": {
+  "qid": "Q151260",
+  "name": "Jérôme Boateng",
+  "short": "J. Boateng",
+  "pos": [
+   "CB"
+  ],
+  "pts": 6,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1988",
+  "credit": {
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jerome_Boateng_Training_2019-04-10_FC_Bayern_Muenchen-2_(cropped).jpg"
+  }
+ },
+ "Q368441": {
+  "qid": "Q368441",
+  "name": "James Rodríguez",
+  "short": "James",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 6,
+  "club": null,
+  "iso": "co",
+  "nation": "Colombia",
+  "birth": "1991",
+  "credit": {
+   "author": "Canal 10 Gold",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:James_al_natural_-_Series,_02.jpg"
+  }
+ },
+ "Q185225": {
+  "qid": "Q185225",
+  "name": "Santi Cazorla",
+  "short": "Cazorla",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 6,
+  "club": "arsenal",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1984",
+  "credit": {
+   "author": "Ronnie Macdonald",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Santi_Cazorla,_2012-08-18.jpg"
+  }
+ },
+ "Q22951255": {
+  "qid": "Q22951255",
+  "name": "Marcus Rashford",
+  "short": "Rashford",
+  "pos": [
+   "LW"
+  ],
+  "pts": 6,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg"
+  }
+ },
+ "Q180553": {
+  "qid": "Q180553",
+  "name": "Alexis Sánchez",
+  "short": "A. Sánchez",
+  "pos": [
+   "LW"
+  ],
+  "pts": 6,
+  "club": null,
+  "iso": "cl",
+  "nation": "Chile",
+  "birth": "1988",
+  "credit": {
+   "author": "joshjdss",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alexis_Sanchez_Arsenal_Vs_Burnley_(24736448805)_(cropped)_(cropped).jpg"
+  }
+ },
+ "Q1911": {
+  "qid": "Q1911",
+  "name": "Olivier Giroud",
+  "short": "Giroud",
+  "pos": [
+   "ST"
+  ],
+  "pts": 6,
+  "club": "lille",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1986",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Olivier_Giroud_2018.jpg"
+  }
+ },
+ "Q313316": {
+  "qid": "Q313316",
+  "name": "Romelu Lukaku",
+  "short": "Lukaku",
+  "pos": [
+   "ST"
+  ],
+  "pts": 6,
+  "club": "Fenerbahçe",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1993",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg"
+  }
+ },
+ "Q459707": {
+  "qid": "Q459707",
+  "name": "Diego Costa",
+  "short": "D. Costa",
+  "pos": [
+   "ST"
+  ],
+  "pts": 6,
+  "club": "chelsea",
+  "iso": "es",
+  "nation": "Brazil",
+  "birth": "1988",
+  "credit": {
+   "author": "Mahdi Zare/Fars News Agency",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Iran_and_Spain_match_at_the_FIFA_World_Cup_23.jpg"
+  }
+ },
+ "Q297603": {
+  "qid": "Q297603",
+  "name": "Nemanja Matić",
+  "short": "Matić",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 5,
+  "club": "chelsea",
+  "iso": "rs",
+  "nation": "Serbia",
+  "birth": "1988",
+  "credit": {
+   "author": "Екатерина Лаут",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nemanja_Mati%C4%87_2018_(cropped).jpg"
+  }
+ },
+ "Q517192": {
+  "qid": "Q517192",
+  "name": "Radja Nainggolan",
+  "short": "Nainggolan",
+  "pos": [
+   "CDM",
+   "CM"
+  ],
+  "pts": 5,
+  "club": "as roma",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1988",
+  "credit": {
+   "author": "The original uploader was Wolf at Italian Wikipedia. real author is romazone on Flickr",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Radja_Nainggolan_in_2014_(cropped)_(cropped).jpg"
+  }
+ },
+ "Q701297": {
+  "qid": "Q701297",
+  "name": "Mateo Kovačić",
+  "short": "Kovačić",
+  "pos": [
+   "CM"
+  ],
+  "pts": 5,
+  "club": "manchester city",
+  "iso": "hr",
+  "nation": "Croatia",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-132.jpg"
+  }
+ },
+ "Q372379": {
+  "qid": "Q372379",
+  "name": "Georginio Wijnaldum",
+  "short": "Wijnaldum",
+  "pos": [
+   "CM"
+  ],
+  "pts": 5,
+  "club": "liverpool",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1990",
+  "credit": {
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "url": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8839.jpg"
+  }
+ },
+ "Q146907": {
+  "qid": "Q146907",
+  "name": "Miralem Pjanić",
+  "short": "Pjanić",
+  "pos": [
+   "CM"
+  ],
+  "pts": 5,
+  "club": "juventus",
+  "iso": "ba",
+  "nation": "Bosnia and Herzegovina",
+  "birth": "1990",
+  "credit": {
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "url": "https://commons.wikimedia.org/wiki/File:20150331_2025_AUT_BIH_2130_Miralem_Pjani%C4%87.jpg"
+  }
+ },
+ "Q311872": {
+  "qid": "Q311872",
+  "name": "Philippe Coutinho",
+  "short": "Coutinho",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1992",
+  "credit": {
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Coutinho_2018.jpg"
+  }
+ },
+ "Q104454": {
+  "qid": "Q104454",
+  "name": "Mario Götze",
+  "short": "Götze",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 5,
+  "club": "eintracht frankfurt",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1992",
+  "credit": {
+   "author": "Steindy (talk) 19:34, 27 June 2011 (UTC)",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mario_G%C3%B6tze,_Germany_national_football_team_(07).jpg"
+  }
+ },
+ "Q73480": {
+  "qid": "Q73480",
+  "name": "Willian",
+  "short": "Willian",
+  "pos": [
+   "RW"
+  ],
+  "pts": 5,
+  "club": "chelsea",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1988",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bra-Cos_(21)_(cropped_2).jpg"
+  }
+ },
+ "Q168740": {
+  "qid": "Q168740",
+  "name": "Juan Mata",
+  "short": "Mata",
+  "pos": [
+   "RW"
+  ],
+  "pts": 5,
+  "club": "chelsea",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1988",
+  "credit": {
+   "author": "Станислав Ведмидь",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Zarya-MU_(10).jpg"
+  }
+ },
+ "Q509374": {
+  "qid": "Q509374",
+  "name": "Juan Cuadrado",
+  "short": "Cuadrado",
+  "pos": [
+   "RW"
+  ],
+  "pts": 5,
+  "club": "juventus",
+  "iso": "co",
+  "nation": "Colombia",
+  "birth": "1988",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Juan_Cuadrado_2019_(cropped).jpg"
+  }
+ },
+ "Q188241": {
+  "qid": "Q188241",
+  "name": "Ricardo Quaresma",
+  "short": "Quaresma",
+  "pos": [
+   "RW"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1983",
+  "credit": {
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ricardo_Quaresma.jpg"
+  }
+ },
+ "Q312157": {
+  "qid": "Q312157",
+  "name": "Raheem Sterling",
+  "short": "Sterling",
+  "pos": [
+   "LW"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1994",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Raheem_Sterling_2018.jpg"
+  }
+ },
+ "Q129700": {
+  "qid": "Q129700",
+  "name": "Mario Balotelli",
+  "short": "Balotelli",
+  "pos": [
+   "ST"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1990",
+  "credit": {
+   "author": "Kamran Hussain",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mario_Balotelli_(15440231808)_(cropped)_(cropped).jpg"
+  }
+ },
+ "Q48770": {
+  "qid": "Q48770",
+  "name": "Álvaro Morata",
+  "short": "Morata",
+  "pos": [
+   "ST"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1992",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Morata.jpg"
+  }
+ },
+ "Q386876": {
+  "qid": "Q386876",
+  "name": "Emmanuel Adebayor",
+  "short": "Adebayor",
+  "pos": [
+   "ST"
+  ],
+  "pts": 5,
+  "club": "arsenal",
+  "iso": "tg",
+  "nation": "Togo",
+  "birth": "1984",
+  "credit": {
+   "author": "Jan S0L0",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Adebayor.jpg"
+  }
+ },
+ "Q485196": {
+  "qid": "Q485196",
+  "name": "Lassana Diarra",
+  "short": "L. Diarra",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 4,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1985",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra_2014.jpg"
+  }
+ },
+ "Q1920": {
+  "qid": "Q1920",
+  "name": "Samir Nasri",
+  "short": "Nasri",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 4,
+  "club": "manchester city",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1987",
+  "credit": {
+   "author": "Станислав Ведмидь/Stanislav Vedmid'/Stanisław Wiedmid'",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Samir_Nasri_Euro_2012.jpg"
+  }
+ },
+ "Q1928": {
+  "qid": "Q1928",
+  "name": "Hatem Ben Arfa",
+  "short": "Ben Arfa",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 4,
+  "club": "newcastle",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1987",
+  "credit": {
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hatem_Ben_Arfa_Cannes_2016_2.jpg"
+  }
+ },
+ "Q327456": {
+  "qid": "Q327456",
+  "name": "Hakim Ziyech",
+  "short": "Ziyech",
+  "pos": [
+   "RW"
+  ],
+  "pts": 4,
+  "club": null,
+  "iso": "ma",
+  "nation": "Netherlands",
+  "birth": "1993",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hakim_Ziyech_2021.jpg"
+  }
+ },
+ "Q29516": {
+  "qid": "Q29516",
+  "name": "Theo Walcott",
+  "short": "Walcott",
+  "pos": [
+   "RW"
+  ],
+  "pts": 4,
+  "club": "arsenal",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1989",
+  "credit": {
+   "author": "Armanamirahmadi",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Theo_walcott.jpg"
+  }
+ },
+ "Q252190": {
+  "qid": "Q252190",
+  "name": "Xherdan Shaqiri",
+  "short": "Shaqiri",
+  "pos": [
+   "RW"
+  ],
+  "pts": 4,
+  "club": null,
+  "iso": "ch",
+  "nation": "Switzerland",
+  "birth": "1991",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Xherdan_Shaqiri_2018.jpg"
+  }
+ },
+ "Q30148558": {
+  "qid": "Q30148558",
+  "name": "Jadon Sancho",
+  "short": "Sancho",
+  "pos": [
+   "LW"
+  ],
+  "pts": 4,
+  "club": null,
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2000",
+  "credit": {
+   "author": "Ardfern",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Liverpool,_22_August_2022_(33)_(cropped).jpg"
+  }
+ },
+ "Q713711": {
+  "qid": "Q713711",
+  "name": "Wilfried Zaha",
+  "short": "Zaha",
+  "pos": [
+   "LW"
+  ],
+  "pts": 4,
+  "club": null,
+  "iso": "ci",
+  "nation": "England",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022_(cropped).jpg"
+  }
+ },
+ "Q180939": {
+  "qid": "Q180939",
+  "name": "Peter Crouch",
+  "short": "Crouch",
+  "pos": [
+   "ST"
+  ],
+  "pts": 4,
+  "club": "liverpool",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1981",
+  "credit": {
+   "author": "Original:  CFC Unofficial (Debs) / Derivative work:  Danyele",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chelsea_3_Stoke_0_(13677350585)_-_Peter_Crouch_(cropped).jpg"
+  }
+ },
+ "Q188457": {
+  "qid": "Q188457",
+  "name": "Danny Welbeck",
+  "short": "Welbeck",
+  "pos": [
+   "ST"
+  ],
+  "pts": 4,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1990",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Danny_Welbeck_2018-06-13_1.jpg"
+  }
+ },
+ "Q216557": {
+  "qid": "Q216557",
+  "name": "Mohamed Sissoko",
+  "short": "Sissoko",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 3,
+  "club": "liverpool",
+  "iso": "ml",
+  "nation": "Mali",
+  "birth": "1985",
+  "credit": {
+   "author": "Doha Stadium Plus Qatar",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Sissoko.jpg"
+  }
+ },
+ "Q1639968": {
+  "qid": "Q1639968",
+  "name": "Ander Herrera",
+  "short": "A. Herrera",
+  "pos": [
+   "CM"
+  ],
+  "pts": 3,
+  "club": null,
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1989",
+  "credit": {
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93282_(cropped).jpg"
+  }
+ },
+ "Q310548": {
+  "qid": "Q310548",
+  "name": "Kevin Strootman",
+  "short": "Strootman",
+  "pos": [
+   "CM"
+  ],
+  "pts": 3,
+  "club": "as roma",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1990",
+  "credit": {
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "url": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8930.jpg"
+  }
+ },
+ "Q202054": {
+  "qid": "Q202054",
+  "name": "Keisuke Honda",
+  "short": "Honda",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 3,
+  "club": "ac milan",
+  "iso": "jp",
+  "nation": "Japan",
+  "birth": "1986",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Keisuke_Honda_2018_(cropped)_(cropped).jpg"
+  }
+ },
+ "Q208025": {
+  "qid": "Q208025",
+  "name": "Gervinho",
+  "short": "Gervinho",
+  "pos": [
+   "RW"
+  ],
+  "pts": 3,
+  "club": "arsenal",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1987",
+  "credit": {
+   "author": "Danilo Borges/copa2014.gov.br  Licença Creative Commons Atribuição 3.0 Brasil",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Colombia_and_Ivory_Coast_match_at_the_FIFA_World_Cup_2014-06-19_(15).jpg"
+  }
+ },
+ "Q184218": {
+  "qid": "Q184218",
+  "name": "Ryan Babel",
+  "short": "Babel",
+  "pos": [
+   "LW"
+  ],
+  "pts": 3,
+  "club": "liverpool",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1986",
+  "credit": {
+   "author": "Paul Blank",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Ryan-babel-6.jpg"
+  }
+ },
+ "Q180462": {
+  "qid": "Q180462",
+  "name": "Salomon Kalou",
+  "short": "Kalou",
+  "pos": [
+   "LW"
+  ],
+  "pts": 3,
+  "club": "chelsea",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1985",
+  "credit": {
+   "author": "--Steindy (talk) 15:40, 29 August 2019 (UTC)",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hertha_BSC_vs._West_Ham_United_20190731_(044).jpg"
+  }
+ },
+ "Q1923": {
+  "qid": "Q1923",
+  "name": "Jérémy Ménez",
+  "short": "Ménez",
+  "pos": [
+   "LW"
+  ],
+  "pts": 3,
+  "club": "ac milan",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1987",
+  "credit": {
+   "author": "Ronan Caroff",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my_M%C3%A9nez.jpg"
+  }
+ },
+ "Q11966": {
+  "qid": "Q11966",
+  "name": "Bafétimbi Gomis",
+  "short": "Gomis",
+  "pos": [
+   "ST"
+  ],
+  "pts": 3,
+  "club": "lyon",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1985",
+  "credit": {
+   "author": "Paté kroute",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gomis_asse_ol_2425.png"
+  }
+ },
+ "Q314322": {
+  "qid": "Q314322",
+  "name": "Andrea Ranocchia",
+  "short": "Ranocchia",
+  "pos": [
+   "CB"
+  ],
+  "pts": 2,
+  "club": "inter",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1988",
+  "credit": {
+   "author": "Майоров Владимир",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andrea_Ranocchia_FC_Internazionale.jpg"
+  }
+ },
+ "Q350616": {
+  "qid": "Q350616",
+  "name": "Adel Taarabt",
+  "short": "Taarabt",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 2,
+  "club": null,
+  "iso": "ma",
+  "nation": "France",
+  "birth": "1989",
+  "credit": {
+   "author": "Anton Zaitsev",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Taarabt_Benfica-Zenit_UCL201920_8.jpg"
+  }
+ },
+ "Q369551": {
+  "qid": "Q369551",
+  "name": "Jonathan Biabiany",
+  "short": "Biabiany",
+  "pos": [
+   "RW"
+  ],
+  "pts": 2,
+  "club": "inter",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1988",
+  "credit": {
+   "author": "Nehme1499",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Biabiany.jpg"
+  }
+ },
+ "Q179172": {
+  "qid": "Q179172",
+  "name": "Bojan Krkić",
+  "short": "Bojan",
+  "pos": [
+   "ST"
+  ],
+  "pts": 2,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1990",
+  "credit": {
+   "author": "Jordan Beard",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Photo_of_Bojan_Krkic.jpg"
+  }
+ },
+ "Q299703": {
+  "qid": "Q299703",
+  "name": "Gaël Kakuta",
+  "short": "Kakuta",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 1,
+  "club": "chelsea",
+  "iso": "cd",
+  "nation": "France",
+  "birth": "1991",
+  "credit": {
+   "author": "Supporterhéninois",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Entra%C3%AEnement_du_RC_Lens_-_15_juillet_2020_24.jpg"
+  }
+ },
+ "Q310369": {
+  "qid": "Q310369",
+  "name": "Freddy Adu",
+  "short": "Adu",
+  "pos": [
+   "CAM",
+   "RW"
+  ],
+  "pts": 1,
+  "club": null,
+  "iso": "us",
+  "nation": "United States",
+  "birth": "1989",
+  "credit": {
+   "author": "2O",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Freddy_Adu_20110622.jpg"
+  }
+ },
+ "Q342228": {
+  "qid": "Q342228",
+  "name": "Stefano Okaka",
+  "short": "Okaka",
+  "pos": [
+   "ST"
+  ],
+  "pts": 1,
+  "club": "udinese",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1989",
+  "credit": {
+   "author": "Gabriele Codeglia",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Okaka_Spezia.jpg"
+  }
+ },
+ "Q483027": {
+  "qid": "Q483027",
+  "name": "Paolo Maldini",
+  "short": "Maldini",
+  "pos": [
+   "CB",
+   "LB"
+  ],
+  "pts": 10,
+  "club": "ac milan",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1968",
+  "credit": {
+   "author": "Foad Ashtari",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg"
+  }
+ },
+ "Q4457": {
+  "qid": "Q4457",
+  "name": "Franz Beckenbauer",
+  "short": "Beckenbauer",
+  "pos": [
+   "CB"
+  ],
+  "pts": 10,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "West Germany",
+  "birth": "1945",
+  "credit": {
+   "author": "Panini Group",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg"
+  }
+ },
+ "Q102027": {
+  "qid": "Q102027",
+  "name": "Fabio Cannavaro",
+  "short": "Cannavaro",
+  "pos": [
+   "CB"
+  ],
+  "pts": 10,
+  "club": "juventus",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1973",
+  "credit": {
+   "author": "Original:  Mech867 / Derivative work:  Danyele",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fabio_Cannavaro_-_2024_(cropped).jpg"
+  }
+ },
+ "Q429039": {
+  "qid": "Q429039",
+  "name": "Roberto Carlos",
+  "short": "R. Carlos",
+  "pos": [
+   "LB"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1973",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg"
+  }
+ },
+ "Q17500": {
+  "qid": "Q17500",
+  "name": "Xavi",
+  "short": "Xavi",
+  "pos": [
+   "CM"
+  ],
+  "pts": 10,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1980",
+  "credit": {
+   "author": "Mehdi Zare",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Xavi_13981129001173637176666027076571.jpg"
+  }
+ },
+ "Q17515": {
+  "qid": "Q17515",
+  "name": "Diego Maradona",
+  "short": "Maradona",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 10,
+  "club": "napoli",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1960",
+  "credit": {
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Maradona_1986_vs_italy.jpg"
+  }
+ },
+ "Q113704154": {
+  "qid": "Q113704154",
+  "name": "Lamine Yamal",
+  "short": "Yamal",
+  "pos": [
+   "RW"
+  ],
+  "pts": 10,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2007",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg"
+  }
+ },
+ "Q12897": {
+  "qid": "Q12897",
+  "name": "Pelé",
+  "short": "Pelé",
+  "pos": [
+   "ST"
+  ],
+  "pts": 10,
+  "club": null,
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1940",
+  "credit": {
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
+  }
+ },
+ "Q17163": {
+  "qid": "Q17163",
+  "name": "Johan Cruyff",
+  "short": "Cruyff",
+  "pos": [
+   "ST"
+  ],
+  "pts": 10,
+  "club": "Ajax",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1947",
+  "credit": {
+   "author": "Rob Mieremet / Anefo",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+  }
+ },
+ "Q483629": {
+  "qid": "Q483629",
+  "name": "Marco van Basten",
+  "short": "Van Basten",
+  "pos": [
+   "ST"
+  ],
+  "pts": 10,
+  "club": "ac milan",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1964",
+  "credit": {
+   "author": "Paul Blank - Postproduktie.nl",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Marco_van_Basten_(ca_2006).jpg"
+  }
+ },
+ "Q164038": {
+  "qid": "Q164038",
+  "name": "Pep Guardiola",
+  "short": "Guardiola",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 10,
+  "club": "manchester city",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1971",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Josep_Guardiola_2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2797_(cropped).jpg"
+  }
+ },
+ "Q174614": {
+  "qid": "Q174614",
+  "name": "Carlo Ancelotti",
+  "short": "Ancelotti",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 10,
+  "club": "real madrid",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1959",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Carlo_Ancelotti_Brazil_V_Morocco_13_June_2026-47.jpg"
+  }
+ },
+ "Q44980": {
+  "qid": "Q44980",
+  "name": "Alex Ferguson",
+  "short": "Ferguson",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 10,
+  "club": "manchester united",
+  "iso": "gb-sct",
+  "nation": "Scotland",
+  "birth": "1941",
+  "credit": {
+   "author": "Austin Osuide",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg"
+  }
+ },
+ "Q227892": {
+  "qid": "Q227892",
+  "name": "Alessandro Nesta",
+  "short": "Nesta",
+  "pos": [
+   "CB"
+  ],
+  "pts": 9,
+  "club": "ac milan",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1976",
+  "credit": {
+   "author": "Joerudi",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alessandro_Nesta_as_Miami_FC_Manager.jpg"
+  }
+ },
+ "Q17158": {
+  "qid": "Q17158",
+  "name": "Carles Puyol",
+  "short": "Puyol",
+  "pos": [
+   "CB"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1978",
+  "credit": {
+   "author": "Darz Mol",
+   "license": "CC BY-SA 2.5 es",
+   "url": "https://commons.wikimedia.org/wiki/File:Carles_Puyol_18abr2007.jpg"
+  }
+ },
+ "Q38136": {
+  "qid": "Q38136",
+  "name": "Marcelo",
+  "short": "Marcelo",
+  "pos": [
+   "LB"
+  ],
+  "pts": 9,
+  "club": "real madrid",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1988",
+  "credit": {
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marcelo_850_1622.jpg"
+  }
+ },
+ "Q96396963": {
+  "qid": "Q96396963",
+  "name": "Nuno Mendes",
+  "short": "N. Mendes",
+  "pos": [
+   "LB"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "2002",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nuno_Mendes_Croatia_v_Portugal_2_July_2026-135_(cropped).jpg"
+  }
+ },
+ "Q49704": {
+  "qid": "Q49704",
+  "name": "Sergio Busquets",
+  "short": "Busquets",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1988",
+  "credit": {
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_2018_(cropped).jpg"
+  }
+ },
+ "Q46347": {
+  "qid": "Q46347",
+  "name": "Patrick Vieira",
+  "short": "Vieira",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 9,
+  "club": "arsenal",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1976",
+  "credit": {
+   "author": "Simon Heseltine",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC.JPG"
+  }
+ },
+ "Q459830": {
+  "qid": "Q459830",
+  "name": "Steven Gerrard",
+  "short": "Gerrard",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "liverpool",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1980",
+  "credit": {
+   "author": "Эдгар Брещанов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg"
+  }
+ },
+ "Q41533": {
+  "qid": "Q41533",
+  "name": "Frank Lampard",
+  "short": "Lampard",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1978",
+  "credit": {
+   "author": "Mehdi Bolourian",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg"
+  }
+ },
+ "Q45613": {
+  "qid": "Q45613",
+  "name": "Paul Scholes",
+  "short": "Scholes",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1974",
+  "credit": {
+   "author": "James Adams",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:P_Scholes.jpg"
+  }
+ },
+ "Q66606355": {
+  "qid": "Q66606355",
+  "name": "Pedri",
+  "short": "Pedri",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2002",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pedri_France_v_Spain_7.24.26-245.jpg"
+  }
+ },
+ "Q66818509": {
+  "qid": "Q66818509",
+  "name": "Vitinha",
+  "short": "Vitinha",
+  "pos": [
+   "CM"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vitinha_Croatia_v_Portugal_2_July_2026-183.jpg"
+  }
+ },
+ "Q185389": {
+  "qid": "Q185389",
+  "name": "Dennis Bergkamp",
+  "short": "Bergkamp",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 9,
+  "club": "arsenal",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1969",
+  "credit": {
+   "author": "Kieran Clarke",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_2014_(cropped).jpg"
+  }
+ },
+ "Q483145": {
+  "qid": "Q483145",
+  "name": "Luís Figo",
+  "short": "Figo",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": "real madrid",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1972",
+  "credit": {
+   "author": "Biser Todorov",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:L._Figo_2017_(cropped).jpg"
+  }
+ },
+ "Q62050484": {
+  "qid": "Q62050484",
+  "name": "Michael Olise",
+  "short": "Olise",
+  "pos": [
+   "RW"
+  ],
+  "pts": 9,
+  "club": "bayern munchen",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "2001",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307_(cropped).jpg"
+  }
+ },
+ "Q28861547": {
+  "qid": "Q28861547",
+  "name": "Raphinha",
+  "short": "Raphinha",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "barcelona",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1996",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg"
+  }
+ },
+ "Q10524": {
+  "qid": "Q10524",
+  "name": "Ryan Giggs",
+  "short": "Giggs",
+  "pos": [
+   "LW"
+  ],
+  "pts": 9,
+  "club": "manchester united",
+  "iso": "gb-wls",
+  "nation": "Wales",
+  "birth": "1973",
+  "credit": {
+   "author": "James Adams",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_in_2008.jpg"
+  }
+ },
+ "Q483583": {
+  "qid": "Q483583",
+  "name": "Alan Shearer",
+  "short": "Shearer",
+  "pos": [
+   "ST"
+  ],
+  "pts": 9,
+  "club": "newcastle",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1970",
+  "credit": {
+   "author": "Originally carltonreid; retouched by DFS454",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alan_Shearer_2008.jpg"
+  }
+ },
+ "Q83106": {
+  "qid": "Q83106",
+  "name": "Jürgen Klopp",
+  "short": "Klopp",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 9,
+  "club": "liverpool",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1967",
+  "credit": {
+   "author": "Mehdi Bolourian",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg"
+  }
+ },
+ "Q79983": {
+  "qid": "Q79983",
+  "name": "José Mourinho",
+  "short": "Mourinho",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 9,
+  "club": null,
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1963",
+  "credit": {
+   "author": "Zafer",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg"
+  }
+ },
+ "Q222789": {
+  "qid": "Q222789",
+  "name": "Luis Enrique",
+  "short": "Luis Enrique",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 9,
+  "club": "paris saint germain",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1970",
+  "credit": {
+   "author": "Lluís from Sabadell (Barcelona), España",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Luis_Enrique_2014.jpg"
+  }
+ },
+ "Q17507": {
+  "qid": "Q17507",
+  "name": "Gerard Piqué",
+  "short": "Piqué",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1987",
+  "credit": {
+   "author": "Vinod Divakaran",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:GerardPique.jpg"
+  }
+ },
+ "Q483417": {
+  "qid": "Q483417",
+  "name": "Rio Ferdinand",
+  "short": "Ferdinand",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1978",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Web_Summit_2015_-_Dublin,_Ireland_-_22183056474_(cropped).jpg"
+  }
+ },
+ "Q83456": {
+  "qid": "Q83456",
+  "name": "John Terry",
+  "short": "Terry",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1980",
+  "credit": {
+   "author": "ChristopherJClarke",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Terry_at_pro-am_Wentworth_golf_course_September_2023_(cropped).jpg"
+  }
+ },
+ "Q163564": {
+  "qid": "Q163564",
+  "name": "Nemanja Vidić",
+  "short": "Vidić",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "manchester united",
+  "iso": "rs",
+  "nation": "Yugoslavia",
+  "birth": "1981",
+  "credit": {
+   "author": "Austin Osuide",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nemanja_Vidi%C4%87.jpg"
+  }
+ },
+ "Q485697": {
+  "qid": "Q485697",
+  "name": "Pepe",
+  "short": "Pepe",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1984",
+  "credit": {
+   "author": "Дмитрий Садовников",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Russia-Portugal_CC2017_(11_(cropped).jpg"
+  }
+ },
+ "Q489039": {
+  "qid": "Q489039",
+  "name": "Raphaël Varane",
+  "short": "Varane",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1993",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Liver-RM_(8)_(Varane).jpg"
+  }
+ },
+ "Q210453": {
+  "qid": "Q210453",
+  "name": "Thiago Silva",
+  "short": "T. Silva",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "paris saint germain",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1984",
+  "credit": {
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg"
+  }
+ },
+ "Q39230": {
+  "qid": "Q39230",
+  "name": "Marquinhos",
+  "short": "Marquinhos",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "paris saint germain",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marquinhos_Brazil_V_Morocco_13_June_2026-153_(cropped).jpg"
+  }
+ },
+ "Q56868118": {
+  "qid": "Q56868118",
+  "name": "William Saliba",
+  "short": "Saliba",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "arsenal",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "2001",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-183.jpg"
+  }
+ },
+ "Q25175970": {
+  "qid": "Q25175970",
+  "name": "Gabriel Magalhães",
+  "short": "Gabriel",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "arsenal",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_(cropped).jpg"
+  }
+ },
+ "Q21621168": {
+  "qid": "Q21621168",
+  "name": "Rúben Dias",
+  "short": "R. Dias",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "manchester city",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_(cropped).jpg"
+  }
+ },
+ "Q214903": {
+  "qid": "Q214903",
+  "name": "Diego Godín",
+  "short": "Godín",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "atletico madrid",
+  "iso": "uy",
+  "nation": "Uruguay",
+  "birth": "1986",
+  "credit": {
+   "author": "Анна Нэсси",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Diego_God%C3%ADn_2018_(cropped).jpg"
+  }
+ },
+ "Q201381": {
+  "qid": "Q201381",
+  "name": "Vincent Kompany",
+  "short": "Kompany",
+  "pos": [
+   "CB"
+  ],
+  "pts": 8,
+  "club": "manchester city",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1986",
+  "credit": {
+   "author": "ManuluxWiki",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_Bayern_Munich.jpg"
+  }
+ },
+ "Q187159": {
+  "qid": "Q187159",
+  "name": "Jordi Alba",
+  "short": "J. Alba",
+  "pos": [
+   "LB"
+  ],
+  "pts": 8,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1989",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Russia-Spain_2017_(11).jpg"
+  }
+ },
+ "Q133556": {
+  "qid": "Q133556",
+  "name": "Ashley Cole",
+  "short": "A. Cole",
+  "pos": [
+   "LB"
+  ],
+  "pts": 8,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1980",
+  "credit": {
+   "author": "Stanislav Vedmid",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:ACole.JPG"
+  }
+ },
+ "Q616664": {
+  "qid": "Q616664",
+  "name": "Casemiro",
+  "short": "Casemiro",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 8,
+  "club": "Inter Miami",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1992",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Casemiro_Brazil_V_Morocco_13_June_2026-76_(cropped).jpg"
+  }
+ },
+ "Q208104": {
+  "qid": "Q208104",
+  "name": "Xabi Alonso",
+  "short": "X. Alonso",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1981",
+  "credit": {
+   "author": "DONOSTIA KULTURA",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Los_Caminos_del_f%C3%BAtbol._Xabi_Alonso_(39666778464)_(cropped).jpg"
+  }
+ },
+ "Q184362": {
+  "qid": "Q184362",
+  "name": "Claude Makélélé",
+  "short": "Makélélé",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1973",
+  "credit": {
+   "author": "Web Summit Qatar",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Claude_Mak%C3%A9l%C3%A9l%C3%A9_(53557564951)_(cropped).jpg"
+  }
+ },
+ "Q30007142": {
+  "qid": "Q30007142",
+  "name": "Declan Rice",
+  "short": "Rice",
+  "pos": [
+   "CDM",
+   "CM"
+  ],
+  "pts": 8,
+  "club": "arsenal",
+  "iso": "gb-eng",
+  "nation": "Republic of Ireland",
+  "birth": "1999",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg"
+  }
+ },
+ "Q113551733": {
+  "qid": "Q113551733",
+  "name": "João Neves",
+  "short": "J. Neves",
+  "pos": [
+   "CM"
+  ],
+  "pts": 8,
+  "club": "paris saint germain",
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "2004",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Joao_Neves_Croatia_v_Portugal_2_July_2026-102_(cropped).jpg"
+  }
+ },
+ "Q19509544": {
+  "qid": "Q19509544",
+  "name": "Federico Valverde",
+  "short": "Valverde",
+  "pos": [
+   "CM"
+  ],
+  "pts": 8,
+  "club": "real madrid",
+  "iso": "uy",
+  "nation": "Uruguay",
+  "birth": "1998",
+  "credit": {
+   "author": "Real Madrid",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Federico_Valverde_2021_(cropped).jpg"
+  }
+ },
+ "Q13865408": {
+  "qid": "Q13865408",
+  "name": "Joshua Kimmich",
+  "short": "Kimmich",
+  "pos": [
+   "CM",
+   "CDM"
+  ],
+  "pts": 8,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1995",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Joshua_Kimmich_Ecuador_v_Germany_25_June_2026-149.jpg"
+  }
+ },
+ "Q44298": {
+  "qid": "Q44298",
+  "name": "Bastian Schweinsteiger",
+  "short": "Schweinsteiger",
+  "pos": [
+   "CM"
+  ],
+  "pts": 8,
+  "club": "bayern munchen",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1984",
+  "credit": {
+   "author": "Anne Barth  /  re:publica",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Re-publica_23_-_Tag_3_(52957826298)_(cropped).jpg"
+  }
+ },
+ "Q11948": {
+  "qid": "Q11948",
+  "name": "Michael Ballack",
+  "short": "Ballack",
+  "pos": [
+   "CM"
+  ],
+  "pts": 8,
+  "club": "chelsea",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1976",
+  "credit": {
+   "author": "Bernhard Holub",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Michael_Ballack_2022_BHO-0832.jpg"
+  }
+ },
+ "Q96072055": {
+  "qid": "Q96072055",
+  "name": "Jamal Musiala",
+  "short": "Musiala",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 8,
+  "club": "bayern munchen",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2003",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg"
+  }
+ },
+ "Q99760796": {
+  "qid": "Q99760796",
+  "name": "Cole Palmer",
+  "short": "Palmer",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 8,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2002",
+  "credit": {
+   "author": "The White House",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Cole_Palmer_2025_FIFA_Club_World_Cup_Final.jpg"
+  }
+ },
+ "Q59306386": {
+  "qid": "Q59306386",
+  "name": "Bukayo Saka",
+  "short": "Saka",
+  "pos": [
+   "RW"
+  ],
+  "pts": 8,
+  "club": "arsenal",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2001",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg"
+  }
+ },
+ "Q112170256": {
+  "qid": "Q112170256",
+  "name": "Désiré Doué",
+  "short": "Doué",
+  "pos": [
+   "LW",
+   "RW"
+  ],
+  "pts": 8,
+  "club": "paris saint germain",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "2005",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Desire_Doue_France_v_Norway_26_June_26-032.jpg"
+  }
+ },
+ "Q59381180": {
+  "qid": "Q59381180",
+  "name": "Julián Alvarez",
+  "short": "J. Alvarez",
+  "pos": [
+   "ST"
+  ],
+  "pts": 8,
+  "club": "atletico madrid",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Spain_19_July_2026-052_(cropped).jpg"
+  }
+ },
+ "Q47576": {
+  "qid": "Q47576",
+  "name": "Arsène Wenger",
+  "short": "Wenger",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 8,
+  "club": "arsenal",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1949",
+  "credit": {
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Ars%C3%A8ne_Wenger_-_240422_192850_(cropped).jpg"
+  }
+ },
+ "Q258115": {
+  "qid": "Q258115",
+  "name": "Diego Simeone",
+  "short": "Simeone",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 8,
+  "club": "atletico madrid",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1970",
+  "credit": {
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_(cropped).jpg"
+  }
+ },
+ "Q577384": {
+  "qid": "Q577384",
+  "name": "Hansi Flick",
+  "short": "Flick",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 8,
+  "club": "barcelona",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1965",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg"
+  }
+ },
+ "Q508711": {
+  "qid": "Q508711",
+  "name": "Didier Deschamps",
+  "short": "Deschamps",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1968",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Didier_Deschamps_France_v_Senegal_16_June_2026-519_(cropped).jpg"
+  }
+ },
+ "Q311586": {
+  "qid": "Q311586",
+  "name": "Lionel Scaloni",
+  "short": "Scaloni",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 8,
+  "club": null,
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "1978",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg"
+  }
+ },
+ "Q208050": {
+  "qid": "Q208050",
+  "name": "Leonardo Bonucci",
+  "short": "Bonucci",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "juventus",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1987",
+  "credit": {
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Leonardo_Bonucci.jpg"
+  }
+ },
+ "Q110053": {
+  "qid": "Q110053",
+  "name": "Mats Hummels",
+  "short": "Hummels",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "borussia dortmund",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1988",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mats_Hummels.jpg"
+  }
+ },
+ "Q20723878": {
+  "qid": "Q20723878",
+  "name": "Dayot Upamecano",
+  "short": "Upamecano",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "bayern munchen",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg"
+  }
+ },
+ "Q29950055": {
+  "qid": "Q29950055",
+  "name": "Éder Militão",
+  "short": "Militão",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1998",
+  "credit": {
+   "author": "Real Madrid",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Eder_Militao_2021.jpg"
+  }
+ },
+ "Q118473161": {
+  "qid": "Q118473161",
+  "name": "Pau Cubarsí",
+  "short": "Cubarsí",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2007",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg"
+  }
+ },
+ "Q30301454": {
+  "qid": "Q30301454",
+  "name": "Ibrahima Konaté",
+  "short": "Konaté",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1999",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ibrahima_Konate_France_v_Senegal_16_June_2026-516_(cropped).jpg"
+  }
+ },
+ "Q28699707": {
+  "qid": "Q28699707",
+  "name": "Kim Min-jae",
+  "short": "Min-jae",
+  "pos": [
+   "CB"
+  ],
+  "pts": 7,
+  "club": "bayern munchen",
+  "iso": "kr",
+  "nation": "South Korea",
+  "birth": "1996",
+  "credit": {
+   "author": "Werner100359",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_26.jpg"
+  }
+ },
+ "Q73400656": {
+  "qid": "Q73400656",
+  "name": "Joško Gvardiol",
+  "short": "Gvardiol",
+  "pos": [
+   "CB",
+   "LB"
+  ],
+  "pts": 7,
+  "club": "manchester city",
+  "iso": "hr",
+  "nation": "Croatia",
+  "birth": "2002",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg"
+  }
+ },
+ "Q23540953": {
+  "qid": "Q23540953",
+  "name": "Alphonso Davies",
+  "short": "Davies",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": "bayern munchen",
+  "iso": "ca",
+  "nation": "Canada",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alphonso_Davies_Canada_v_Qatar_18_June_2026-007_(cropped).jpg"
+  }
+ },
+ "Q15915040": {
+  "qid": "Q15915040",
+  "name": "Andrew Robertson",
+  "short": "Robertson",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": "tottenham",
+  "iso": "gb-sct",
+  "nation": "Scotland",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg"
+  }
+ },
+ "Q23703372": {
+  "qid": "Q23703372",
+  "name": "Theo Hernández",
+  "short": "T. Hernández",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": null,
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1997",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Theo_Hernandez_France_v_Sweden_6.30.26-245.jpg"
+  }
+ },
+ "Q31981": {
+  "qid": "Q31981",
+  "name": "David Alaba",
+  "short": "Alaba",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": "udinese",
+  "iso": "at",
+  "nation": "Austria",
+  "birth": "1992",
+  "credit": {
+   "author": "Granada",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg"
+  }
+ },
+ "Q1916": {
+  "qid": "Q1916",
+  "name": "Patrice Evra",
+  "short": "Evra",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": "manchester united",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1981",
+  "credit": {
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Patrice_Evra_(52472689279)_(cropped).jpg"
+  }
+ },
+ "Q22082505": {
+  "qid": "Q22082505",
+  "name": "Marc Cucurella",
+  "short": "Cucurella",
+  "pos": [
+   "LB"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg"
+  }
+ },
+ "Q87715532": {
+  "qid": "Q87715532",
+  "name": "Moisés Caicedo",
+  "short": "Caicedo",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 7,
+  "club": "chelsea",
+  "iso": "ec",
+  "nation": "Ecuador",
+  "birth": "2001",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_(cropped).jpg"
+  }
+ },
+ "Q46951844": {
+  "qid": "Q46951844",
+  "name": "Aurélien Tchouaméni",
+  "short": "Tchouaméni",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 7,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "2000",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aurelien_Tchouameni_France_v_Senegal_16_June_2026-447_(cropped).jpg"
+  }
+ },
+ "Q116980": {
+  "qid": "Q116980",
+  "name": "Gennaro Gattuso",
+  "short": "Gattuso",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 7,
+  "club": "ac milan",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1978",
+  "credit": {
+   "author": "Рыбакова Елена",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gennaro_Gattuso_2008.jpg"
+  }
+ },
+ "Q108111889": {
+  "qid": "Q108111889",
+  "name": "Gavi",
+  "short": "Gavi",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2004",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gavi_France_v_Spain_7.24.26-275_(cropped).jpg"
+  }
+ },
+ "Q19898898": {
+  "qid": "Q19898898",
+  "name": "Frenkie de Jong",
+  "short": "F. de Jong",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "barcelona",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1997",
+  "credit": {
+   "author": "Yuliia Perekopaiko",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0._II_%E2%80%94_1289671_(cropped).jpg"
+  }
+ },
+ "Q96105248": {
+  "qid": "Q96105248",
+  "name": "Enzo Fernández",
+  "short": "E. Fernández",
+  "pos": [
+   "CM"
+  ],
+  "pts": 7,
+  "club": "manchester city",
+  "iso": "ar",
+  "nation": "Argentina",
+  "birth": "2001",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Enzo_Fernandez_Argentina_v_Spain_19_July_2026-050_(cropped).jpg"
+  }
+ },
+ "Q94699949": {
+  "qid": "Q94699949",
+  "name": "Florian Wirtz",
+  "short": "Wirtz",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "liverpool",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "2003",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg"
+  }
+ },
+ "Q30729096": {
+  "qid": "Q30729096",
+  "name": "Phil Foden",
+  "short": "Foden",
+  "pos": [
+   "CAM"
+  ],
+  "pts": 7,
+  "club": "manchester city",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "2000",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2613,_Phil_Foden.jpg"
+  }
+ },
+ "Q104414736": {
+  "qid": "Q104414736",
+  "name": "Nico Williams",
+  "short": "N. Williams",
+  "pos": [
+   "LW"
+  ],
+  "pts": 7,
+  "club": "athletic club",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2002",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nico_Williams_Argentina_v_Spain_19_July_2026-196_(cropped).jpg"
+  }
+ },
+ "Q99670930": {
+  "qid": "Q99670930",
+  "name": "Bradley Barcola",
+  "short": "Barcola",
+  "pos": [
+   "LW"
+  ],
+  "pts": 7,
+  "club": "liverpool",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "2002",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Spain_7.24.26-112_(cropped).jpg"
+  }
+ },
+ "Q47075606": {
+  "qid": "Q47075606",
+  "name": "Viktor Gyökeres",
+  "short": "Gyökeres",
+  "pos": [
+   "ST"
+  ],
+  "pts": 7,
+  "club": "arsenal",
+  "iso": "se",
+  "nation": "Sweden",
+  "birth": "1998",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Viktor_Gyokeres_France_v_Sweden_6.30.26-123_(cropped).jpg"
+  }
+ },
+ "Q23759917": {
+  "qid": "Q23759917",
+  "name": "Alexander Isak",
+  "short": "Isak",
+  "pos": [
+   "ST"
+  ],
+  "pts": 7,
+  "club": "liverpool",
+  "iso": "se",
+  "nation": "Sweden",
+  "birth": "1999",
+  "credit": {
+   "author": "Mikael Hervestad",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alexander_Isak_-_Sweden_-_Greece21_(cropped).jpg"
+  }
+ },
+ "Q185572": {
+  "qid": "Q185572",
+  "name": "Mikel Arteta",
+  "short": "Arteta",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 6,
+  "club": "arsenal",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1982",
+  "credit": {
+   "author": "Prime Video AU & NZ",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mikel_Arteta_2021_(cropped).png"
+  }
+ },
+ "Q702233": {
+  "qid": "Q702233",
+  "name": "Thomas Tuchel",
+  "short": "Tuchel",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 7,
+  "club": null,
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1973",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomas_Tuchel_England_v_Ghana_23_June_2026-081.jpg"
+  }
+ },
+ "Q26580": {
+  "qid": "Q26580",
+  "name": "Antonio Conte",
+  "short": "Conte",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 6,
+  "club": null,
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1969",
+  "credit": {
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20150616_Antonio_Conte.jpg"
+  }
+ },
+ "Q27839155": {
+  "qid": "Q27839155",
+  "name": "Ben White",
+  "short": "B. White",
+  "pos": [
+   "RB"
+  ],
+  "pts": 6,
+  "club": "arsenal",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1997",
+  "credit": {
+   "author": "James Boyes from UK",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ben_White_2018.jpg"
+  }
+ },
+ "Q2025900": {
+  "qid": "Q2025900",
+  "name": "John Stones",
+  "short": "Stones",
+  "pos": [
+   "CB"
+  ],
+  "pts": 6,
+  "club": "inter",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1994",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Stones_England_v_Ghana_23_June_2026-038.jpg"
+  }
+ },
+ "Q56332606": {
+  "qid": "Q56332606",
+  "name": "Ronald Araújo",
+  "short": "Araújo",
+  "pos": [
+   "CB"
+  ],
+  "pts": 6,
+  "club": "liverpool",
+  "iso": "uy",
+  "nation": "Uruguay",
+  "birth": "1999",
+  "credit": {
+   "author": "Werner100359",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_45_(cropped).jpg"
+  }
+ },
+ "Q26259982": {
+  "qid": "Q26259982",
+  "name": "Matthijs de Ligt",
+  "short": "De Ligt",
+  "pos": [
+   "CB"
+  ],
+  "pts": 6,
+  "club": "manchester united",
+  "iso": "nl",
+  "nation": "Netherlands",
+  "birth": "1999",
+  "credit": {
+   "author": "ОЛЕГ БАТРАК",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Matthijs_de_Ligt_2018.jpg"
+  }
+ },
+ "Q921324": {
+  "qid": "Q921324",
+  "name": "Alejandro Grimaldo",
+  "short": "Grimaldo",
+  "pos": [
+   "LB"
+  ],
+  "pts": 6,
+  "club": "atletico madrid",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1995",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg"
+  }
+ },
+ "Q105681392": {
+  "qid": "Q105681392",
+  "name": "Alejandro Balde",
+  "short": "Balde",
+  "pos": [
+   "LB"
+  ],
+  "pts": 6,
+  "club": "barcelona",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "2003",
+  "credit": {
+   "author": "Pedro  Semitiel from Cehegín, España",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Esapana-inglaterra-74_(48899354493).jpg"
+  }
+ },
+ "Q337623": {
+  "qid": "Q337623",
+  "name": "Marco Verratti",
+  "short": "Verratti",
+  "pos": [
+   "CM"
+  ],
+  "pts": 6,
+  "club": "paris saint germain",
+  "iso": "it",
+  "nation": "Italy",
+  "birth": "1992",
+  "credit": {
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93505_(cropped).jpg"
+  }
+ },
+ "Q29624459": {
+  "qid": "Q29624459",
+  "name": "Scott McTominay",
+  "short": "McTominay",
+  "pos": [
+   "CM"
+  ],
+  "pts": 6,
+  "club": "napoli",
+  "iso": "gb-sct",
+  "nation": "Scotland",
+  "birth": "1996",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg"
+  }
+ },
+ "Q295610": {
+  "qid": "Q295610",
+  "name": "Unai Emery",
+  "short": "Emery",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 5,
+  "club": null,
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1971",
+  "credit": {
+   "author": "Aleksandr Osipov",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Unai_Emery_-_Sevilla_(cropped).jpg"
+  }
+ },
+ "Q193706": {
+  "qid": "Q193706",
+  "name": "David Luiz",
+  "short": "David Luiz",
+  "pos": [
+   "CB"
+  ],
+  "pts": 5,
+  "club": "chelsea",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "1987",
+  "credit": {
+   "author": "Amir Hosseini",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:David_Luiz_at_Baku_before_2019_UEFA_Europe_League_Final.jpg"
+  }
+ },
+ "Q147589": {
+  "qid": "Q147589",
+  "name": "Kolo Touré",
+  "short": "K. Touré",
+  "pos": [
+   "CB"
+  ],
+  "pts": 5,
+  "club": "arsenal",
+  "iso": "ci",
+  "nation": "Ivory Coast",
+  "birth": "1981",
+  "credit": {
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "url": "https://commons.wikimedia.org/wiki/File:Kolo_Toure_8932.JPG"
+  }
+ },
+ "Q93563": {
+  "qid": "Q93563",
+  "name": "Luke Shaw",
+  "short": "Shaw",
+  "pos": [
+   "LB"
+  ],
+  "pts": 5,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1995",
+  "credit": {
+   "author": "Ardfern",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Luke_Shaw,_Manchester_United_v_Newcastle_United,_11_September_2021_(44)_(cropped).jpg"
+  }
+ },
+ "Q23884186": {
+  "qid": "Q23884186",
+  "name": "Ferland Mendy",
+  "short": "F. Mendy",
+  "pos": [
+   "LB"
+  ],
+  "pts": 5,
+  "club": "real madrid",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1995",
+  "credit": {
+   "author": "Real Madrid",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferland_Mendy,_June_2019.jpg"
+  }
+ },
+ "Q273715": {
+  "qid": "Q273715",
+  "name": "Jordan Henderson",
+  "short": "Henderson",
+  "pos": [
+   "CDM"
+  ],
+  "pts": 5,
+  "club": "chelsea",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1990",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jordan_Henderson_England_v_Ghana_23_June_2026-029_(cropped).jpg"
+  }
+ },
+ "Q16056053": {
+  "qid": "Q16056053",
+  "name": "Jack Grealish",
+  "short": "Grealish",
+  "pos": [
+   "LW"
+  ],
+  "pts": 5,
+  "club": "everton",
+  "iso": "gb-eng",
+  "nation": "Republic of Ireland",
+  "birth": "1995",
+  "credit": {
+   "author": "Hameltion",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:ManCity20240722-017_(cropped).jpg"
+  }
+ },
+ "Q2036160": {
+  "qid": "Q2036160",
+  "name": "Thomas Meunier",
+  "short": "Meunier",
+  "pos": [
+   "RB"
+  ],
+  "pts": 4,
+  "club": "sunderland",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1991",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16_(cropped).jpg"
+  }
+ },
+ "Q14947422": {
+  "qid": "Q14947422",
+  "name": "Héctor Bellerín",
+  "short": "Bellerín",
+  "pos": [
+   "RB"
+  ],
+  "pts": 4,
+  "club": "real betis",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1995",
+  "credit": {
+   "author": "Chensiyuan",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:1_hector_bellerin_2015.jpg"
+  }
+ },
+ "Q13308": {
+  "qid": "Q13308",
+  "name": "Samuel Umtiti",
+  "short": "Umtiti",
+  "pos": [
+   "CB"
+  ],
+  "pts": 4,
+  "club": "barcelona",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1993",
+  "credit": {
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Samuel_Umtiti_2018.jpg"
+  }
+ },
+ "Q19636859": {
+  "qid": "Q19636859",
+  "name": "Oleksandr Zinchenko",
+  "short": "Zinchenko",
+  "pos": [
+   "LB"
+  ],
+  "pts": 4,
+  "club": null,
+  "iso": "ua",
+  "nation": "Ukraine",
+  "birth": "1996",
+  "credit": {
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2777_by_Stepro.jpg"
+  }
+ },
+ "Q1929": {
+  "qid": "Q1929",
+  "name": "Gaël Clichy",
+  "short": "Clichy",
+  "pos": [
+   "LB"
+  ],
+  "pts": 4,
+  "club": "manchester city",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1985",
+  "credit": {
+   "author": "Stuart Grout from Manchester, UK",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gael_Clichy,_Premier_League_parade_11-12_(cropped).jpg"
+  }
+ },
+ "Q165772": {
+  "qid": "Q165772",
+  "name": "Harry Maguire",
+  "short": "Maguire",
+  "pos": [
+   "CB"
+  ],
+  "pts": 3,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1993",
+  "credit": {
+   "author": "UK Prime Minister",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Harry_Maguire_2023_(cropped).jpg"
+  }
+ },
+ "Q694014": {
+  "qid": "Q694014",
+  "name": "Shkodran Mustafi",
+  "short": "Mustafi",
+  "pos": [
+   "CB"
+  ],
+  "pts": 3,
+  "club": "arsenal",
+  "iso": "de",
+  "nation": "Germany",
+  "birth": "1992",
+  "credit": {
+   "author": "Chensiyuan",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:1_Shkodran_Mustafi_2018_(cropped).jpg"
+  }
+ },
+ "Q275169": {
+  "qid": "Q275169",
+  "name": "Marouane Fellaini",
+  "short": "Fellaini",
+  "pos": [
+   "CM"
+  ],
+  "pts": 3,
+  "club": "manchester united",
+  "iso": "be",
+  "nation": "Belgium",
+  "birth": "1987",
+  "credit": {
+   "author": "Светлана Бекетова",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fellaini_2017-03-09.jpg"
+  }
+ },
+ "Q59205608": {
+  "qid": "Q59205608",
+  "name": "Antony",
+  "short": "Antony",
+  "pos": [
+   "RW"
+  ],
+  "pts": 3,
+  "club": "real betis",
+  "iso": "br",
+  "nation": "Brazil",
+  "birth": "2000",
+  "credit": {
+   "author": "FotosLaLiga",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Antony_-_Betis_-_Partido_Betis_vs_Valencia.jpg"
+  }
+ },
+ "Q2844569": {
+  "qid": "Q2844569",
+  "name": "Erik ten Hag",
+  "short": "Ten Hag",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 3,
+  "club": null,
+  "iso": "nl",
+  "nation": "Kingdom of the Netherlands",
+  "birth": "1970",
+  "credit": {
+   "author": "Olga Shcherbytska",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg"
+  }
+ },
+ "Q368682": {
+  "qid": "Q368682",
+  "name": "Ruben Amorim",
+  "short": "Amorim",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 3,
+  "club": null,
+  "iso": "pt",
+  "nation": "Portugal",
+  "birth": "1985",
+  "credit": {
+   "author": "Agência Lusa",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:RubenAmorim3.png"
+  }
+ },
+ "Q206641": {
+  "qid": "Q206641",
+  "name": "Phil Jones",
+  "short": "P. Jones",
+  "pos": [
+   "CB"
+  ],
+  "pts": 2,
+  "club": "manchester united",
+  "iso": "gb-eng",
+  "nation": "England",
+  "birth": "1992",
+  "credit": {
+   "author": "Matt Janzer from Missoula, USA",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phil_Jones_-_July_2015_(cropped).jpg"
+  }
+ },
+ "Q4712133": {
+  "qid": "Q4712133",
+  "name": "Alberto Moreno",
+  "short": "A. Moreno",
+  "pos": [
+   "LB"
+  ],
+  "pts": 2,
+  "club": "liverpool",
+  "iso": "es",
+  "nation": "Spain",
+  "birth": "1992",
+  "credit": {
+   "author": "Gabriel Corbacho",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alberto_Moreno_(cropped).jpg"
+  }
+ },
+ "Q167240": {
+  "qid": "Q167240",
+  "name": "Nicklas Bendtner",
+  "short": "Bendtner",
+  "pos": [
+   "ST"
+  ],
+  "pts": 2,
+  "club": "arsenal",
+  "iso": "dk",
+  "nation": "Denmark",
+  "birth": "1988",
+  "credit": {
+   "author": "Кирилл Венедиктов",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nicklas_Bendtner_2017.jpg"
+  }
+ },
+ "Q334388": {
+  "qid": "Q334388",
+  "name": "Sam Allardyce",
+  "short": "Big Sam",
+  "pos": [
+   "COACH"
+  ],
+  "pts": 2,
+  "club": null,
+  "iso": "gb-eng",
+  "nation": "United Kingdom",
+  "birth": "1954",
+  "credit": {
+   "author": "Egghead06",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Big_Sam_Allardyce_signs_autographs_for_fans_October_2014.jpg"
+  }
+ },
+ "Q18924954": {
+  "qid": "Q18924954",
+  "name": "Lucas Hernández",
+  "short": "L. Hernández",
+  "pos": [
+   "LB"
+  ],
+  "pts": 5,
+  "club": "paris saint germain",
+  "iso": "fr",
+  "nation": "France",
+  "birth": "1996",
+  "credit": {
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lucas_Hernandez_France_v_Senegal_16_June_2026-281.jpg"
+  }
+ }
+}

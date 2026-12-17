@@ -53,3 +53,6 @@ data/quiz_history.json
 # Courses historiques : sources téléchargées (local) et sujets déjà publiés (état du VPS)
 data/football_timelines/cache/
 data/timeline_history.json
+
+# « Build your team » : joueurs des dernières vidéos (état du VPS)
+data/build_team_history.json

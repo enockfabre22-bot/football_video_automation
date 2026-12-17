@@ -443,7 +443,7 @@ struct Gfx {
 // ---------------------------------------------------------------------------
 // Polices (Anton = titres, Poppins = textes) chargées à la taille réelle de rendu
 // ---------------------------------------------------------------------------
-enum FontKind { F_DISPLAY = 0, F_BOLD = 1, F_SEMI = 2 };
+enum FontKind { F_DISPLAY = 0, F_BOLD = 1, F_SEMI = 2, F_FUN = 3 };   // F_FUN : si le fichier est fourni (build)
 
 struct Fonts {
     struct Entry { Font f; int design; FontKind kind; };
@@ -469,6 +469,9 @@ struct Fonts {
         add("Poppins-Bold.ttf", F_BOLD, 34);
         add("Poppins-SemiBold.ttf", F_SEMI, 40);
         add("Poppins-SemiBold.ttf", F_SEMI, 26);
+        add("LilitaOne-Regular.ttf", F_FUN, 190);
+        add("LilitaOne-Regular.ttf", F_FUN, 96);
+        add("LilitaOne-Regular.ttf", F_FUN, 54);
     }
     void unload() { for (auto& e : list) UnloadFont(e.f); }
 

@@ -58,3 +58,5 @@ Tous les sons proviennent de [Freesound](https://freesound.org) sous licence **C
 | `beds/stadium_norway` | https://freesound.org/s/206003/ |
 | `beds/stadium_schalke` | https://freesound.org/s/63587/ |
 | `beds/stadium_mexico` | https://freesound.org/s/241630/ |
+
+`pack_tear_1..3` : bruit de pochette déchirée, synthétisé pour le projet (aucune source externe).

@@ -29,7 +29,7 @@ sys.path.insert(0, str(BASE_DIR / "app"))
 import football_data  # noqa: E402
 
 COUNTS = {"royale": [12, 16, 20], "rings": [8, 10], "colorwar": [4, 6], "marble": [16, 18, 20],
-          "knockout": [8], "duel": [2], "bigmatch": [2], "quiz": [0], "timeline": [0]}
+          "knockout": [8], "duel": [2], "bigmatch": [2], "quiz": [0], "timeline": [0], "build": [0]}
 BIAS = {"colorwar": 1.2, "knockout": 0.9, "rings": 0.5}
 
 
@@ -62,7 +62,7 @@ def main():
     ap.add_argument("--height", type=int, default=1920)
     ap.add_argument("--frames", help="liste d'images à exporter en PNG (aperçu rapide, pas de vidéo)")
     ap.add_argument("--exe", help="binaire déjà compilé (évite la recompilation)")
-    ap.add_argument("--max-rounds", type=int, help="quiz : nombre de joueurs (test rapide)")
+    ap.add_argument("--max-rounds", type=int, help="quiz : nombre de joueurs ; build : nombre de postes (test rapide)")
     ap.add_argument("--timeline", default="clasico_all_time", help="timeline : identifiant du sujet (python scripts/timelines.py list)")
     a = ap.parse_args()
 
@@ -72,7 +72,7 @@ def main():
     work.mkdir(parents=True)
 
     resources, match = {}, {"date": (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d"), "home": "", "away": ""}
-    if a.format == "quiz":
+    if a.format in ("quiz", "build"):
         pass
     elif a.format == "timeline":
         import timelines
@@ -101,6 +101,8 @@ def main():
     if a.format == "quiz":
         run([py, ENGINE / "quiz_prepare.py", job_file, "--no-history"]
             + (["--max-rounds", a.max_rounds, "--min-seconds", "0"] if a.max_rounds else []))
+    elif a.format == "build":
+        run([py, ENGINE / "build_prepare.py", job_file, "--no-history"] + (["--picks", a.max_rounds] if a.max_rounds else []))
     elif a.format == "timeline":
         run([py, ENGINE / "timeline_prepare.py", job_file, "--width", a.width, "--height", a.height])
     else:
@@ -129,6 +131,7 @@ def main():
     shutil.copy2(out_dir / "video.mp4", work / "video.mp4")
     run([py, ENGINE / "finalize.py", job_file]
         + (["--no-bed", "--music-dir", "assets/music/quiz", "--quiz-thumbnail"] if a.format == "quiz" else
+           ["--no-bed", "--music-dir", "assets/music/quiz", "--build-thumbnail"] if a.format == "build" else
            ["--music-file", "football/music.wav", "--bed-gain-db", "-16"] if a.format == "timeline" else []))
     print(f"\n[OK] Vidéo : {work / 'video.mp4'}  ({metrics['duration']:.1f} s, rendu {metrics['render_seconds']:.0f} s, "
           f"seed {cfg['seed']}, scène {metrics.get('scene')})")

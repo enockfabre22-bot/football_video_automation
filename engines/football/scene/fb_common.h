@@ -135,13 +135,13 @@ struct Settings {
 };
 
 // ---------------------------------------------------------------------------
-// Équipes (teams.txt écrit par prepare.py : nom|code|couleur1|couleur2|halo|logo)
+// Équipes (teams.txt écrit par prepare.py : nom|code|couleur1|couleur2|halo|logo[|photo])
 // ---------------------------------------------------------------------------
 struct Team {
     std::string name, short_name;
     Color c1{255, 255, 255, 255}, c2{30, 30, 30, 255}, glow{255, 255, 255, 255};
     Texture2D logo{};
-    bool has_logo = false;
+    bool has_logo = false, photo = false;       // photo : image ronde déjà composée, remplit le jeton
     float logo_aspect = 1.0f;
 };
 
@@ -176,6 +176,7 @@ static std::vector<Team> load_teams(const std::string& dir) {
                 SetTextureFilter(t.logo, TEXTURE_FILTER_TRILINEAR);
                 t.has_logo = true;
                 t.logo_aspect = (float)t.logo.width / std::max(1, t.logo.height);
+                t.photo = f.size() > 6 && f[6] == "photo";
             }
         }
         teams.push_back(t);
@@ -576,7 +577,7 @@ static void draw_token(Gfx& g, const Team& t, float x, float y, float r, const T
     // disque intérieur clair
     g.disc_grad(x, y, r * 0.80f, mulA(rgba(255, 255, 255), a), mulA(rgba(206, 212, 224), a), 2.0f);
     if (t.has_logo) {
-        float box = r * 1.16f;
+        float box = r * (t.photo ? 1.66f : 1.16f);
         float w = t.logo_aspect >= 1 ? box : box * t.logo_aspect;
         float h = t.logo_aspect >= 1 ? box / t.logo_aspect : box;
         Color lc = withA(WHITE, a);

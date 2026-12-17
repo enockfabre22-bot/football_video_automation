@@ -49,3 +49,7 @@ data/football_packs_live.json
 # Quiz : cache Wikidata/Commons (local) et joueurs déjà utilisés (état du VPS)
 data/quiz/cache/
 data/quiz_history.json
+
+# Courses historiques : sources téléchargées (local) et sujets déjà publiés (état du VPS)
+data/football_timelines/cache/
+data/timeline_history.json

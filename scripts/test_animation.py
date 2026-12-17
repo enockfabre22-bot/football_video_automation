@@ -7,6 +7,7 @@ Usage (depuis la racine du projet) :
     python scripts/test_animation.py note_art_short [cat_vs_dog]          # note art (concept imposé ou tiré)
     python scripts/test_animation.py playlist_tkt [guess_movie]           # jeu musical (concept imposé ou tiré)
     python scripts/test_animation.py tutorial_short [code|hands|levels|guess] ["Last Christmas"]   # tutoriel (song|medley : tutorial_long)
+    python scripts/test_animation.py fb_timeline [clasico_all_time]       # course historique (sujet imposé ou tiré)
 
 Les animations qui demandent des "inputs" (midi, jpg...) reçoivent un fichier tiré au hasard,
 comme en production ; un MIDI précis peut être imposé en 2e argument.
@@ -93,6 +94,12 @@ def main():
             sys.exit("[ERREUR] Aucun tutoriel disponible (chanson inconnue ou inadaptée à ce format).")
         metadata.update(title=texts["tu_title"], description=texts["tu_description"])
         print(f"Titre : {texts['tu_title']}")
+    if "timeline" in inputs:
+        import timelines
+        texts = timelines.pick_for_job("test", cfg, match_data, subject_id=sys.argv[2] if len(sys.argv) > 2 else None, keep=False)
+        if not texts:
+            sys.exit("[ERREUR] Aucune course historique disponible (ou identifiant inconnu).")
+        print(f"Sujet : {match_data['resources']['timeline']['id']} — {texts['tl_title']}")
     if cfg.get("requires_match_data"):
         import football_data
         h = football_data.team_info(sys.argv[2] if len(sys.argv) > 2 else "paris saint germain")

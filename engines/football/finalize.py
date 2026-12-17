@@ -52,6 +52,7 @@ def main():
     ap.add_argument("--no-bed", action="store_true", help="pas d'ambiance de stade (quiz)")
     ap.add_argument("--music-dir", help="musique de fond : dossier de pistes + credits.json (quiz)")
     ap.add_argument("--music-gain-db", type=float, default=-15.0)
+    ap.add_argument("--music-file", help="musique déjà prête (chemin relatif au dossier de travail), mixée telle quelle")
     ap.add_argument("--quiz-thumbnail", action="store_true", help="miniature YouTube personnalisée du quiz")
     a = ap.parse_args()
     with open(a.job, "r", encoding="utf-8") as f:
@@ -105,6 +106,10 @@ def main():
                 env *= (1 + 1.2 * bump).astype(np.float32)
         env *= np.clip(t / 0.6, 0, 1) * np.clip((dur - t) / 1.2, 0, 1)
         mix = fx + bed * env[:, None]
+
+    if a.music_file:
+        music = decode(work / a.music_file)[:n]
+        mix[:len(music)] += music
 
     music_credits = []
     if a.music_dir:

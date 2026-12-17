@@ -13,10 +13,9 @@
         "start": "09:00",
         "end": "10:00"
       },
-      "animation_strategy": "random",
-      "exclude_animations": [
-        "fb_duel"
-      ]
+      "animation_strategy": "fixed",
+      "target_animation": "fb_timeline",
+      "fallback_animation": "fb_knockout"
     },
     {
       "id": "avantfoot_midi",

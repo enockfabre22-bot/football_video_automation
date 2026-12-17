@@ -1,0 +1,13 @@
+{
+ "_doc": "Réglages manuels de scripts/timelines.py : disabled = sujets à ne jamais publier, priority = {identifiant: 1 à 3}, players_off = joueurs écartés (photo ratée : Dušan Vlahović, Michy Batshuayi, Hugo Ekitike, Randal Kolo Muani, Cody Gakpo, Franco Mastantuono).",
+ "disabled": [],
+ "priority": {},
+ "players_off": [
+  "Q23762815",
+  "Q2301910",
+  "Q100602910",
+  "Q59655998",
+  "Q28801927",
+  "Q123289726"
+ ]
+}

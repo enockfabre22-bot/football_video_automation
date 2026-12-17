@@ -1,0 +1,91 @@
+{
+  "name": "fb_timeline",
+  "enabled": true,
+  "accounts": [
+    "youtube_avantfoot",
+    "tiktok_main"
+  ],
+  "exclude_from_random": true,
+  "requires_match_data": false,
+  "inputs": [
+    "timeline"
+  ],
+  "timeline": {
+    "repeat_days": 240,
+    "kind_weights": {
+      "duel_clubs": 1.0,
+      "duel_nations": 0.8,
+      "duel_players": 1.2,
+      "teams_players": 1.2,
+      "stars": 0.8,
+      "titles": 1.0,
+      "goals_clubs": 0.7,
+      "world_cup": 0.8
+    }
+  },
+  "min_free_disk_gb": 3,
+  "metadata": {
+    "titles": [
+      "{tl_title}"
+    ],
+    "descriptions": [
+      "{tl_description}"
+    ],
+    "hashtags": [
+      "#{tl_tag1}",
+      "#{tl_tag2}",
+      "#{tl_tag3}",
+      "#{tl_tag4}",
+      "#football"
+    ],
+    "youtube_tags": [
+      "{tl_kw1}",
+      "{tl_kw2}",
+      "{tl_kw3}",
+      "{tl_kw4}",
+      "{tl_kw5}",
+      "{tl_kw6}",
+      "{tl_kw7}",
+      "{tl_kw8}",
+      "{tl_kw9}",
+      "{tl_kw10}",
+      "{tl_kw11}",
+      "{tl_kw12}",
+      "football history",
+      "football stats",
+      "football comparison",
+      "football shorts",
+      "football"
+    ]
+  },
+  "thumbnail": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "type": "python",
+      "name": "Préparation (résultats, images, musique)",
+      "script": "engines/football/timeline_prepare.py"
+    },
+    {
+      "type": "sandbox",
+      "name": "Rendu raylib (moteur foot)",
+      "profile": "raylib_box2d",
+      "source": "../../engines/football/scene",
+      "sounds_dir": "../../assets/sounds/football",
+      "seed": "random",
+      "video_from": "football/video.json"
+    },
+    {
+      "type": "python",
+      "name": "Ambiance de stade, musique, mixage, miniature",
+      "script": "engines/football/finalize.py",
+      "args": [
+        "--music-file",
+        "football/music.wav",
+        "--bed-gain-db",
+        "-16"
+      ]
+    }
+  ]
+}

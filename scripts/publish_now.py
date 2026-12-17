@@ -37,6 +37,7 @@ import midi_library  # noqa: E402
 import note_art  # noqa: E402
 import playlists  # noqa: E402
 import tutorials  # noqa: E402
+import timelines  # noqa: E402
 from animation_manager import AnimationManager, apply_metadata_override  # noqa: E402
 from main import apply_song_metadata, metadata_config, setup_logging  # noqa: E402
 from match_manager import MatchManager  # noqa: E402
@@ -74,7 +75,8 @@ def main():
     ap.add_argument("--animation", help="nom de l'animation à imposer")
     ap.add_argument("--pack", help="foot : groupe d'équipes imposé (premier_league, laliga, champions_league...)")
     ap.add_argument("--count", type=int, help="foot : nombre d'équipes imposé")
-    ap.add_argument("--concept", help="note art ou playlist : id du concept imposé (data/note_art/concepts/ ou data/playlists/concepts/)")
+    ap.add_argument("--concept", help="note art ou playlist : id du concept imposé (data/note_art/concepts/ ou data/playlists/concepts/) ; "
+                                      "course historique : identifiant du sujet (python scripts/timelines.py list)")
     ap.add_argument("--song", help="tutoriel : chanson imposée (partie du nom de fichier)")
     ap.add_argument("--mode", choices=["song", "medley", "code", "hands", "levels", "guess"], help="tutoriel : format imposé")
     ap.add_argument("--home", help="duel : équipe à domicile (nom du logo ou nom anglais)")
@@ -145,6 +147,11 @@ def main():
         extra = tutorials.pick_for_job(first, anim_cfg, match_data, keep=False, mode=a.mode, song=a.song)
         if not extra:
             sys.exit("Aucun tutoriel disponible (chanson inconnue, déjà faite ou inadaptée à ce format).")
+    if "timeline" in inputs:
+        extra = timelines.pick_for_job(first, anim_cfg, match_data, subject_id=a.concept, keep=False)
+        if not extra:
+            sys.exit("Aucune course historique disponible (ou identifiant inconnu).")
+        print(f"Sujet     : {match_data['resources']['timeline']['id']}")
     if anim_cfg.get("requires_match_data"):
         match_data = duel_match(a)
         extra = football_data.match_placeholders(match_data)
@@ -206,6 +213,8 @@ def main():
             playlists.remember(name, playlists.get_concept(match_data["resources"]["playlist_concept"]))
         if match_data["resources"].get("tutorial"):
             tutorials.remember(name, match_data["resources"]["tutorial"])
+        if match_data["resources"].get("timeline"):
+            timelines.remember(name, timelines.get_subject(match_data["resources"]["timeline"]["id"]))
         lineup = match_data["resources"].get("football_lineup")
         if lineup:
             football_data.remember(name, anim_cfg["name"], lineup["pack"], match_data["date"])

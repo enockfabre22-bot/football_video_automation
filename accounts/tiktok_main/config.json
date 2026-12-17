@@ -15,13 +15,12 @@
     {
       "id": "tkmain_matin",
       "window": {
-        "start": "09:00",
+        "start": "08:00",
         "end": "10:00"
       },
-      "animation_strategy": "random",
-      "exclude_animations": [
-        "fb_duel"
-      ]
+      "animation_strategy": "fixed",
+      "target_animation": "fb_timeline",
+      "fallback_animation": "fb_knockout"
     },
     {
       "id": "tkmain_midi",

@@ -28,10 +28,9 @@
         "start": "12:30",
         "end": "13:30"
       },
-      "animation_strategy": "random",
-      "exclude_animations": [
-        "fb_duel"
-      ]
+      "animation_strategy": "fixed",
+      "target_animation": "fb_barrace",
+      "fallback_animation": "fb_knockout"
     },
     {
       "id": "tkmain_match_du_jour",

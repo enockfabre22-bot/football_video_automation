@@ -3,10 +3,11 @@ timelines.py — Bibliothèque des courses historiques (animation fb_timeline). 
 
   python scripts/timelines.py players          fiches joueurs : buts vérifiés (Wikipédia) + visage (photo libre de Commons)
   python scripts/timelines.py build            télécharge les faits et choisit les sujets -> facts.json, subjects.json
+  python scripts/timelines.py races            refait seulement les sujets du format barres (club_scorers, age_race), sans réseau
   python scripts/timelines.py list [type]      sujets retenus, avec leur suspense
   python scripts/timelines.py check            construit tous les sujets (contrôle des textes et des totaux)
   python scripts/timelines.py show <id>        textes et fin de course d'un sujet
-  python scripts/timelines.py plan <compte> [jours]   simulation des prochaines vidéos
+  python scripts/timelines.py plan <compte> [jours] [animation]   simulation des prochaines vidéos (poids de l'animation)
 
 Réglages manuels : data/football_timelines/overrides.json
   "disabled": [identifiants à ne jamais publier]   "priority": {identifiant: 1 à 3}   "players_off": [QID à écarter]
@@ -398,13 +399,7 @@ def slug(*keys):
     return re.sub(r"[^a-z0-9]+", "_", "_".join(football_data._norm(k) if not k.isascii() else k.lower() for k in keys)).strip("_")
 
 
-def cmd_build():
-    ov = _overrides()
-    players = json.loads(PLAYERS_FILE.read_text(encoding="utf-8"))["players"]
-    fa = {"_doc": "Généré par scripts/timelines.py build. Ne pas modifier à la main (corrections : overrides.json).", "as_of": F.today(),
-          "nations": {}, "clubs": {}, "club_seasons": {}, "world_cup": {}, "titles": {}, "players": players}
-    subj = []
-
+def adder(fa, subj):
     def add(sid, kind, lanes, priority, **kw):
         s = {"id": sid, "kind": kind, "lanes": lanes, "priority": priority, **kw}
         try:
@@ -416,6 +411,23 @@ def cmd_build():
         s["suspense"] = dr
         subj.append(s)
         return dr
+    return add
+
+
+def _apply_overrides(subj, ov):
+    for s in subj:
+        s["priority"] = ov.get("priority", {}).get(s["id"], s["priority"])
+        if s["id"] in ov.get("disabled", []):
+            s["enabled"] = False
+
+
+def cmd_build():
+    ov = _overrides()
+    players = json.loads(PLAYERS_FILE.read_text(encoding="utf-8"))["players"]
+    fa = {"_doc": "Généré par scripts/timelines.py build. Ne pas modifier à la main (corrections : overrides.json).", "as_of": F.today(),
+          "nations": {}, "clubs": {}, "club_seasons": {}, "world_cup": {}, "titles": {}, "players": players}
+    subj = []
+    add = adder(fa, subj)
 
     log("— Sélections")
     played, _ = F.nation_results()
@@ -517,11 +529,10 @@ def cmd_build():
 
     log("— Joueurs")
     player_subjects(fa, add)
+    log("— Courses en barres (buteurs d'un club, courses par âge)")
+    race_subjects(fa, add)
 
-    for s in subj:
-        s["priority"] = ov.get("priority", {}).get(s["id"], s["priority"])
-        if s["id"] in ov.get("disabled", []):
-            s["enabled"] = False
+    _apply_overrides(subj, ov)
     for p in players.values():
         p.pop("photo_credit", None)
     _dump(T.FACTS_FILE, fa)
@@ -649,6 +660,82 @@ def player_subjects(fa, add):
             opponents.update(g)
 
 
+RACE_KINDS = ("club_scorers", "age_race")
+BIG_CLUBS = {"real madrid", "barcelona", "manchester united", "liverpool", "arsenal", "chelsea", "manchester city", "bayern munchen",
+             "juventus", "ac milan", "inter", "paris saint germain", "atletico madrid", "borussia dortmund", "tottenham"}
+# courses par âge (format barres) : (joueurs, arrêt au dernier âge complet du plus jeune ?)
+AGE_RACES = [
+    (("Messi", "Ronaldo", "Neymar", "Mbappé", "Haaland"), False), (("Haaland", "Mbappé", "Messi", "Ronaldo", "Lewandowski"), True),
+    (("Haaland", "Mbappé", "Kane", "Salah", "Lewandowski"), False), (("Messi", "Ronaldo", "Pelé", "Lewandowski", "Suárez"), False),
+    (("Mbappé", "Henry", "Benzema", "Griezmann", "Giroud"), False),
+    (("Kane", "Rooney", "Shearer", "Lineker"), False), (("Haaland", "R9", "Messi", "Ronaldo"), True),
+    (("Saka", "Foden", "Palmer", "Bellingham"), False), (("Neymar", "Vini Jr", "Ronaldinho", "R9", "Romário"), True),
+    (("Messi", "Maradona", "Agüero", "Batistuta", "Lautaro"), False),
+    (("Salah", "Mané", "Drogba", "Eto'o", "Aubameyang"), False), (("Ibrahimović", "Henry", "Van Persie", "Drogba", "Rooney"), False),
+    (("Haaland", "Mbappé", "Yamal"), False), (("Musiala", "Wirtz", "Thomas Müller", "Reus"), False),
+]
+
+
+def race_subjects(fa, add):
+    """Sujets du format barres (fb_barrace) : les meilleurs buteurs de nos joueurs pour un club (anciens / effectif actuel),
+    et des courses par âge de 3 à 5 vedettes."""
+    P = fa["players"]
+    add_all = add
+
+    def add(sid, kind, lanes, priority, **kw):              # au moins 8 étapes (saisons / âges), course pas jouée d'avance
+        try:
+            d = T.build({"id": sid, "kind": kind, "lanes": lanes, **kw}, fa)
+        except Exception as e:
+            log(f"  ✗ {sid} : {type(e).__name__} {e}")
+            return None
+        steps, tot = len({e["year"] for e in d["events"]}), sorted(T.totals(d["events"], len(lanes)), reverse=True)
+        if steps < 8 or (tot[1] < 0.3 * tot[0] and kw.get("club") not in BIG_CLUBS):
+            log(f"  – {sid} : {steps} étapes, totaux {tot}")
+            return None
+        return add_all(sid, kind, lanes, priority, **kw)
+
+    by, now = collections.defaultdict(lambda: collections.defaultdict(int)), {}
+    for q, p in P.items():
+        for y, g, team in p["club"] or []:
+            k = T._club_key(team)
+            if k:
+                by[k][q] += g
+        if p["active"] and p["club"]:
+            now[q] = T._club_key(p["club"][-1][2])
+    for club, d in sorted(by.items()):
+        if not football_data.team_info(club)["has_logo"]:
+            continue
+        pr = 3 if club in BIG_CLUBS else 2
+        legends = sorted((q for q, v in d.items() if v >= 40), key=lambda q: -d[q])[:5]
+        if len(legends) >= 3:
+            add(f"club_{slug(club)}", "club_scorers", legends, pr, club=club)
+        squad = sorted((q for q, v in d.items() if now.get(q) == club and v >= 15), key=lambda q: -d[q])[:5]
+        if len(squad) >= 3 and set(squad) != set(legends):
+            add(f"club_{slug(club)}_now", "club_scorers", squad, pr, club=club, now=True)
+    who = {p["short"]: q for q, p in P.items()}
+    for names, same in AGE_RACES:
+        qs = [who.get(n) for n in names]
+        if None in qs:
+            log(f"  – course par âge {names} : joueur(s) sans fiche {[n for n, q in zip(names, qs) if not q]}")
+            continue
+        if not all(P[q]["club"] and P[q]["nation"] for q in qs):
+            continue
+        add(f"age_{slug(*names)}{'_same_age' if same else ''}", "age_race", qs, 3 if sum(n in TIER3 for n in names) >= 3 else 2,
+            metric="career", **({"same_age": True} if same else {}))
+
+
+def cmd_races():
+    """Régénère seulement les sujets du format barres, à partir du facts.json existant (sans réseau)."""
+    fa, ov = T.facts(), _overrides()
+    data = json.loads(T.SUBJECTS_FILE.read_text(encoding="utf-8"))
+    subj = [s for s in data["subjects"] if s["kind"] not in RACE_KINDS]
+    n0 = len(subj)
+    race_subjects(fa, adder(fa, subj))
+    _apply_overrides(subj[n0:], ov)
+    _dump(T.SUBJECTS_FILE, dict(data, subjects=subj))
+    log(f"{len(subj) - n0} sujets en barres : {dict(collections.Counter(s['kind'] for s in subj[n0:]))}")
+
+
 # --------------------------------------------------------------------------- #
 # Consultation
 # --------------------------------------------------------------------------- #
@@ -693,18 +780,21 @@ def cmd_show(sid):
     log("\n" + T.placeholders(d)["tl_description"])
 
 
-def cmd_plan(account, days=21):
+def cmd_plan(account, days=21, animation=None):
+    """plan <compte> [jours] [animation] : l'animation donne ses kind_weights (ex. fb_barrace)."""
     rng, day, fake = random.Random(3), date.today(), []
     T.history = lambda a: fake
     fa = T.facts()
+    settings = json.loads((BASE_DIR / "animations" / animation / "config.json").read_text(encoding="utf-8")).get("timeline", {}) if animation else {}
     for i in range(int(days)):
-        s = T.ranked(account, {}, day + timedelta(days=i), rng)[0]
+        s = T.ranked(account, settings, day + timedelta(days=i), rng)[0]
         fake.append({"id": s["id"], "kind": s["kind"], "who": sorted(T.people(s)), "date": (day + timedelta(days=i)).isoformat()})
         log((day + timedelta(days=i)).isoformat(), f"{s['kind']:14}", T.build(s, fa)["meta"]["title"])
 
 
 if __name__ == "__main__":
-    cmds = {"players": cmd_players, "build": cmd_build, "list": cmd_list, "check": cmd_check, "show": cmd_show, "plan": cmd_plan}
+    cmds = {"players": cmd_players, "build": cmd_build, "races": cmd_races, "list": cmd_list, "check": cmd_check, "show": cmd_show,
+            "plan": cmd_plan}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
     sys.exit(cmds[sys.argv[1]](*sys.argv[2:]) or 0)

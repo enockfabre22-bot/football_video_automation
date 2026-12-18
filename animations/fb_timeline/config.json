@@ -20,7 +20,9 @@
       "stars": 0.8,
       "titles": 1.0,
       "goals_clubs": 0.7,
-      "world_cup": 0.8
+      "world_cup": 0.8,
+      "club_scorers": 0,
+      "age_race": 0
     }
   },
   "min_free_disk_gb": 3,

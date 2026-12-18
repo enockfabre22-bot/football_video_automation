@@ -26,7 +26,7 @@ class TimelineScene : public FootballScene {
     float b0 = 0.5f, b1 = 2.0f;
     std::string block_label;
     int n = 2;
-    float speed = 430, head_x = 300, top_y = 752, gap_y = 362, tok_r = 98;
+    float speed = 430, head_x = 300, top_y = 752, gap_y = 340, tok_r = 98;
     float end_t = 10;
     size_t next_ev = 0;
     bool block_started = false, finale = false;
@@ -160,8 +160,9 @@ public:
         }
         lanes_mode = n > 2;
         if (lanes_mode) {                                    // les rubans occupent toute la hauteur utile
-            gap_y = std::min(270.0f, 790.0f / (n - 1));
-            top_y = 1035 - gap_y * (n - 1) * 0.5f;
+            // zone sûre TikTok / Shorts : rien sous y ~1420 (légende, hashtags) -> rubans entre ~650 et ~1330
+            gap_y = std::min(250.0f, 680.0f / (n - 1));
+            top_y = 990 - gap_y * (n - 1) * 0.5f;
             tok_r = std::min(96.0f, gap_y * 0.43f);
             head_x = 452;
         }
@@ -235,7 +236,7 @@ public:
     // cartes de résultats qui arrivent de la droite
     void draw_cards(float t) {
         std::string last_year;
-        const float fit = lanes_mode ? std::min(1.0f, gap_y * 0.84f / 168) : 1.0f, ry = top_y - (lanes_mode ? tok_r + 62 : 265);
+        const float fit = lanes_mode ? std::min(1.0f, gap_y * 0.84f / 168) : 1.0f, ry = top_y - (lanes_mode ? tok_r + 62 : 248);
         float year_x = -1000;                                // dernier repère dessiné (pas de dates superposées)
         for (size_t k = 0; k < ev.size(); ++k) {
             const TlEvent& e = ev[k];
@@ -349,7 +350,7 @@ public:
 
     // courbe de l'avance (2 équipes) : au-dessus de l'axe = équipe 0 devant, en dessous = équipe 1
     void draw_lead_curve(float t) {
-        const float x0 = 84, x1 = 996, py0 = 1268, ph = 190;
+        const float x0 = 84, x1 = 900, py0 = 1232, ph = 150;   // à gauche de la colonne d'icônes TikTok
         int up = std::max(0, base[0] - base[1]), dn = std::max(0, base[1] - base[0]);
         // saison par saison : un point seulement quand les deux équipes ont eu leur carte de l'année
         auto mid = [&](size_t k) { return max_value > 1 && k + 1 < ev.size() && ev[k + 1].year == ev[k].year; };
@@ -404,24 +405,24 @@ public:
 
     void draw_hud(AnimContext& ctx) override {
         float t = (float)ctx.time;
-        header(t, 232);
+        header(t, 280);
         float age = t - note_t;
         if (age >= 0 && age < 1.5f && t < end_t) {
             float k = ease_out_back(clamp01(age / 0.22f)), a = 1 - smooth01((age - 1.25f) / 0.25f);
             TextStyle st; st.size = 62; st.color = note_col; st.outline = 5; st.spacing = 2;
-            draw_text(fonts, note, DW / 2, 414 - (1 - k) * 22, st, 980, 0.5f, a * clamp01(k));
+            draw_text(fonts, note, DW / 2, 442 - (1 - k) * 22, st, 980, 0.5f, a * clamp01(k));
         }
         if (done_time >= 0) {
             float o = t - done_time, k = ease_out_back(clamp01((o - 0.7f) / 0.4f));
             TextStyle st; st.size = 82; st.color = FB_GOLD; st.outline = 5; st.spacing = 2;
-            draw_text(fonts, upper(cfg.str("win_line")), DW / 2, 416 - (1 - k) * 22, st, 980, 0.5f, clamp01(k));
+            draw_text(fonts, upper(cfg.str("win_line")), DW / 2, 442 - (1 - k) * 22, st, 980, 0.5f, clamp01(k));
             float kc = clamp01((o - 1.3f) / 0.3f);
             if (kc > 0) {
                 TextStyle c; c.kind = F_BOLD; c.size = 42 * (1 + 0.03f * std::sin(o * 7)); c.shadow = 0; c.color = rgba(12, 14, 24);
                 std::string cta = upper(cfg.str("cta"));
                 float w = std::min(980.0f, text_width(fonts, cta, c) + 80);
-                g.rrect(Rectangle{DW / 2 - w / 2, 1556 - 42, w, 84}, 42, withA(WHITE, 0.97f * kc));
-                draw_text(fonts, cta, DW / 2, 1558, c, w - 60, 0.5f, kc);
+                g.rrect(Rectangle{DW / 2 - w / 2, 1450 - 42, w, 84}, 42, withA(WHITE, 0.97f * kc));
+                draw_text(fonts, cta, DW / 2, 1452, c, w - 60, 0.5f, kc);
             }
         }
     }

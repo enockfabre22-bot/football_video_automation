@@ -435,7 +435,8 @@ def build_players(s, fa):
         for e in ev:
             e["axis"] = f"AGE {e['year']}"
     vs = " vs ".join(names)
-    d = {"lanes": [{"players": g, "name": nm} for g, nm in zip(groups, names)], "events": ev, "start": ev[0]["year"],
+    d = {"lanes": [{"players": g, "name": nm, **({"flag": P[g[0]].get("team")} if len(g) == 1 and P[g[0]].get("team") else {})}
+                   for g, nm in zip(groups, names)], "events": ev, "start": ev[0]["year"],
          "title1": vs if n == 2 else label, "title2": f"Every {label[:-1]}" if n == 2 else (s.get("theme") or "Who is on top?"),
          "chip": (f"{scope} · " if metric == "career" else "") + (f"up to {_month(fa['as_of'])}" if active else f"{sum(tot):,} goals"),
          "win_line": _lead_texts(names, tot, single=not multi, done=not active, unit=" goals"),
@@ -475,8 +476,78 @@ def build_players(s, fa):
     return _finish(s, d)
 
 
+def _vs_title(names, tail, emoji, limit=98):
+    """« A vs B vs C: tail » ; trop long : « A, B, C...: tail »."""
+    for k in range(len(names), 1, -1):
+        head = " vs ".join(names) if k == len(names) else ", ".join(names[:k]) + "..."
+        if len(f"{head}: {tail} {emoji}") <= limit:
+            return f"{head}: {tail} {emoji}"
+    return f"{tail} {emoji}"
+
+
+def build_club_scorers(s, fa):
+    """Buts pour un même club (toutes compétitions, tableaux de Wikipédia), saison par saison : 3 à 5 joueurs.
+    Axe : années réelles si les joueurs sont de la même époque, sinon « saison N au club » (tout le monde part ensemble)."""
+    P, club = fa["players"], s["club"]
+    rows = {q: [(y, g) for y, g, team in P[q]["club"] or [] if _club_key(team) == club] for q in s["lanes"]}
+    if any(not r for r in rows.values()):
+        raise ValueError("joueur sans saison au club")
+    firsts = [min(y for y, _ in r) for r in rows.values()]
+    axis = s.get("axis") or ("year" if s.get("now") or max(firsts) - min(firsts) <= 6 else "season")
+    data = {}
+    for q, r in rows.items():
+        seasons = sorted({y for y, _ in r})
+        acc = {}
+        for y, g in r:
+            x = y if axis == "year" else seasons.index(y) + 1
+            acc[x] = acc.get(x, 0) + g
+        data[q] = acc
+    ev = _by_year(data, s["lanes"])
+    if axis == "season":
+        for e in ev:
+            e["axis"] = f"SEASON {e['year']}"
+    names = [P[q]["short"] for q in s["lanes"]]
+    tot, cname = totals(ev, len(names)), football_data.team_info(club)["name"]
+    active = any(P[q]["active"] for q in s["lanes"])
+    by = "Season by Season" if axis == "season" else "Year by Year"
+    d = {"lanes": [{"players": [q], "name": P[q]["short"], **({"flag": P[q]["team"]} if P[q].get("team") else {})} for q in s["lanes"]],
+         "events": ev, "start": ev[0]["year"], "club": club,
+         "title1": f"{SHORTER.get(club, cname)} goals", "title2": "The current squad" if s.get("now") else by.lower().capitalize(),
+         "chip": "All competitions" + (f" · up to {_month(fa['as_of'])}" if active else ""),
+         "win_line": _lead_texts(names, tot, single=True, done=not active, unit=" goals"),
+         "lead_verb": "takes the lead", "last_label": "Now" if active else "The last one",
+         "cta": "Who is the best of them?" if not s.get("now") else "Who scores the most this season?"}
+    d["meta"] = {"title": _vs_title(names, f"Goals for {cname}, {by}", "⚽"),
+                 "topic": f"{' vs '.join(names)}: every goal for {cname}, {by.lower()}.",
+                 "facts": " · ".join(f"{a} {_num(t)}" for a, t in zip(names, tot))
+                          + f" (all competitions{', up to ' + _month(fa['as_of']).title() if active else ''})"
+                          + ("\nSeason 2011/12 is shown as 2012." if axis == "year" else "\nSeason 1 = each player's first season at the club."),
+                 "question": f"Who is the best {cname} player of them? 👇",
+                 "tags": [football_data.team_info(club)["tag"]] + [re.sub(r"[^0-9A-Za-z]", "", football_data.hashtag(n)) for n in names[:3]],
+                 "kw": [f"{cname} top scorers", f"{cname} goals", f"{' vs '.join(names[:2])}", f"{cname} history"] + [P[q]["name"] for q in s["lanes"]],
+                 "credits": [f"{P[q]['name']}: {P[q]['credit']}" for q in s["lanes"] if P[q].get("credit")]}
+    d["source"] = "Wikipedia career statistics (CC BY-SA)"
+    return _finish(s, d)
+
+
+def build_age_race(s, fa):
+    """3 à 5 joueurs, buts en carrière âge par âge (same_age : arrêt au dernier âge complet du plus jeune)."""
+    d = build_players(dict(s, axis="age", theme=s.get("theme") or "Age by age"), fa)
+    P = fa["players"]
+    names = [P[q]["short"] for q in s["lanes"]]
+    if s.get("same_age"):
+        limit = d["last_label"].split()[-1]
+        d["title1"], d["title2"] = "Career goals", f"Who had more at {limit}?"
+        d["meta"]["title"] = _vs_title(names, f"Who Had More Goals at Age {limit}?", "🤯")
+    else:
+        d["title1"], d["title2"] = "Career goals", "Age by age"
+        d["meta"]["title"] = _vs_title(names, "Career Goals by Age", "⚽")
+    return d
+
+
 BUILDERS = {"duel_clubs": build_duel, "duel_nations": build_duel, "goals_clubs": build_goals_clubs, "world_cup": build_world_cup,
-            "titles": build_titles, "duel_players": build_players, "stars": build_players, "teams_players": build_players}
+            "titles": build_titles, "duel_players": build_players, "stars": build_players, "teams_players": build_players,
+            "club_scorers": build_club_scorers, "age_race": build_age_race}
 
 
 def build(s, fa=None):
@@ -620,13 +691,14 @@ def ranked(account, settings=None, day=None, rng=None):
     """Sujets possibles, du meilleur au moins bon (tirage pondéré) ; [] si la bibliothèque est épuisée."""
     settings, rng = settings or {}, rng or random
     day = datetime.strptime(day, "%Y-%m-%d").date() if isinstance(day, str) else (day or date.today())
-    fresh, old = available(account, day, int(settings.get("repeat_days", 240)))
+    weights = settings.get("kind_weights", {})
+    ok = lambda s: float(weights.get(s["kind"], 1)) > 0 and len(s["lanes"]) >= int(settings.get("min_lanes", 1))
+    fresh, old = (list(filter(ok, x)) for x in available(account, day, int(settings.get("repeat_days", 240))))
     pool = fresh or old
     past, soon = history(account), upcoming_pairs(day)
     playing = set().union(*soon) if soon else set()
     kinds = [h["kind"] for h in past[-2:]]
     who = {x for h in past[-5:] for x in h["who"]}
-    weights = settings.get("kind_weights", {})
 
     def weight(s):
         w = float(weights.get(s["kind"], 1)) * 3.5 ** (int(s.get("priority", 2)) - 1)

@@ -1,10 +1,7 @@
 {
   "name": "fb_colorwar",
   "enabled": true,
-  "accounts": [
-    "youtube_avantfoot",
-    "tiktok_main"
-  ],
+  "accounts": ["youtube_avantfoot"],
   "requires_match_data": false,
   "inputs": [
     "football_pack"

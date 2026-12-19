@@ -1,10 +1,7 @@
 {
   "name": "fb_duel",
   "enabled": true,
-  "accounts": [
-    "youtube_avantfoot",
-    "tiktok_main"
-  ],
+  "accounts": ["youtube_avantfoot"],
   "requires_match_data": true,
   "inputs": [
     "home_logo",
